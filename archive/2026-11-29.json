@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-11-29T10:42:57Z",
-  "last_updated": "2026-11-29 10:42 UTC",
+  "generated_at": "2026-11-29T14:32:36Z",
+  "last_updated": "2026-11-29 14:32 UTC",
   "is_sunday_edition": true,
   "priority_sectors": [
     "AI",
@@ -14,6 +14,22 @@
   ],
   "top_stories": [
     {
+      "id": "058678c6772a",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-11-29T14:20:29Z",
+      "first_seen": "2026-11-29T14:32:36Z",
+      "importance": null,
+      "score": 3.984,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
       "id": "7a401df25552",
       "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
       "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account.",
@@ -25,7 +41,23 @@
       "published": "2026-11-29T08:08:00Z",
       "first_seen": "2026-11-29T10:42:57Z",
       "importance": null,
-      "score": 3.806,
+      "score": 3.536,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "f0285e74419c",
+      "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+      "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in…",
+      "why_it_matters": "",
+      "link": "https://www.techmeme.com/261129/p8",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-11-29T12:01:38Z",
+      "first_seen": "2026-11-29T14:32:36Z",
+      "importance": null,
+      "score": 3.43,
       "summary_source": "feed",
       "related": []
     },
@@ -41,7 +73,7 @@
       "published": "2026-11-29T04:50:09Z",
       "first_seen": "2026-11-29T06:43:20Z",
       "importance": null,
-      "score": 3.572,
+      "score": 3.318,
       "summary_source": "feed",
       "related": []
     },
@@ -57,39 +89,7 @@
       "published": "2026-11-29T04:05:24Z",
       "first_seen": "2026-11-29T10:42:57Z",
       "importance": null,
-      "score": 3.521,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "56690f6e60c3",
-      "title": "University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%",
-      "summary": "Researchers at the University of Bristol have developed a new method for measuring superconducting transmon qubits faster.",
-      "why_it_matters": "",
-      "link": "https://quantumcomputingreport.com/university-of-bristol-proposes-ancilla-assisted-dispersive-readout-to-cut-transmon-measurement-times-by-40/",
-      "source": "Quantum Computing Report",
-      "type": "news",
-      "sector": "Quantum",
-      "published": "2026-11-29T03:57:04Z",
-      "first_seen": "2026-11-29T06:43:20Z",
-      "importance": null,
-      "score": 3.511,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "169ccf1d009d",
-      "title": "BYD’s Sales Abroad Up 103% in October",
-      "summary": "I covered BYD’s October sales a few weeks ago — the company’s fully electric passenger vehicle sales were up 40.6% year over year, its overall passenger vehicle sales were up 11.8% (because its plug-in hybrid sales dropped), and its commercial electric vehicle sales rose 68.3%.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/11/28/byds-sales-abroad-up-103-in-october/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-11-29T01:57:40Z",
-      "first_seen": "2026-11-29T02:41:57Z",
-      "importance": null,
-      "score": 3.379,
+      "score": 3.271,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-11-27T00:00:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.291,
+        "score": 1.2,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-11-26T11:37:17Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.018,
+        "score": 0.945,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-11-26T05:05:36Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.897,
+        "score": 0.834,
         "summary_source": "none",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-11-26T00:00:00Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.814,
+        "score": 0.756,
         "summary_source": "none",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-11-25T18:52:55Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.737,
+        "score": 0.685,
         "summary_source": "none",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-11-25T10:22:09Z",
         "first_seen": "2026-11-25T10:45:16Z",
         "importance": null,
-        "score": 0.626,
+        "score": 0.581,
         "summary_source": "none",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.537,
+        "score": 0.499,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.537,
+        "score": 0.499,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-11-28T02:00:00Z",
         "first_seen": "2026-11-28T02:40:34Z",
         "importance": null,
-        "score": 2.131,
+        "score": 1.979,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-11-27T19:17:00Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.872,
+        "score": 1.739,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-11-27T14:22:45Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.703,
+        "score": 1.582,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-11-27T14:00:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.691,
+        "score": 1.571,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-11-27T08:56:46Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.534,
+        "score": 1.425,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-11-26T18:00:00Z",
         "first_seen": "2026-11-26T18:40:13Z",
         "importance": null,
-        "score": 1.151,
+        "score": 1.069,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-11-26T14:00:00Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.065,
+        "score": 0.99,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-11-26T08:55:48Z",
         "first_seen": "2026-11-26T10:45:17Z",
         "importance": null,
-        "score": 0.966,
+        "score": 0.898,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-11-29T04:05:24Z",
         "first_seen": "2026-11-29T10:42:57Z",
         "importance": null,
-        "score": 3.521,
+        "score": 3.271,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-11-29T03:57:04Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.511,
+        "score": 3.262,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-11-29T03:39:13Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.491,
+        "score": 3.243,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-11-29T02:47:06Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.434,
+        "score": 3.19,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-11-29T02:41:38Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.428,
+        "score": 3.184,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-11-29T02:21:34Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 3.406,
+        "score": 3.164,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-11-29T02:07:46Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 3.39,
+        "score": 3.15,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,28 @@
         "published": "2026-11-29T01:54:04Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 3.376,
+        "score": 3.136,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "058678c6772a",
+        "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+        "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-11-29T14:20:29Z",
+        "first_seen": "2026-11-29T14:32:36Z",
+        "importance": null,
+        "score": 3.984,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "d754dd540ed6",
         "title": "College Board confirms data breach after unauthorized password changes",
@@ -498,7 +514,7 @@
         "published": "2026-11-28T17:45:59Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.886,
+        "score": 2.681,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +530,7 @@
         "published": "2026-11-28T15:32:49Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.765,
+        "score": 2.569,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +546,7 @@
         "published": "2026-11-27T22:01:25Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.974,
+        "score": 1.833,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +562,7 @@
         "published": "2026-11-27T19:26:04Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.878,
+        "score": 1.744,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +578,7 @@
         "published": "2026-11-27T18:57:42Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.861,
+        "score": 1.728,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +594,7 @@
         "published": "2026-11-27T17:06:13Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.795,
+        "score": 1.668,
         "summary_source": "feed",
         "related": []
       },
@@ -594,23 +610,7 @@
         "published": "2026-11-27T15:09:40Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.729,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "40e68078b31b",
-        "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-        "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-11-27T15:00:10Z",
-        "first_seen": "2026-11-27T18:39:58Z",
-        "importance": null,
-        "score": 1.724,
+        "score": 1.606,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-11-27T15:35:22Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.744,
+        "score": 1.62,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-11-26T17:53:00Z",
         "first_seen": "2026-11-26T18:40:13Z",
         "importance": null,
-        "score": 1.148,
+        "score": 1.066,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-11-24T15:17:50Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.433,
+        "score": 0.403,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-11-19T17:25:17Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.045,
+        "score": 0.042,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-11-19T15:38:18Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.043,
+        "score": 0.04,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +708,7 @@
         "published": "2026-11-18T22:02:00Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.031,
+        "score": 0.029,
         "summary_source": "feed",
         "related": []
       }
@@ -726,7 +726,7 @@
         "published": "2026-11-29T04:50:09Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.572,
+        "score": 3.318,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +742,7 @@
         "published": "2026-11-29T01:57:40Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 3.379,
+        "score": 3.139,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +758,7 @@
         "published": "2026-11-28T16:00:35Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.79,
+        "score": 2.592,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +774,7 @@
         "published": "2026-11-28T15:37:52Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.77,
+        "score": 2.573,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +790,7 @@
         "published": "2026-11-28T15:28:07Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.761,
+        "score": 2.565,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +806,7 @@
         "published": "2026-11-27T22:35:21Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.995,
+        "score": 1.853,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +822,7 @@
         "published": "2026-11-27T21:58:59Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.972,
+        "score": 1.832,
         "summary_source": "feed",
         "related": []
       },
@@ -838,7 +838,7 @@
         "published": "2026-11-27T21:30:41Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.954,
+        "score": 1.815,
         "summary_source": "feed",
         "related": []
       }
@@ -856,7 +856,7 @@
         "published": "2026-11-27T19:00:00Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.862,
+        "score": 1.73,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +872,7 @@
         "published": "2026-11-27T11:20:23Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.607,
+        "score": 1.492,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +888,7 @@
         "published": "2026-11-27T09:44:08Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.558,
+        "score": 1.447,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-11-27T09:13:02Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.542,
+        "score": 1.433,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +920,7 @@
         "published": "2026-11-27T09:10:31Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.541,
+        "score": 1.432,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +936,7 @@
         "published": "2026-11-26T15:03:14Z",
         "first_seen": "2026-11-26T18:40:13Z",
         "importance": null,
-        "score": 1.087,
+        "score": 1.01,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +952,7 @@
         "published": "2026-11-26T14:20:22Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.072,
+        "score": 0.996,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +968,7 @@
         "published": "2026-11-26T13:03:53Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.046,
+        "score": 0.972,
         "summary_source": "feed",
         "related": []
       }
@@ -986,7 +986,7 @@
         "published": "2026-11-25T14:53:24Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.683,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1002,7 @@
         "published": "2026-11-25T14:00:00Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.671,
+        "score": 0.623,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1018,7 @@
         "published": "2026-11-24T16:28:23Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.443,
+        "score": 0.412,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-11-24T15:35:48Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.436,
+        "score": 0.405,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-11-24T15:28:00Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.435,
+        "score": 0.404,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-11-23T16:28:15Z",
         "first_seen": "2026-11-23T18:41:58Z",
         "importance": null,
-        "score": 0.279,
+        "score": 0.259,
         "summary_source": "feed",
         "related": []
       }
@@ -1084,7 +1084,7 @@
         "published": "2026-11-27T16:00:54Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.758,
+        "score": 1.633,
         "summary_source": "feed",
         "related": []
       },
@@ -1100,7 +1100,7 @@
         "published": "2026-11-27T15:49:05Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.751,
+        "score": 1.627,
         "summary_source": "feed",
         "related": []
       },
@@ -1116,7 +1116,7 @@
         "published": "2026-11-27T14:54:22Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.721,
+        "score": 1.599,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1132,7 @@
         "published": "2026-11-27T09:30:00Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.551,
+        "score": 1.441,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1148,7 @@
         "published": "2026-11-27T09:30:00Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.551,
+        "score": 1.441,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1164,7 @@
         "published": "2026-11-26T19:00:00Z",
         "first_seen": "2026-11-26T22:41:37Z",
         "importance": null,
-        "score": 1.173,
+        "score": 1.09,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1180,7 @@
         "published": "2026-11-26T12:00:00Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.025,
+        "score": 0.952,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1196,7 @@
         "published": "2026-11-25T21:28:53Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.775,
+        "score": 0.72,
         "summary_source": "feed",
         "related": []
       }
@@ -1214,7 +1214,7 @@
         "published": "2026-11-27T12:22:01Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.639,
+        "score": 1.522,
         "summary_source": "feed",
         "related": []
       },
@@ -1230,7 +1230,7 @@
         "published": "2026-11-27T12:12:18Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.634,
+        "score": 1.518,
         "summary_source": "feed",
         "related": []
       },
@@ -1246,7 +1246,7 @@
         "published": "2026-11-26T12:20:50Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.032,
+        "score": 0.959,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1262,7 @@
         "published": "2026-11-26T12:02:57Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 1.026,
+        "score": 0.953,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1278,7 @@
         "published": "2026-11-26T08:30:00Z",
         "first_seen": "2026-11-26T10:45:17Z",
         "importance": null,
-        "score": 0.958,
+        "score": 0.89,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1294,7 @@
         "published": "2026-11-25T18:58:25Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.739,
+        "score": 0.686,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1310,7 @@
         "published": "2026-11-25T16:58:07Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.711,
+        "score": 0.66,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1326,7 @@
         "published": "2026-11-25T15:00:00Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.684,
+        "score": 0.636,
         "summary_source": "feed",
         "related": []
       }
@@ -1344,7 +1344,7 @@
         "published": "2026-11-27T13:56:43Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.689,
+        "score": 1.569,
         "summary_source": "feed",
         "related": []
       },
@@ -1360,7 +1360,7 @@
         "published": "2026-11-25T18:24:42Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.731,
+        "score": 0.679,
         "summary_source": "feed",
         "related": []
       },
@@ -1376,7 +1376,7 @@
         "published": "2026-11-25T17:00:07Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.711,
+        "score": 0.66,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1392,7 @@
         "published": "2026-11-25T15:00:03Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.684,
+        "score": 0.636,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1408,7 @@
         "published": "2026-11-24T18:03:37Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.457,
+        "score": 0.425,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.448,
+        "score": 0.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.448,
+        "score": 0.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-11-24T14:48:57Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.429,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       }
@@ -1474,7 +1474,7 @@
         "published": "2026-11-27T08:00:01Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.507,
+        "score": 1.4,
         "summary_source": "feed",
         "related": []
       },
@@ -1490,7 +1490,7 @@
         "published": "2026-11-25T18:26:19Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.731,
+        "score": 0.679,
         "summary_source": "feed",
         "related": []
       },
@@ -1506,7 +1506,7 @@
         "published": "2026-11-24T22:35:05Z",
         "first_seen": "2026-11-24T22:43:19Z",
         "importance": null,
-        "score": 0.499,
+        "score": 0.463,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1522,7 @@
         "published": "2026-11-24T19:43:49Z",
         "first_seen": "2026-11-24T22:43:19Z",
         "importance": null,
-        "score": 0.472,
+        "score": 0.439,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1538,7 @@
         "published": "2026-11-20T21:52:51Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.077,
+        "score": 0.072,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-11-19T23:30:50Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.05,
+        "score": 0.047,
         "summary_source": "feed",
         "related": []
       }
@@ -1572,7 +1572,7 @@
         "published": "2026-11-25T12:00:49Z",
         "first_seen": "2026-11-25T14:50:49Z",
         "importance": null,
-        "score": 0.646,
+        "score": 0.6,
         "summary_source": "feed",
         "related": []
       },
@@ -1588,7 +1588,7 @@
         "published": "2026-11-25T12:00:09Z",
         "first_seen": "2026-11-25T14:50:49Z",
         "importance": null,
-        "score": 0.646,
+        "score": 0.6,
         "summary_source": "feed",
         "related": []
       },
@@ -1604,7 +1604,7 @@
         "published": "2026-11-24T18:30:42Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.461,
+        "score": 0.428,
         "summary_source": "feed",
         "related": []
       },
@@ -1620,7 +1620,7 @@
         "published": "2026-11-24T12:00:48Z",
         "first_seen": "2026-11-24T14:47:20Z",
         "importance": null,
-        "score": 0.407,
+        "score": 0.378,
         "summary_source": "feed",
         "related": []
       },
@@ -1636,23 +1636,7 @@
         "published": "2026-11-24T12:00:21Z",
         "first_seen": "2026-11-24T14:47:20Z",
         "importance": null,
-        "score": 0.407,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "92967252e7fd",
-        "title": "Most Unicorns Are Worth More Than Their Last Funding-Round Valuations, Crunchbase Estimates",
-        "summary": "The more than 1,900 startups on the The Crunchbase Unicorn Board have a combined valuation of roughly $9 trillion, based on their last reported valuations.",
-        "why_it_matters": "",
-        "link": "https://news.crunchbase.com/venture/unicorn-startup-current-valuations-thinking-machines-sierra-crunchbase/",
-        "source": "Crunchbase News",
-        "type": "news",
-        "sector": "Funding & M&A",
-        "published": "2026-11-23T12:00:19Z",
-        "first_seen": "2026-11-23T14:49:36Z",
-        "importance": null,
-        "score": 0.256,
+        "score": 0.378,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,23 +1652,39 @@
         "published": "2026-11-23T01:25:53Z",
         "first_seen": "2026-11-23T02:44:14Z",
         "importance": null,
-        "score": 0.209,
+        "score": 0.194,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "6ed28f6346c3",
-        "title": "The Week’s 10 Biggest Funding Rounds: $400M For Neurotech Leads, Followed By Big Deals For AI, Fintech, Biotech And More",
-        "summary": "U.S. startups continued to secure sizable rounds, led by brain-computer interface company Science securing a fresh $400 million.",
+        "id": "9fe25fd12ea4",
+        "title": "Anthropic rival says companies can (mostly) skip the pricey models",
+        "summary": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust.",
         "why_it_matters": "",
-        "link": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/",
-        "source": "Crunchbase News",
+        "link": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
+        "source": "TechCrunch Venture",
         "type": "news",
         "sector": "Funding & M&A",
-        "published": "2026-11-20T20:15:54Z",
+        "published": "2026-11-20T00:26:03Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.075,
+        "score": 0.048,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "10645119a0ec",
+        "title": "How Toyota is betting on a future beyond cars",
+        "summary": "Toyota is looking beyond the automotive industry as it places bigger bets on robotics, physical AI, energy, aerospace, and other emerging technologies.",
+        "why_it_matters": "",
+        "link": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
+        "source": "TechCrunch Venture",
+        "type": "news",
+        "sector": "Funding & M&A",
+        "published": "2026-11-18T21:36:40Z",
+        "first_seen": "2026-11-21T23:30:38Z",
+        "importance": null,
+        "score": 0.028,
         "summary_source": "feed",
         "related": []
       }
@@ -1702,7 +1702,7 @@
         "published": "2026-11-29T08:08:00Z",
         "first_seen": "2026-11-29T10:42:57Z",
         "importance": null,
-        "score": 3.806,
+        "score": 3.536,
         "summary_source": "feed",
         "related": []
       },
@@ -1718,7 +1718,7 @@
         "published": "2026-11-28T16:00:00Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.79,
+        "score": 2.592,
         "summary_source": "feed",
         "related": []
       },
@@ -1734,7 +1734,7 @@
         "published": "2026-11-28T10:08:00Z",
         "first_seen": "2026-11-28T10:39:41Z",
         "importance": null,
-        "score": 2.492,
+        "score": 2.315,
         "summary_source": "feed",
         "related": []
       },
@@ -1750,7 +1750,7 @@
         "published": "2026-11-28T07:57:00Z",
         "first_seen": "2026-11-28T10:39:41Z",
         "importance": null,
-        "score": 2.389,
+        "score": 2.219,
         "summary_source": "feed",
         "related": []
       },
@@ -1766,7 +1766,7 @@
         "published": "2026-11-28T06:47:00Z",
         "first_seen": "2026-11-28T10:39:41Z",
         "importance": null,
-        "score": 2.336,
+        "score": 2.17,
         "summary_source": "feed",
         "related": []
       },
@@ -1782,7 +1782,7 @@
         "published": "2026-11-27T14:36:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.711,
+        "score": 1.589,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1798,7 @@
         "published": "2026-11-27T14:35:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.71,
+        "score": 1.589,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,12 +1814,28 @@
         "published": "2026-11-27T12:00:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.627,
+        "score": 1.512,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "f0285e74419c",
+        "title": "The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs (Stephanie Findlay/Financial Times)",
+        "summary": "Stephanie Findlay / Financial Times : The oil and gas industry's AI adoption is accelerating automation, helping companies reduce team sizes and replace workers in some of the most dangerous jobs — Artificial intelligence is helping to drill wells faster and replacing workers in…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261129/p8",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-29T12:01:38Z",
+        "first_seen": "2026-11-29T14:32:36Z",
+        "importance": null,
+        "score": 3.43,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "dab6462ad89e",
         "title": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
@@ -1832,7 +1848,7 @@
         "published": "2026-11-29T07:00:01Z",
         "first_seen": "2026-11-29T10:42:57Z",
         "importance": null,
-        "score": 3.351,
+        "score": 3.113,
         "summary_source": "feed",
         "related": []
       },
@@ -1848,7 +1864,7 @@
         "published": "2026-11-29T06:35:00Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.325,
+        "score": 3.088,
         "summary_source": "feed",
         "related": []
       },
@@ -1864,7 +1880,7 @@
         "published": "2026-11-29T06:30:00Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.319,
+        "score": 3.083,
         "summary_source": "feed",
         "related": []
       },
@@ -1880,7 +1896,7 @@
         "published": "2026-11-29T06:25:16Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.314,
+        "score": 3.079,
         "summary_source": "feed",
         "related": []
       },
@@ -1896,7 +1912,7 @@
         "published": "2026-11-29T06:10:17Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.298,
+        "score": 3.064,
         "summary_source": "feed",
         "related": []
       },
@@ -1912,7 +1928,7 @@
         "published": "2026-11-29T05:55:15Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.283,
+        "score": 3.049,
         "summary_source": "feed",
         "related": []
       },
@@ -1928,23 +1944,7 @@
         "published": "2026-11-29T05:50:01Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 3.277,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "760e9eca712c",
-        "title": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
-        "summary": "Simon Willison / Simon Willison's Weblog : Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive — An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261128/p11",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T02:40:09Z",
-        "first_seen": "2026-11-29T02:41:57Z",
-        "importance": null,
-        "score": 3.083,
+        "score": 3.044,
         "summary_source": "feed",
         "related": []
       }
@@ -1952,15 +1952,15 @@
   },
   "emerging": [
     {
-      "term": "interesting",
+      "term": "source",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "a182974947fa",
-        "0d3d92a7bfdb",
-        "760e9eca712c"
+        "9fe25fd12ea4",
+        "7a401df25552",
+        "709413ec8576"
       ],
-      "score": 4.04
+      "score": 4.38
     },
     {
       "term": "sales",
@@ -1972,6 +1972,16 @@
         "8083dad0cf70"
       ],
       "score": 4.04
+    },
+    {
+      "term": "open source",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "9fe25fd12ea4",
+        "7a401df25552"
+      ],
+      "score": 3.89
     },
     {
       "term": "organization",
@@ -2024,17 +2034,6 @@
         "d6b10b4bab72",
         "2a8a7470d369",
         "3b43e30df100"
-      ],
-      "score": 3.28
-    },
-    {
-      "term": "training",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "250089366b84",
-        "139fbc7a1afd",
-        "292bc0ec4269"
       ],
       "score": 3.28
     }
@@ -2316,7 +2315,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 3,
+      "new_items": 5,
       "summarised": 0
     }
   },
