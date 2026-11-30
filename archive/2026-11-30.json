@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T02:49:45Z",
-  "last_updated": "2026-11-30 02:49 UTC",
+  "generated_at": "2026-11-30T07:02:37Z",
+  "last_updated": "2026-11-30 07:02 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,82 @@
   ],
   "top_stories": [
     {
-      "id": "eec4c99d6523",
-      "title": "China’s Geely To Build Electric Vehicles At Ford Factory In Spain",
-      "summary": "The European Union has not made it particularly compelling for Chinese companies to import pure electric vehicles and sell them there. The EU slapped big tariffs on such EVs.",
+      "id": "f87358350beb",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching.",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/11/29/chinas-geely-to-build-electric-vehicles-at-ford-factory-in-spain/",
-      "source": "CleanTechnica",
+      "link": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/",
+      "source": "InfoQ",
       "type": "news",
-      "sector": "Renewables",
-      "published": "2026-11-30T00:03:05Z",
-      "first_seen": "2026-11-30T02:49:45Z",
+      "sector": "Developer Tools",
+      "published": "2026-11-30T06:46:00Z",
+      "first_seen": "2026-11-30T07:02:37Z",
       "importance": null,
-      "score": 3.792,
+      "score": 3.979,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "561c45261801",
-      "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
-      "summary": "Financial Times : AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software and research is part of a broader jump in corporate investment that has…",
+      "id": "24dfae982c1f",
+      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+      "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model.",
       "why_it_matters": "",
-      "link": "https://www.techmeme.com/261129/p17",
+      "link": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+      "source": "InfoQ",
+      "type": "news",
+      "sector": "Developer Tools",
+      "published": "2026-11-30T06:31:00Z",
+      "first_seen": "2026-11-30T07:02:37Z",
+      "importance": null,
+      "score": 3.96,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "ff095056209a",
+      "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
+      "summary": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities.",
+      "why_it_matters": "",
+      "link": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
+      "source": "Quantum Computing Report",
+      "type": "news",
+      "sector": "Quantum",
+      "published": "2026-11-30T01:29:30Z",
+      "first_seen": "2026-11-30T07:02:37Z",
+      "importance": null,
+      "score": 3.594,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "98209bbbf24a",
+      "title": "Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 (Jane Margolies/New York Times)",
+      "summary": "Jane Margolies / New York Times : Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 — The artificial intelligence boom is on track to help lift Manhattan's office market to…",
+      "why_it_matters": "",
+      "link": "https://www.techmeme.com/261130/p3",
       "source": "Techmeme",
       "type": "community",
       "sector": "Breaking",
-      "published": "2026-11-30T02:25:00Z",
-      "first_seen": "2026-11-30T02:49:45Z",
+      "published": "2026-11-30T06:35:25Z",
+      "first_seen": "2026-11-30T07:02:37Z",
       "importance": null,
-      "score": 3.572,
+      "score": 3.569,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "a74170fb4ca7",
-      "title": "Indian vibe-coding startup Rocket.new will shut down on Dec. 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
-      "summary": "Jagmeet Singh / TechCrunch : Indian vibe-coding startup Rocket.new will shut down on Dec.",
+      "id": "5ddc4a63bd39",
+      "title": "UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor)",
+      "summary": "Matthew Martin / Semafor : UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches — UAE-based fintech Ziina raised $52 million from a US-led group of investors at a…",
       "why_it_matters": "",
-      "link": "https://www.techmeme.com/261129/p16",
+      "link": "https://www.techmeme.com/261130/p2",
       "source": "Techmeme",
       "type": "community",
       "sector": "Breaking",
-      "published": "2026-11-30T00:50:15Z",
-      "first_seen": "2026-11-30T02:49:45Z",
+      "published": "2026-11-30T06:15:00Z",
+      "first_seen": "2026-11-30T07:02:37Z",
       "importance": null,
-      "score": 3.465,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "743eb15d340a",
-      "title": "Tesla Self-Driving Visualization Now GTA 6 Live",
-      "summary": "Tesla has rolled out a huge update to its self-driving visualization. It now essentially looks like you are driving in GTA 6*, and one would not blame some grandmas and grandpas for thinking the visualization is a live view of the real world from a drone.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/11/29/tesla-self-driving-visualization-now-gta-6-live/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-11-29T19:13:42Z",
-      "first_seen": "2026-11-29T22:32:11Z",
-      "importance": null,
-      "score": 3.455,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "abab687ab09b",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.",
-      "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-11-29T15:16:42Z",
-      "first_seen": "2026-11-29T18:30:14Z",
-      "importance": null,
-      "score": 3.202,
+      "score": 3.545,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-11-27T00:00:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 0.947,
+        "score": 0.873,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-11-26T11:37:17Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.746,
+        "score": 0.688,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-11-26T05:05:36Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.658,
+        "score": 0.607,
         "summary_source": "none",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-11-26T00:00:00Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.597,
+        "score": 0.55,
         "summary_source": "none",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-11-25T18:52:55Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.541,
+        "score": 0.498,
         "summary_source": "none",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-11-25T10:22:09Z",
         "first_seen": "2026-11-25T10:45:16Z",
         "importance": null,
-        "score": 0.459,
+        "score": 0.423,
         "summary_source": "none",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.394,
+        "score": 0.363,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.394,
+        "score": 0.363,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-11-28T02:00:00Z",
         "first_seen": "2026-11-28T02:40:34Z",
         "importance": null,
-        "score": 1.562,
+        "score": 1.44,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-11-27T19:17:00Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.373,
+        "score": 1.266,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-11-27T14:22:45Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.249,
+        "score": 1.152,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-11-27T14:00:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.24,
+        "score": 1.143,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-11-27T08:56:46Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.125,
+        "score": 1.037,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-11-26T18:00:00Z",
         "first_seen": "2026-11-26T18:40:13Z",
         "importance": null,
-        "score": 0.844,
+        "score": 0.778,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-11-26T14:00:00Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.781,
+        "score": 0.72,
         "summary_source": "feed",
         "related": []
       },
@@ -350,12 +350,28 @@
         "published": "2026-11-26T08:55:48Z",
         "first_seen": "2026-11-26T10:45:17Z",
         "importance": null,
-        "score": 0.708,
+        "score": 0.653,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "ff095056209a",
+        "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
+        "summary": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-11-30T01:29:30Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.594,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "3acdef2e1d39",
         "title": "USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits",
@@ -368,7 +384,7 @@
         "published": "2026-11-29T04:05:24Z",
         "first_seen": "2026-11-29T10:42:57Z",
         "importance": null,
-        "score": 2.582,
+        "score": 2.381,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +400,7 @@
         "published": "2026-11-29T03:57:04Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 2.575,
+        "score": 2.374,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +416,7 @@
         "published": "2026-11-29T03:39:13Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 2.56,
+        "score": 2.361,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +432,7 @@
         "published": "2026-11-29T02:47:06Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 2.518,
+        "score": 2.321,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +448,7 @@
         "published": "2026-11-29T02:41:38Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 2.513,
+        "score": 2.317,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +464,7 @@
         "published": "2026-11-29T02:21:34Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 2.497,
+        "score": 2.303,
         "summary_source": "feed",
         "related": []
       },
@@ -464,23 +480,7 @@
         "published": "2026-11-29T02:07:46Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 2.486,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "01bd436a6101",
-        "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
-        "summary": "BlueQubit has awarded $150,000 in Quantum Flywheel compute grants to eight international research teams, supported by IBM, AWS, and NVIDIA. Over 160 proposals were submitted from 29 countries.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-11-29T01:54:04Z",
-        "first_seen": "2026-11-29T02:41:57Z",
-        "importance": null,
-        "score": 2.475,
+        "score": 2.292,
         "summary_source": "feed",
         "related": []
       }
@@ -498,7 +498,7 @@
         "published": "2026-11-29T15:16:42Z",
         "first_seen": "2026-11-29T18:30:14Z",
         "importance": null,
-        "score": 3.202,
+        "score": 2.953,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +514,7 @@
         "published": "2026-11-29T14:20:29Z",
         "first_seen": "2026-11-29T14:32:36Z",
         "importance": null,
-        "score": 3.145,
+        "score": 2.9,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +530,7 @@
         "published": "2026-11-28T17:45:59Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.116,
+        "score": 1.951,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +546,7 @@
         "published": "2026-11-28T15:32:49Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.028,
+        "score": 1.87,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +562,7 @@
         "published": "2026-11-27T22:01:25Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.447,
+        "score": 1.334,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +578,7 @@
         "published": "2026-11-27T19:26:04Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.377,
+        "score": 1.269,
         "summary_source": "feed",
         "related": []
       },
@@ -594,7 +594,7 @@
         "published": "2026-11-27T18:57:42Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.364,
+        "score": 1.258,
         "summary_source": "feed",
         "related": []
       },
@@ -610,7 +610,7 @@
         "published": "2026-11-27T17:06:13Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.316,
+        "score": 1.214,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-11-27T15:35:22Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.278,
+        "score": 1.179,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-11-26T17:53:00Z",
         "first_seen": "2026-11-26T18:40:13Z",
         "importance": null,
-        "score": 0.842,
+        "score": 0.776,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-11-24T15:17:50Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.318,
+        "score": 0.293,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-11-19T17:25:17Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.033,
+        "score": 0.03,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-11-19T15:38:18Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.032,
+        "score": 0.029,
         "summary_source": "feed",
         "related": []
       }
@@ -710,7 +710,7 @@
         "published": "2026-11-30T00:03:05Z",
         "first_seen": "2026-11-30T02:49:45Z",
         "importance": null,
-        "score": 3.792,
+        "score": 3.496,
         "summary_source": "feed",
         "related": []
       },
@@ -726,7 +726,7 @@
         "published": "2026-11-29T19:13:42Z",
         "first_seen": "2026-11-29T22:32:11Z",
         "importance": null,
-        "score": 3.455,
+        "score": 3.186,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +742,7 @@
         "published": "2026-11-29T17:00:41Z",
         "first_seen": "2026-11-29T18:30:14Z",
         "importance": null,
-        "score": 3.311,
+        "score": 3.053,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +758,7 @@
         "published": "2026-11-29T16:22:20Z",
         "first_seen": "2026-11-29T18:30:14Z",
         "importance": null,
-        "score": 3.271,
+        "score": 3.016,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +774,7 @@
         "published": "2026-11-29T14:58:06Z",
         "first_seen": "2026-11-29T18:30:14Z",
         "importance": null,
-        "score": 3.183,
+        "score": 2.935,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +790,7 @@
         "published": "2026-11-29T04:50:09Z",
         "first_seen": "2026-11-29T06:43:20Z",
         "importance": null,
-        "score": 2.619,
+        "score": 2.415,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +806,7 @@
         "published": "2026-11-29T01:57:40Z",
         "first_seen": "2026-11-29T02:41:57Z",
         "importance": null,
-        "score": 2.478,
+        "score": 2.285,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +822,7 @@
         "published": "2026-11-28T16:00:35Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.046,
+        "score": 1.887,
         "summary_source": "feed",
         "related": []
       }
@@ -840,7 +840,7 @@
         "published": "2026-11-27T19:00:00Z",
         "first_seen": "2026-11-27T22:43:28Z",
         "importance": null,
-        "score": 1.365,
+        "score": 1.259,
         "summary_source": "feed",
         "related": []
       },
@@ -856,7 +856,7 @@
         "published": "2026-11-27T11:20:23Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.178,
+        "score": 1.086,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +872,7 @@
         "published": "2026-11-27T09:44:08Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.142,
+        "score": 1.053,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +888,7 @@
         "published": "2026-11-27T09:13:02Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.131,
+        "score": 1.043,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-11-27T09:10:31Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.13,
+        "score": 1.042,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +920,7 @@
         "published": "2026-11-26T15:03:14Z",
         "first_seen": "2026-11-26T18:40:13Z",
         "importance": null,
-        "score": 0.797,
+        "score": 0.735,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +936,7 @@
         "published": "2026-11-26T14:20:22Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.786,
+        "score": 0.725,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +952,7 @@
         "published": "2026-11-26T13:03:53Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.767,
+        "score": 0.707,
         "summary_source": "feed",
         "related": []
       }
@@ -970,7 +970,7 @@
         "published": "2026-11-25T14:53:24Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.501,
+        "score": 0.462,
         "summary_source": "feed",
         "related": []
       },
@@ -986,7 +986,7 @@
         "published": "2026-11-25T14:00:00Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.492,
+        "score": 0.454,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1002,7 @@
         "published": "2026-11-24T16:28:23Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.325,
+        "score": 0.3,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1018,7 @@
         "published": "2026-11-24T15:35:48Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.32,
+        "score": 0.295,
         "summary_source": "feed",
         "related": []
       }
@@ -1036,7 +1036,7 @@
         "published": "2026-11-27T16:00:54Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.289,
+        "score": 1.189,
         "summary_source": "feed",
         "related": []
       },
@@ -1052,7 +1052,7 @@
         "published": "2026-11-27T15:49:05Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.284,
+        "score": 1.184,
         "summary_source": "feed",
         "related": []
       },
@@ -1068,7 +1068,7 @@
         "published": "2026-11-27T14:54:22Z",
         "first_seen": "2026-11-27T18:39:58Z",
         "importance": null,
-        "score": 1.262,
+        "score": 1.163,
         "summary_source": "feed",
         "related": []
       },
@@ -1084,7 +1084,7 @@
         "published": "2026-11-27T09:30:00Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.137,
+        "score": 1.048,
         "summary_source": "feed",
         "related": []
       },
@@ -1100,7 +1100,7 @@
         "published": "2026-11-27T09:30:00Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.137,
+        "score": 1.048,
         "summary_source": "feed",
         "related": []
       },
@@ -1116,7 +1116,7 @@
         "published": "2026-11-26T19:00:00Z",
         "first_seen": "2026-11-26T22:41:37Z",
         "importance": null,
-        "score": 0.86,
+        "score": 0.793,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1132,7 @@
         "published": "2026-11-26T12:00:00Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.752,
+        "score": 0.693,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1148,7 @@
         "published": "2026-11-25T21:28:53Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.568,
+        "score": 0.524,
         "summary_source": "feed",
         "related": []
       }
@@ -1166,7 +1166,7 @@
         "published": "2026-11-27T12:22:01Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.202,
+        "score": 1.108,
         "summary_source": "feed",
         "related": []
       },
@@ -1182,7 +1182,7 @@
         "published": "2026-11-27T12:12:18Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.198,
+        "score": 1.104,
         "summary_source": "feed",
         "related": []
       },
@@ -1198,7 +1198,7 @@
         "published": "2026-11-26T12:20:50Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.757,
+        "score": 0.698,
         "summary_source": "feed",
         "related": []
       },
@@ -1214,7 +1214,7 @@
         "published": "2026-11-26T12:02:57Z",
         "first_seen": "2026-11-26T14:46:21Z",
         "importance": null,
-        "score": 0.752,
+        "score": 0.694,
         "summary_source": "feed",
         "related": []
       },
@@ -1230,7 +1230,7 @@
         "published": "2026-11-26T08:30:00Z",
         "first_seen": "2026-11-26T10:45:17Z",
         "importance": null,
-        "score": 0.703,
+        "score": 0.648,
         "summary_source": "feed",
         "related": []
       },
@@ -1246,7 +1246,7 @@
         "published": "2026-11-25T18:58:25Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.542,
+        "score": 0.499,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1262,7 @@
         "published": "2026-11-25T16:58:07Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.521,
+        "score": 0.48,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1278,7 @@
         "published": "2026-11-25T15:00:00Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.502,
+        "score": 0.463,
         "summary_source": "feed",
         "related": []
       }
@@ -1296,7 +1296,7 @@
         "published": "2026-11-27T13:56:43Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.239,
+        "score": 1.142,
         "summary_source": "feed",
         "related": []
       },
@@ -1312,7 +1312,7 @@
         "published": "2026-11-25T18:24:42Z",
         "first_seen": "2026-11-25T22:41:18Z",
         "importance": null,
-        "score": 0.536,
+        "score": 0.494,
         "summary_source": "feed",
         "related": []
       },
@@ -1328,7 +1328,7 @@
         "published": "2026-11-25T17:00:07Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.521,
+        "score": 0.481,
         "summary_source": "feed",
         "related": []
       },
@@ -1344,7 +1344,7 @@
         "published": "2026-11-25T15:00:03Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.502,
+        "score": 0.463,
         "summary_source": "feed",
         "related": []
       },
@@ -1360,7 +1360,7 @@
         "published": "2026-11-24T18:03:37Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.335,
+        "score": 0.309,
         "summary_source": "feed",
         "related": []
       },
@@ -1376,7 +1376,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.328,
+        "score": 0.303,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1392,7 @@
         "published": "2026-11-26T05:00:00Z",
         "first_seen": "2026-11-26T06:49:30Z",
         "importance": null,
-        "score": 0.328,
+        "score": 0.303,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1408,7 @@
         "published": "2026-11-24T14:48:57Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.315,
+        "score": 0.29,
         "summary_source": "feed",
         "related": []
       }
@@ -1426,7 +1426,7 @@
         "published": "2026-11-27T08:00:01Z",
         "first_seen": "2026-11-27T10:41:39Z",
         "importance": null,
-        "score": 1.105,
+        "score": 1.019,
         "summary_source": "feed",
         "related": []
       },
@@ -1442,7 +1442,7 @@
         "published": "2026-11-25T18:26:19Z",
         "first_seen": "2026-11-25T18:35:53Z",
         "importance": null,
-        "score": 0.536,
+        "score": 0.494,
         "summary_source": "feed",
         "related": []
       },
@@ -1458,7 +1458,7 @@
         "published": "2026-11-24T22:35:05Z",
         "first_seen": "2026-11-24T22:43:19Z",
         "importance": null,
-        "score": 0.366,
+        "score": 0.337,
         "summary_source": "feed",
         "related": []
       },
@@ -1474,7 +1474,7 @@
         "published": "2026-11-24T19:43:49Z",
         "first_seen": "2026-11-24T22:43:19Z",
         "importance": null,
-        "score": 0.346,
+        "score": 0.319,
         "summary_source": "feed",
         "related": []
       },
@@ -1490,7 +1490,7 @@
         "published": "2026-11-20T21:52:51Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.057,
+        "score": 0.052,
         "summary_source": "feed",
         "related": []
       }
@@ -1508,7 +1508,7 @@
         "published": "2026-11-25T12:00:49Z",
         "first_seen": "2026-11-25T14:50:49Z",
         "importance": null,
-        "score": 0.474,
+        "score": 0.437,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,7 +1524,7 @@
         "published": "2026-11-25T12:00:09Z",
         "first_seen": "2026-11-25T14:50:49Z",
         "importance": null,
-        "score": 0.474,
+        "score": 0.437,
         "summary_source": "feed",
         "related": []
       },
@@ -1540,7 +1540,7 @@
         "published": "2026-11-24T18:30:42Z",
         "first_seen": "2026-11-24T18:41:14Z",
         "importance": null,
-        "score": 0.338,
+        "score": 0.312,
         "summary_source": "feed",
         "related": []
       },
@@ -1556,7 +1556,7 @@
         "published": "2026-11-24T12:00:48Z",
         "first_seen": "2026-11-24T14:47:20Z",
         "importance": null,
-        "score": 0.298,
+        "score": 0.275,
         "summary_source": "feed",
         "related": []
       },
@@ -1572,7 +1572,7 @@
         "published": "2026-11-24T12:00:21Z",
         "first_seen": "2026-11-24T14:47:20Z",
         "importance": null,
-        "score": 0.298,
+        "score": 0.275,
         "summary_source": "feed",
         "related": []
       },
@@ -1588,7 +1588,7 @@
         "published": "2026-11-23T01:25:53Z",
         "first_seen": "2026-11-23T02:44:14Z",
         "importance": null,
-        "score": 0.153,
+        "score": 0.141,
         "summary_source": "feed",
         "related": []
       },
@@ -1604,12 +1604,44 @@
         "published": "2026-11-20T00:26:03Z",
         "first_seen": "2026-11-21T23:30:38Z",
         "importance": null,
-        "score": 0.038,
+        "score": 0.035,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "f87358350beb",
+        "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+        "summary": "Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them. New projects enable cacheComponents and partialPrefetching.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-11-30T06:46:00Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.979,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "24dfae982c1f",
+        "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+        "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-11-30T06:31:00Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.96,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "7a401df25552",
         "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
@@ -1622,7 +1654,7 @@
         "published": "2026-11-29T08:08:00Z",
         "first_seen": "2026-11-29T10:42:57Z",
         "importance": null,
-        "score": 2.791,
+        "score": 2.573,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,7 +1670,7 @@
         "published": "2026-11-28T16:00:00Z",
         "first_seen": "2026-11-28T18:28:29Z",
         "importance": null,
-        "score": 2.046,
+        "score": 1.886,
         "summary_source": "feed",
         "related": []
       },
@@ -1654,7 +1686,7 @@
         "published": "2026-11-28T10:08:00Z",
         "first_seen": "2026-11-28T10:39:41Z",
         "importance": null,
-        "score": 1.827,
+        "score": 1.685,
         "summary_source": "feed",
         "related": []
       },
@@ -1670,7 +1702,7 @@
         "published": "2026-11-28T07:57:00Z",
         "first_seen": "2026-11-28T10:39:41Z",
         "importance": null,
-        "score": 1.752,
+        "score": 1.615,
         "summary_source": "feed",
         "related": []
       },
@@ -1686,7 +1718,7 @@
         "published": "2026-11-28T06:47:00Z",
         "first_seen": "2026-11-28T10:39:41Z",
         "importance": null,
-        "score": 1.713,
+        "score": 1.579,
         "summary_source": "feed",
         "related": []
       },
@@ -1702,44 +1734,108 @@
         "published": "2026-11-27T14:36:00Z",
         "first_seen": "2026-11-27T14:42:48Z",
         "importance": null,
-        "score": 1.254,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "fe3c28e656a2",
-        "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-        "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-11-27T14:35:00Z",
-        "first_seen": "2026-11-27T14:42:48Z",
-        "importance": null,
-        "score": 1.254,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c51243c26956",
-        "title": "Grafana Begins Its Biggest UI Refresh Since Version 7",
-        "summary": "Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy to its observability platform. By Craig Risi",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/11/grfana-ui-refresh/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-11-27T12:00:00Z",
-        "first_seen": "2026-11-27T14:42:48Z",
-        "importance": null,
-        "score": 1.193,
+        "score": 1.157,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "98209bbbf24a",
+        "title": "Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 (Jane Margolies/New York Times)",
+        "summary": "Jane Margolies / New York Times : Report: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's office market is on track for its strongest year since 2000 — The artificial intelligence boom is on track to help lift Manhattan's office market to…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261130/p3",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-30T06:35:25Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.569,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "5ddc4a63bd39",
+        "title": "UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches (Matthew Martin/Semafor)",
+        "summary": "Matthew Martin / Semafor : UAE-based fintech Ziina raised $52M led by Altos Ventures and Spice Expeditions at a $500M+ valuation for Middle East expansion and new banking product launches — UAE-based fintech Ziina raised $52 million from a US-led group of investors at a…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261130/p2",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-30T06:15:00Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.545,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "60dd5f3e1fc0",
+        "title": "A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal)",
+        "summary": "Wall Street Journal : A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns — The deal, which would be the biggest ever, could come before the end of the year — SpaceX and…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261130/p1",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-30T05:55:00Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.523,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "02425c3f6beb",
+        "title": "South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% (Yi Whan-woo/The Korea Times)",
+        "summary": "Yi Whan-woo / The Korea Times : South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% — President Lee Jae Myung defended a greater government role in industrial development…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261129/p20",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-30T04:15:00Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.411,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "07aa94f1d2cf",
+        "title": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
+        "summary": "Juro Osawa / The Information : Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 — AI data startup Mercor is planning to open an office in Asia next year as it seeks to…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261129/p19",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-30T03:40:01Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.373,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "f7761a6b3bce",
+        "title": "Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO (Kelcee Griffis/Bloomberg)",
+        "summary": "Kelcee Griffis / Bloomberg : Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO — Microchip Technology Inc. said Sunday it will spin off its data center-focused business…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261129/p18",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-11-30T03:10:00Z",
+        "first_seen": "2026-11-30T07:02:37Z",
+        "importance": null,
+        "score": 3.341,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "561c45261801",
         "title": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
@@ -1752,7 +1848,7 @@
         "published": "2026-11-30T02:25:00Z",
         "first_seen": "2026-11-30T02:49:45Z",
         "importance": null,
-        "score": 3.572,
+        "score": 3.293,
         "summary_source": "feed",
         "related": []
       },
@@ -1768,103 +1864,7 @@
         "published": "2026-11-30T00:50:15Z",
         "first_seen": "2026-11-30T02:49:45Z",
         "importance": null,
-        "score": 3.465,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "73b644e0761a",
-        "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
-        "summary": "Greg Otto / CyberScoop : 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261129/p15",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T22:25:00Z",
-        "first_seen": "2026-11-29T22:32:11Z",
-        "importance": null,
-        "score": 3.307,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3fe138b54da1",
-        "title": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
-        "summary": "Luke Fountain / CNBC : SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service — Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261129/p14",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T19:55:02Z",
-        "first_seen": "2026-11-29T22:32:11Z",
-        "importance": null,
-        "score": 3.151,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8bbd1cce14df",
-        "title": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
-        "summary": "Matt Burgess / Wired : A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans — Don't want some creep filming you with smart glasses? You're not alone.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261129/p13",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T19:30:02Z",
-        "first_seen": "2026-11-29T22:32:11Z",
-        "importance": null,
-        "score": 3.126,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e24a9a6fb04a",
-        "title": "Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern \"interpersonal challenges\", and relationship advice can inflame user emotions (Kashmir Hill/New York Times)",
-        "summary": "Kashmir Hill / New York Times : Internal OpenAI doc: ~15% of ChatGPT chats seek life advice, of which ~50% concern “interpersonal challenges”, and relationship advice can inflame user emotions — Kyle wanted to meet the woman he could spend the rest of his life with.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261129/p12",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T18:50:01Z",
-        "first_seen": "2026-11-29T22:32:11Z",
-        "importance": null,
-        "score": 3.086,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7fd3cbf30fc1",
-        "title": "Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information)",
-        "summary": "The Information : Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late — Good morning! Phoebe and Qianer here.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261129/p11",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T18:10:00Z",
-        "first_seen": "2026-11-29T18:30:14Z",
-        "importance": null,
-        "score": 3.047,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "340601478e95",
-        "title": "Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more (Truman Dickerson/Business Insider)",
-        "summary": "Truman Dickerson / Business Insider : Leopold Aschenbrenner's leaked Q3 letter goes viral: Gavin Baker praises it while Musk and others doubt its timelines, its claim that AI erases moats, and more — Leopold Aschenbrenner's Q3 letter to investors, which was leaked on X, is…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261129/p10",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-11-29T17:35:01Z",
-        "first_seen": "2026-11-29T18:30:14Z",
-        "importance": null,
-        "score": 3.013,
+        "score": 3.195,
         "summary_source": "feed",
         "related": []
       }
@@ -1872,24 +1872,57 @@
   },
   "emerging": [
     {
-      "term": "countries",
+      "term": "state",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "4dbafe823285",
+        "250089366b84",
+        "99b158498dce"
+      ],
+      "score": 5.25
+    },
+    {
+      "term": "china",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "01bd436a6101",
-        "4b1869ee818e",
-        "0d3d92a7bfdb"
+        "ff095056209a",
+        "3acdef2e1d39",
+        "eec4c99d6523"
       ],
       "score": 4.38
     },
     {
-      "term": "internal",
+      "term": "planned",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "3acdef2e1d39",
-        "fe3c28e656a2",
-        "e24a9a6fb04a"
+        "db51bc1400fc",
+        "f87358350beb",
+        "f7761a6b3bce"
+      ],
+      "score": 4.04
+    },
+    {
+      "term": "proposes",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "56690f6e60c3",
+        "139fbc7a1afd",
+        "24dfae982c1f"
+      ],
+      "score": 3.75
+    },
+    {
+      "term": "october",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "169ccf1d009d",
+        "b97506fd2fc6",
+        "f87358350beb"
       ],
       "score": 3.5
     },
@@ -1904,28 +1937,6 @@
       "score": 3.5
     },
     {
-      "term": "since",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "8e9cd5650c59",
-        "c51243c26956",
-        "561c45261801"
-      ],
-      "score": 3.28
-    },
-    {
-      "term": "state",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "4dbafe823285",
-        "250089366b84",
-        "99b158498dce"
-      ],
-      "score": 3.28
-    },
-    {
       "term": "deployed",
       "sources": 3,
       "sectors": 3,
@@ -1933,17 +1944,6 @@
         "4dbafe823285",
         "4b1869ee818e",
         "2939245102eb"
-      ],
-      "score": 3.09
-    },
-    {
-      "term": "online",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "abab687ab09b",
-        "6d1eab25b22b",
-        "73b644e0761a"
       ],
       "score": 3.09
     },
@@ -1976,9 +1976,9 @@
         "sector": "AI",
         "source": "Import AI",
         "url": "https://importai.substack.com/feed",
-        "status": "error",
-        "entries": 0,
-        "error": "HTTP 403"
+        "status": "ok",
+        "entries": 1,
+        "error": null
       },
       {
         "sector": "AI",
@@ -2112,9 +2112,9 @@
         "sector": "Biotech",
         "source": "Fierce Biotech",
         "url": "https://www.fiercebiotech.com/rss/xml",
-        "status": "ok",
-        "entries": 4,
-        "error": null
+        "status": "error",
+        "entries": 0,
+        "error": "HTTP 403"
       },
       {
         "sector": "Telecommunications",
@@ -2236,7 +2236,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 7,
+      "new_items": 10,
       "summarised": 0
     }
   },
