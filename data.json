@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generated_at": "2026-12-05T23:30:36Z",
-  "last_updated": "2026-12-05 23:30 UTC",
-  "is_sunday_edition": false,
+  "generated_at": "2026-12-06T09:33:06Z",
+  "last_updated": "2026-12-06 09:33 UTC",
+  "is_sunday_edition": true,
   "priority_sectors": [
     "AI",
     "Semiconductors",
@@ -10,86 +10,86 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "8 feed(s) returned no items; see Feed status at the bottom of the page."
+    "7 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
     {
-      "id": "d079242f8631",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems.",
+      "id": "842f71bb289d",
+      "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+      "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "source": "BleepingComputer",
+      "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+      "source": "Fierce Biotech",
       "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-05T20:33:30Z",
-      "first_seen": "2026-12-05T23:30:36Z",
+      "sector": "Biotech",
+      "published": null,
+      "first_seen": "2026-12-06T09:33:06Z",
       "importance": null,
-      "score": 3.779,
+      "score": 4.0,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "fa565de76dbc",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.",
+      "id": "13f41e4acbe0",
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob…",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "source": "BleepingComputer",
+      "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+      "source": "InfoQ",
       "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-05T19:29:11Z",
-      "first_seen": "2026-12-05T23:30:36Z",
+      "sector": "Developer Tools",
+      "published": "2026-12-06T05:30:00Z",
+      "first_seen": "2026-12-06T09:33:06Z",
       "importance": null,
-      "score": 3.702,
+      "score": 3.7,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "7f08e0f3aa7e",
-      "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
-      "summary": "Bloomberg : Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% — After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the…",
+      "id": "07d63a10b9cd",
+      "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System",
+      "summary": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system.",
       "why_it_matters": "",
-      "link": "https://www.techmeme.com/261205/p15",
-      "source": "Techmeme",
-      "type": "community",
-      "sector": "Breaking",
-      "published": "2026-12-05T22:55:00Z",
-      "first_seen": "2026-12-05T23:30:36Z",
-      "importance": null,
-      "score": 3.559,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "4ab343ea16fb",
-      "title": "How to choose the right perception for mobile robots",
-      "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.",
-      "why_it_matters": "",
-      "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
-      "source": "The Robot Report",
+      "link": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+      "source": "Quantum Computing Report",
       "type": "news",
-      "sector": "Robotics",
-      "published": "2026-12-05T16:01:05Z",
-      "first_seen": "2026-12-05T23:30:36Z",
+      "sector": "Quantum",
+      "published": "2026-12-06T04:51:33Z",
+      "first_seen": "2026-12-06T09:33:06Z",
       "importance": null,
-      "score": 3.463,
+      "score": 3.654,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "3fb6eb42d4dd",
-      "title": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
-      "summary": "The Information : Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew — Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company…",
+      "id": "975129a85277",
+      "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
+      "summary": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit architectures.",
       "why_it_matters": "",
-      "link": "https://www.techmeme.com/261205/p14",
-      "source": "Techmeme",
-      "type": "community",
-      "sector": "Breaking",
-      "published": "2026-12-05T21:30:00Z",
-      "first_seen": "2026-12-05T23:30:36Z",
+      "link": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+      "source": "Quantum Computing Report",
+      "type": "news",
+      "sector": "Quantum",
+      "published": "2026-12-06T04:13:24Z",
+      "first_seen": "2026-12-06T09:33:06Z",
       "importance": null,
-      "score": 3.463,
+      "score": 3.61,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "b3cd0adce5b9",
+      "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+      "summary": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million).",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2026-12-06T03:00:02Z",
+      "first_seen": "2026-12-06T09:33:06Z",
+      "importance": null,
+      "score": 3.526,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-04T15:30:06Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.16,
+        "score": 1.78,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-04T00:00:00Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.602,
+        "score": 1.321,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-03T15:55:32Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.372,
+        "score": 1.131,
         "summary_source": "none",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-03T05:01:31Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.112,
+        "score": 0.917,
         "summary_source": "none",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-04T05:00:00Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.059,
+        "score": 0.873,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-04T05:00:00Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.059,
+        "score": 0.873,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-04T05:00:00Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.059,
+        "score": 0.873,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-02T15:59:23Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.865,
+        "score": 0.713,
         "summary_source": "none",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-12-04T23:00:00Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.495,
+        "score": 2.057,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-12-04T15:00:00Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.139,
+        "score": 1.763,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-04T14:26:55Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.116,
+        "score": 1.744,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-04T08:52:11Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.901,
+        "score": 1.567,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-04T08:39:28Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.893,
+        "score": 1.56,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-04T08:01:51Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.87,
+        "score": 1.542,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-04T08:01:46Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.87,
+        "score": 1.542,
         "summary_source": "feed",
         "related": []
       },
@@ -350,12 +350,76 @@
         "published": "2026-12-03T21:16:52Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.521,
+        "score": 1.253,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "07d63a10b9cd",
+        "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System",
+        "summary": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-06T04:51:33Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.654,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "975129a85277",
+        "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
+        "summary": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit architectures.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-06T04:13:24Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.61,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "7ec81a2e89d5",
+        "title": "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Statement of Intent",
+        "summary": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-06T04:11:37Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.608,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "0d4a6cad453f",
+        "title": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-Scale Photonic Quantum Testbed",
+        "summary": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-06T02:39:36Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.503,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "26e9a5418863",
         "title": "U.S. Department of Energy Launches $20 Million Genesis Mission Platform R&D Partnerships Call Open to Quantum-AI and Modeling Teams",
@@ -368,7 +432,7 @@
         "published": "2026-12-05T06:08:04Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 2.863,
+        "score": 2.359,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +448,7 @@
         "published": "2026-12-05T05:41:56Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 2.839,
+        "score": 2.34,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +464,7 @@
         "published": "2026-12-05T05:16:41Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 2.816,
+        "score": 2.321,
         "summary_source": "feed",
         "related": []
       },
@@ -416,71 +480,7 @@
         "published": "2026-12-05T05:05:31Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 2.806,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1f40063b94d3",
-        "title": "VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push",
-        "summary": "VTT is building the €500 million Kvanttinova Hub in Espoo, Finland, a 5,000-square-meter cleanroom for semiconductor, photonics, and quantum technology, set to open in 2029.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-05T02:59:21Z",
-        "first_seen": "2026-12-05T03:11:16Z",
-        "importance": null,
-        "score": 2.694,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a6818a0e3aaf",
-        "title": "Sarborg Initiates Quantum-Enhanced Gene Regulatory Network Program Using D-Wave Annealing Systems",
-        "summary": "Sarborg Limited, an agentic AI and quantum computing signature intelligence company, has initiated a quantum-enhanced gene regulatory network inference program in collaboration with D-Wave Quantum Inc.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/sarborg-initiates-quantum-enhanced-gene-regulatory-network-program-using-d-wave-annealing-systems/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-05T00:13:04Z",
-        "first_seen": "2026-12-05T03:11:16Z",
-        "importance": null,
-        "score": 2.554,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ae17a3b40ffa",
-        "title": "Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×",
-        "summary": "Silent Waves, a Grenoble-based company specializing in cryogenic amplification, has secured €8 million ($8.65 million USD) in funding. This investment will be used to construct L’Arsenal, a new cleanroom facility.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-04T04:03:00Z",
-        "first_seen": "2026-12-04T10:50:59Z",
-        "importance": null,
-        "score": 1.732,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "18a698c088d7",
-        "title": "DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion",
-        "summary": "DevCo Partners has successfully raised €1.1 billion (1.19 billion USD) in a continuation fund to further support the expansion of Bluefors, a Finnish manufacturer of dilution refrigerators.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-04T03:49:38Z",
-        "first_seen": "2026-12-04T10:50:59Z",
-        "importance": null,
-        "score": 1.725,
+        "score": 2.312,
         "summary_source": "feed",
         "related": []
       }
@@ -498,7 +498,7 @@
         "published": "2026-12-05T20:33:30Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.779,
+        "score": 3.115,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +514,7 @@
         "published": "2026-12-05T19:29:11Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.702,
+        "score": 3.051,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +530,7 @@
         "published": "2026-12-05T15:05:15Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.401,
+        "score": 2.803,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +546,7 @@
         "published": "2026-12-05T14:10:19Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 3.342,
+        "score": 2.754,
         "summary_source": "none",
         "related": []
       },
@@ -562,7 +562,7 @@
         "published": "2026-12-04T22:03:12Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.45,
+        "score": 2.019,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +578,7 @@
         "published": "2026-12-04T21:56:42Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.445,
+        "score": 2.015,
         "summary_source": "feed",
         "related": []
       },
@@ -594,7 +594,7 @@
         "published": "2026-12-04T19:18:19Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.324,
+        "score": 1.915,
         "summary_source": "feed",
         "related": []
       },
@@ -610,7 +610,7 @@
         "published": "2026-12-04T18:09:49Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.273,
+        "score": 1.874,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-03T18:19:00Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.436,
+        "score": 1.184,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-03T16:44:38Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.393,
+        "score": 1.149,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-03T02:00:00Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.049,
+        "score": 0.865,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-02T14:00:00Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.833,
+        "score": 0.686,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-12-02T04:08:48Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.689,
+        "score": 0.568,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +708,7 @@
         "published": "2026-12-01T15:45:53Z",
         "first_seen": "2026-12-01T18:11:13Z",
         "importance": null,
-        "score": 0.543,
+        "score": 0.447,
         "summary_source": "feed",
         "related": []
       },
@@ -724,12 +724,44 @@
         "published": "2026-12-01T11:00:00Z",
         "first_seen": "2026-12-01T18:11:13Z",
         "importance": null,
-        "score": 0.495,
+        "score": 0.408,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "b3cd0adce5b9",
+        "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+        "summary": "BEVs are up again, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 8% year over year (YoY) globally in October, ending the month at around 2.08 million units, not that far from the all-time record set last December (2.17 million).",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-06T03:00:02Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.526,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "81343975c505",
+        "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+        "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increase year over year (YoY).",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-06T00:43:16Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.375,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "4b756e08ec7c",
         "title": "Africa’s Growing Electric Motorcycle Manufacturing Sector Is Driving Increased Local Component Contribution, Creating Much Needed Jobs, and Lowering Costs for Riders",
@@ -742,7 +774,7 @@
         "published": "2026-12-05T14:49:40Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.384,
+        "score": 2.789,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +790,7 @@
         "published": "2026-12-05T14:47:29Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.382,
+        "score": 2.787,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +806,7 @@
         "published": "2026-12-05T13:45:18Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 3.315,
+        "score": 2.732,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +822,7 @@
         "published": "2026-12-05T04:21:11Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 2.766,
+        "score": 2.28,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +838,7 @@
         "published": "2026-12-05T02:19:32Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.66,
+        "score": 2.193,
         "summary_source": "feed",
         "related": []
       },
@@ -822,39 +854,7 @@
         "published": "2026-12-05T01:56:48Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.641,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2c701a24cdbd",
-        "title": "The Future of Driving Down Under — Will It Be Just Like GTA 6?",
-        "summary": "According to my two grandsons playing GTA 6, EVs are just normal cars. Is that where Australia is heading?",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/04/the-future-of-driving-down-under-will-it-be-just-like-gta-6/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-05T01:29:43Z",
-        "first_seen": "2026-12-05T03:11:16Z",
-        "importance": null,
-        "score": 2.618,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3391e087d678",
-        "title": "“Groundhog Day” Climate Talks Leave Shipping Industry Adrift",
-        "summary": "T&E calls on progressive states to step into the vacuum and build a coalition of the willing, as talks break down at the International Maritime Organization under US pressure.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/04/groundhog-day-climate-talks-leave-shipping-industry-adrift/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-05T00:30:51Z",
-        "first_seen": "2026-12-05T03:11:16Z",
-        "importance": null,
-        "score": 2.569,
+        "score": 2.177,
         "summary_source": "feed",
         "related": []
       }
@@ -872,7 +872,7 @@
         "published": "2026-12-04T16:01:05Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.181,
+        "score": 1.798,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +888,7 @@
         "published": "2026-12-04T15:13:18Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.148,
+        "score": 1.771,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-12-04T14:02:22Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.1,
+        "score": 1.731,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +920,7 @@
         "published": "2026-12-04T13:57:49Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.097,
+        "score": 1.728,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +936,7 @@
         "published": "2026-12-04T03:44:13Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.722,
+        "score": 1.419,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +952,7 @@
         "published": "2026-12-04T01:34:19Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.652,
+        "score": 1.361,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +968,7 @@
         "published": "2026-12-03T15:35:06Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.363,
+        "score": 1.123,
         "summary_source": "feed",
         "related": []
       },
@@ -984,7 +984,7 @@
         "published": "2026-12-03T14:48:09Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.342,
+        "score": 1.106,
         "summary_source": "feed",
         "related": []
       }
@@ -1002,7 +1002,7 @@
         "published": "2026-12-04T09:36:56Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 1.928,
+        "score": 1.589,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1018,7 @@
         "published": "2026-12-03T21:00:33Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.513,
+        "score": 1.247,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-12-03T20:27:41Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 1.497,
+        "score": 1.234,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-12-03T16:05:59Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.376,
+        "score": 1.134,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-12-03T15:00:00Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.347,
+        "score": 1.111,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1082,7 @@
         "published": "2026-12-02T19:49:19Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 0.931,
+        "score": 0.768,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-02T07:52:04Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.74,
+        "score": 0.61,
         "summary_source": "feed",
         "related": []
       },
@@ -1114,12 +1114,28 @@
         "published": "2026-12-01T20:59:00Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.6,
+        "score": 0.495,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Biotech": [
+      {
+        "id": "842f71bb289d",
+        "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+        "summary": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott.",
+        "why_it_matters": "",
+        "link": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+        "source": "Fierce Biotech",
+        "type": "news",
+        "sector": "Biotech",
+        "published": null,
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 4.0,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "e958cf318063",
         "title": "'The Top Line': What went down at London Life Sciences Week?",
@@ -1132,7 +1148,7 @@
         "published": null,
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.434,
+        "score": 2.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1164,7 @@
         "published": null,
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.434,
+        "score": 2.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1180,7 @@
         "published": null,
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.434,
+        "score": 2.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1196,7 @@
         "published": null,
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.434,
+        "score": 2.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1212,7 @@
         "published": "2026-12-04T19:34:27Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.336,
+        "score": 1.925,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1228,7 @@
         "published": "2026-12-04T18:59:07Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.31,
+        "score": 1.904,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,23 +1244,7 @@
         "published": "2026-12-04T17:17:37Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.236,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7d7a217af739",
-        "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-        "summary": "The FDA approved a Roche treatment for the most common form of lupus that is being targeted by a number of pharma giants.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-04T17:11:38Z",
-        "first_seen": "2026-12-04T21:42:27Z",
-        "importance": null,
-        "score": 2.231,
+        "score": 1.843,
         "summary_source": "feed",
         "related": []
       }
@@ -1262,7 +1262,7 @@
         "published": "2026-12-04T15:08:21Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.145,
+        "score": 1.768,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1278,7 @@
         "published": "2026-12-04T14:44:17Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.128,
+        "score": 1.754,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1294,7 @@
         "published": "2026-12-04T14:00:00Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.098,
+        "score": 1.729,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1310,7 @@
         "published": "2026-12-04T13:00:00Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.058,
+        "score": 1.696,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1326,7 @@
         "published": "2026-12-04T08:33:19Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.889,
+        "score": 1.557,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1342,7 @@
         "published": "2026-12-03T19:44:27Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.476,
+        "score": 1.217,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1358,7 @@
         "published": "2026-12-03T17:07:04Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.404,
+        "score": 1.157,
         "summary_source": "feed",
         "related": []
       },
@@ -1374,7 +1374,7 @@
         "published": "2026-12-03T15:33:36Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 1.362,
+        "score": 1.123,
         "summary_source": "feed",
         "related": []
       }
@@ -1392,7 +1392,7 @@
         "published": "2026-12-05T16:01:05Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.463,
+        "score": 2.854,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1408,7 @@
         "published": "2026-12-04T23:33:53Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.522,
+        "score": 2.079,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-12-04T19:25:21Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.329,
+        "score": 1.92,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-12-04T17:00:01Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.223,
+        "score": 1.832,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-12-03T22:58:50Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.571,
+        "score": 1.295,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1472,7 @@
         "published": "2026-12-03T20:12:30Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.49,
+        "score": 1.228,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,7 +1488,7 @@
         "published": "2026-12-02T22:37:42Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 0.983,
+        "score": 0.81,
         "summary_source": "feed",
         "related": []
       },
@@ -1504,7 +1504,7 @@
         "published": "2026-12-02T17:34:07Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 0.892,
+        "score": 0.735,
         "summary_source": "feed",
         "related": []
       }
@@ -1522,7 +1522,7 @@
         "published": "2026-12-05T00:04:57Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.548,
+        "score": 2.1,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1538,7 @@
         "published": "2026-12-04T23:38:28Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.526,
+        "score": 2.082,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-12-04T13:00:31Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.059,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1570,7 @@
         "published": "2026-12-03T20:38:31Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.502,
+        "score": 1.238,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1586,7 @@
         "published": "2026-12-03T20:30:16Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.498,
+        "score": 1.235,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1602,7 @@
         "published": "2026-12-01T20:39:48Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.596,
+        "score": 0.492,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1618,7 @@
         "published": "2026-12-01T16:00:36Z",
         "first_seen": "2026-12-01T18:11:13Z",
         "importance": null,
-        "score": 0.545,
+        "score": 0.449,
         "summary_source": "feed",
         "related": []
       },
@@ -1634,7 +1634,7 @@
         "published": "2026-12-01T08:07:05Z",
         "first_seen": "2026-12-01T18:11:13Z",
         "importance": null,
-        "score": 0.468,
+        "score": 0.386,
         "summary_source": "feed",
         "related": []
       }
@@ -1652,7 +1652,7 @@
         "published": "2026-12-04T20:51:06Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.394,
+        "score": 1.973,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1668,7 @@
         "published": "2026-12-04T18:40:01Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.295,
+        "score": 1.892,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1684,7 @@
         "published": "2026-12-04T12:00:39Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.019,
+        "score": 1.664,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1700,7 @@
         "published": "2026-12-04T12:00:14Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 2.019,
+        "score": 1.664,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1716,7 @@
         "published": "2026-12-04T00:38:56Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.623,
+        "score": 1.337,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1732,7 @@
         "published": "2026-12-03T14:30:51Z",
         "first_seen": "2026-12-05T03:11:16Z",
         "importance": null,
-        "score": 1.335,
+        "score": 1.1,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,7 +1748,7 @@
         "published": "2026-12-02T12:00:59Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.801,
+        "score": 0.661,
         "summary_source": "feed",
         "related": []
       },
@@ -1764,12 +1764,28 @@
         "published": "2026-12-02T12:00:04Z",
         "first_seen": "2026-12-02T17:05:30Z",
         "importance": null,
-        "score": 0.801,
+        "score": 0.66,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "13f41e4acbe0",
+        "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+        "summary": "At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob…",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-06T05:30:00Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.7,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "7373f7af26f1",
         "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
@@ -1782,7 +1798,7 @@
         "published": "2026-12-05T12:00:00Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 3.205,
+        "score": 2.641,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1814,7 @@
         "published": "2026-12-05T05:42:00Z",
         "first_seen": "2026-12-05T14:46:12Z",
         "importance": null,
-        "score": 2.839,
+        "score": 2.34,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1830,7 @@
         "published": "2026-12-04T15:41:00Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.167,
+        "score": 1.786,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1846,7 @@
         "published": "2026-12-04T14:33:00Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.121,
+        "score": 1.748,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1862,7 @@
         "published": "2026-12-04T12:00:00Z",
         "first_seen": "2026-12-04T21:42:27Z",
         "importance": null,
-        "score": 2.019,
+        "score": 1.664,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,7 +1878,7 @@
         "published": "2026-12-04T10:33:00Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.963,
+        "score": 1.618,
         "summary_source": "feed",
         "related": []
       },
@@ -1878,28 +1894,76 @@
         "published": "2026-12-04T08:40:00Z",
         "first_seen": "2026-12-04T10:50:59Z",
         "importance": null,
-        "score": 1.893,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "443b48e4efb9",
-        "title": "Presentation: The Hidden Power of Boring Problems",
-        "summary": "Yinka Omole discusses why predictions of programming's demise miss the mark.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-04T08:20:00Z",
-        "first_seen": "2026-12-04T10:50:59Z",
-        "importance": null,
-        "score": 1.881,
+        "score": 1.561,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "a3cc46fa534e",
+        "title": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
+        "summary": "Delphine Strauss / Financial Times : Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important — Soft skills that cannot be replicated by technology may become more important in…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261206/p4",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-06T07:00:01Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.427,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "f0fc17968988",
+        "title": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
+        "summary": "Sarah Basford Canales / The Guardian : Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261206/p3",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-06T06:50:03Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.416,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "84dacb08959b",
+        "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+        "summary": "Financial Times : Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261206/p2",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-06T06:15:00Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.378,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "51e731e3a5c5",
+        "title": "Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
+        "summary": "Payton Turkeltaub / Variety : Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally — “Fortnite's” Out of Time event, which featured a one-time concert by Drake, drew more than…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261206/p1",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-06T05:50:01Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 3.351,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "7f08e0f3aa7e",
         "title": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
@@ -1912,8 +1976,24 @@
         "published": "2026-12-05T22:55:00Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.559,
+        "score": 2.933,
         "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "89139bc485cc",
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-06T04:03:56Z",
+        "first_seen": "2026-12-06T09:33:06Z",
+        "importance": null,
+        "score": 2.879,
+        "summary_source": "none",
         "related": []
       },
       {
@@ -1928,195 +2008,113 @@
         "published": "2026-12-05T21:30:00Z",
         "first_seen": "2026-12-05T23:30:36Z",
         "importance": null,
-        "score": 3.463,
+        "score": 2.854,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "b93a6a104fe0",
-        "title": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
-        "summary": "Bloomberg : Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors — As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about…",
+        "id": "9acd4fb3e93b",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "summary": "",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261205/p13",
-        "source": "Techmeme",
+        "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "source": "Hacker News",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-05T19:55:01Z",
-        "first_seen": "2026-12-05T23:30:36Z",
+        "published": "2026-12-06T02:14:12Z",
+        "first_seen": "2026-12-06T09:33:06Z",
         "importance": null,
-        "score": 3.359,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4202f2094851",
-        "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
-        "summary": "Anthropic : Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261205/p12",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-05T17:35:01Z",
-        "first_seen": "2026-12-05T23:30:36Z",
-        "importance": null,
-        "score": 3.212,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3e5162f5d10d",
-        "title": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
-        "summary": "Julie Bort / TechCrunch : OpenAI CFO says its ad business “annualized a $3B run rate” off Cyber Monday, “less than a month” after hitting $2B, but “it will take a bit” to become steady — OpenAI had reached about $50 billion in annualized revenue by the end of November, sources…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261205/p11",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-05T16:45:01Z",
-        "first_seen": "2026-12-05T23:30:36Z",
-        "importance": null,
-        "score": 3.161,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d056922c8823",
-        "title": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
-        "summary": "Alex Wickham / Bloomberg : The head of MI6 calls for “crisis hotlines” between the West and China on AI and says the world should prepare for “a period of broad, complex cyber disruption” — The head of Britain's foreign intelligence service, MI6, has called for crisis hotlines…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261205/p10",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-05T16:01:44Z",
-        "first_seen": "2026-12-05T23:30:36Z",
-        "importance": null,
-        "score": 3.117,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "366c8aec26bb",
-        "title": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
-        "summary": "K. Oanh Ha / Bloomberg : A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally — In 2023, Jace Colvin was busy running her massage business.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261205/p8",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-05T12:05:00Z",
-        "first_seen": "2026-12-05T14:46:12Z",
-        "importance": null,
-        "score": 2.889,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7c12052f719b",
-        "title": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
-        "summary": "Bloomberg : Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China — Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261205/p7",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-05T08:05:01Z",
-        "first_seen": "2026-12-05T14:46:12Z",
-        "importance": null,
-        "score": 2.675,
-        "summary_source": "feed",
+        "score": 2.78,
+        "summary_source": "none",
         "related": []
       }
     ]
   },
   "emerging": [
     {
-      "term": "busy",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "6c47b0f2e6e3",
-        "03fa1c797eee",
-        "366c8aec26bb"
-      ],
-      "score": 6.56
-    },
-    {
-      "term": "internet",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "fa565de76dbc",
-        "eb15fb40c8ef",
-        "4202f2094851"
-      ],
-      "score": 5.83
-    },
-    {
-      "term": "become",
+      "term": "record",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "1880c078baa1",
-        "793334fb3425",
-        "c392aabbfc6a"
-      ],
-      "score": 5.6
-    },
-    {
-      "term": "both",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "fa565de76dbc",
-        "e958cf318063",
-        "366c8aec26bb"
-      ],
-      "score": 5.25
-    },
-    {
-      "term": "push",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "1f40063b94d3",
-        "971c2ede1ff0",
-        "2bd43ac92065"
-      ],
-      "score": 5.25
-    },
-    {
-      "term": "openai confirm",
-      "sources": 2,
-      "sectors": 2,
-      "ids": [
-        "fa565de76dbc",
-        "4202f2094851"
-      ],
-      "score": 5.0
-    },
-    {
-      "term": "round",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "d1d1acbb9021",
-        "dad0b71467ff",
-        "56f9f104972f"
+        "adfdcf746995",
+        "b3cd0adce5b9",
+        "81343975c505"
       ],
       "score": 4.94
     },
     {
-      "term": "lead",
+      "term": "signs",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "07d63a10b9cd",
+        "c648106af17a",
+        "eb15fb40c8ef"
+      ],
+      "score": 4.77
+    },
+    {
+      "term": "investors",
       "sources": 4,
       "sectors": 3,
       "ids": [
-        "a8cb74a5ba52",
-        "793334fb3425",
-        "f320767ff246"
+        "7ec6905c1940",
+        "842f71bb289d",
+        "a593206daeb0"
       ],
-      "score": 4.67
+      "score": 4.38
+    },
+    {
+      "term": "continuous glucose",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "7ec6905c1940",
+        "842f71bb289d"
+      ],
+      "score": 3.89
+    },
+    {
+      "term": "coverage proposal",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "7ec6905c1940",
+        "842f71bb289d"
+      ],
+      "score": 3.89
+    },
+    {
+      "term": "agency",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "07d63a10b9cd",
+        "309df5155b86",
+        "842f71bb289d"
+      ],
+      "score": 3.75
+    },
+    {
+      "term": "mobile robots",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "deb68998850b",
+        "4ab343ea16fb"
+      ],
+      "score": 3.5
+    },
+    {
+      "term": "challenges",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "deb68998850b",
+        "07d6ea7d4272",
+        "793334fb3425"
+      ],
+      "score": 3.28
     }
   ],
   "stock_watch": [],
@@ -2384,9 +2382,9 @@
         "sector": "Breaking",
         "source": "Hacker News",
         "url": "https://hnrss.org/frontpage?points=150",
-        "status": "error",
-        "entries": 0,
-        "error": "<urlopen error timed out>"
+        "status": "ok",
+        "entries": 6,
+        "error": null
       }
     ],
     "ai": {
@@ -2396,7 +2394,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 12,
+      "new_items": 18,
       "summarised": 0
     }
   }
