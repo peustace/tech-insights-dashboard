@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generated_at": "2026-12-13T09:19:55Z",
-  "last_updated": "2026-12-13 09:19 UTC",
-  "is_sunday_edition": true,
+  "generated_at": "2026-12-14T01:25:50Z",
+  "last_updated": "2026-12-14 01:25 UTC",
+  "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
     "Semiconductors",
@@ -14,82 +14,82 @@
   ],
   "top_stories": [
     {
-      "id": "6479b62ef230",
-      "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-      "summary": "AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch and Amazon IVS.",
+      "id": "41a682b378d1",
+      "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+      "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/",
-      "source": "InfoQ",
+      "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+      "source": "Carbon Brief",
       "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-13T06:31:00Z",
-      "first_seen": "2026-12-13T09:19:55Z",
+      "sector": "Energy",
+      "published": "2026-12-14T01:01:00Z",
+      "first_seen": "2026-12-14T01:25:50Z",
       "importance": null,
-      "score": 3.789,
+      "score": 3.968,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "637f91d6b559",
-      "title": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan",
-      "summary": "Maybell Quantum has partnered with South Korean firm SDT Inc. for the exclusive distribution and system integration of its dilution refrigerators in South Korea, alongside regional distribution across Japan, Malaysia, and Taiwan.",
+      "id": "33f5bf3a538f",
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto…",
       "why_it_matters": "",
-      "link": "https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/",
-      "source": "Quantum Computing Report",
+      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+      "source": "SemiEngineering",
       "type": "news",
-      "sector": "Quantum",
-      "published": "2026-12-13T03:26:31Z",
-      "first_seen": "2026-12-13T09:19:55Z",
+      "sector": "Semiconductors",
+      "published": "2026-12-14T00:19:15Z",
+      "first_seen": "2026-12-14T01:25:50Z",
       "importance": null,
-      "score": 3.571,
+      "score": 3.915,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "eda2f1ed565b",
-      "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
-      "summary": "RhymeQ has joined the QuEra Quantum Alliance to develop circuit-free software workflows for QuEra's upcoming fault-tolerant neutral-atom system, Libra, launching on Amazon Braket in 2028.",
+      "id": "1b9e33ff326c",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six…",
       "why_it_matters": "",
-      "link": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/",
-      "source": "Quantum Computing Report",
+      "link": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "source": "SemiEngineering",
       "type": "news",
-      "sector": "Quantum",
-      "published": "2026-12-13T03:01:03Z",
-      "first_seen": "2026-12-13T09:19:55Z",
+      "sector": "Semiconductors",
+      "published": "2026-12-14T00:10:34Z",
+      "first_seen": "2026-12-14T01:25:50Z",
       "importance": null,
-      "score": 3.542,
+      "score": 3.905,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "cfe9e3e418e1",
-      "title": "Is Rivian Going to Really Compete with Tesla with $50 Point-to-Point Driving Assistance?",
-      "summary": "Tesla has been talking about point-to-point self-driving for about a decade.",
+      "id": "8708b079b353",
+      "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+      "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/12/is-rivian-going-to-really-compete-with-tesla-with-50-point-to-point-driving-assistance/",
-      "source": "CleanTechnica",
+      "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/",
+      "source": "STAT",
       "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-13T02:30:40Z",
-      "first_seen": "2026-12-13T09:19:55Z",
+      "sector": "Biotech",
+      "published": "2026-12-13T22:03:48Z",
+      "first_seen": "2026-12-14T01:25:50Z",
       "importance": null,
-      "score": 3.508,
+      "score": 3.749,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "8fbbcd0c00f8",
-      "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
-      "summary": "Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running — Fully automated setups would conduct experiments from A to Z — designing, executing…",
+      "id": "f8d2fe4ea04e",
+      "title": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (Simon Sharwood/The Register)",
+      "summary": "Simon Sharwood / The Register : An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it “found no evidence of a cybersecurity event” — Looks like a bad update is the cause rather than an AI-powered cyberattack — Microsoft's…",
       "why_it_matters": "",
-      "link": "https://www.techmeme.com/261213/p10",
+      "link": "https://www.techmeme.com/261213/p22",
       "source": "Techmeme",
       "type": "community",
       "sector": "Breaking",
-      "published": "2026-12-13T07:00:00Z",
-      "first_seen": "2026-12-13T09:19:55Z",
+      "published": "2026-12-14T01:07:46Z",
+      "first_seen": "2026-12-14T01:25:50Z",
       "importance": null,
-      "score": 3.442,
+      "score": 3.579,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-11T00:00:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.326,
+        "score": 0.973,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-11T00:00:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.326,
+        "score": 0.973,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-10T19:15:09Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.21,
+        "score": 0.888,
         "summary_source": "none",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-10T15:05:52Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.117,
+        "score": 0.82,
         "summary_source": "none",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-10T09:18:08Z",
         "first_seen": "2026-12-10T10:02:34Z",
         "importance": null,
-        "score": 0.999,
+        "score": 0.733,
         "summary_source": "none",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-11T05:00:00Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.876,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-11T05:00:00Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.876,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       },
@@ -220,12 +220,76 @@
         "published": "2026-12-11T05:00:00Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.876,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "33f5bf3a538f",
+        "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+        "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto…",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-14T00:19:15Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.915,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1b9e33ff326c",
+        "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+        "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six…",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-14T00:10:34Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.905,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1d973c10b032",
+        "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+        "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic…",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-14T00:02:00Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.894,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "86e388e51e80",
+        "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+        "summary": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massively Parallel RTL Simulation.” Abstract excerpt “Cycle-accurate RTL simulation is indispensable for hardware development, yet growing design…",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-13T23:54:54Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.885,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "31e553db181e",
         "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
@@ -238,7 +302,7 @@
         "published": "2026-12-11T23:00:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 2.065,
+        "score": 1.515,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +318,7 @@
         "published": "2026-12-11T21:11:05Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.994,
+        "score": 1.463,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +334,7 @@
         "published": "2026-12-11T21:02:24Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.989,
+        "score": 1.459,
         "summary_source": "feed",
         "related": []
       },
@@ -286,76 +350,44 @@
         "published": "2026-12-11T20:53:28Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.983,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3a36f66655f6",
-        "title": "Chip Industry Week In Review",
-        "summary": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/chip-industry-week-in-review-167/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-11T08:01:36Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 1.548,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8be0910033d3",
-        "title": "From Polygons Back To Geometry: Completing The Silicon Photonics Verification Flow",
-        "summary": "Workflows to reconstruct curved geometries, extract true centerlines and width profiles, and execute comprehensive physical verification.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-11T08:01:00Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 1.548,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7efa1824b4e4",
-        "title": "Bel Fuse Expands India Manufacturing as It Diversifies from China",
-        "summary": "Bel Fuse is adding India capacity and a Noida sales hub to diversify from China and attract data center, rail, industrial customers.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-10T23:00:00Z",
-        "first_seen": "2026-12-11T06:51:41Z",
-        "importance": null,
-        "score": 1.301,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "48b46f0880e5",
-        "title": "3C Datalec Merger Drives Americas Expansion from Canada",
-        "summary": "3D Datalec sees skilled labor as the biggest constraint on data center growth, so it plans to train its own engineers in Calgary to serve international customers.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-10T15:18:13Z",
-        "first_seen": "2026-12-11T06:51:41Z",
-        "importance": null,
-        "score": 1.122,
+        "score": 1.455,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "74ca9e0a5595",
+        "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars",
+        "summary": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-13T04:26:22Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 2.67,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "c87a17db4112",
+        "title": "Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation",
+        "summary": "Researchers have developed Coherent-Core Simulation (CCS), a classical framework that reproduces Google's 65-qubit quantum echoes benchmarks in minutes on standard CPUs.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-13T04:26:13Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 2.67,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "637f91d6b559",
         "title": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan",
@@ -368,7 +400,7 @@
         "published": "2026-12-13T03:26:31Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.571,
+        "score": 2.619,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +416,7 @@
         "published": "2026-12-13T03:01:03Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.542,
+        "score": 2.598,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +432,7 @@
         "published": "2026-12-13T02:44:24Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.523,
+        "score": 2.584,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +448,7 @@
         "published": "2026-12-13T02:13:32Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.488,
+        "score": 2.559,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +464,7 @@
         "published": "2026-12-12T07:50:19Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.448,
+        "score": 1.796,
         "summary_source": "feed",
         "related": []
       },
@@ -448,44 +480,28 @@
         "published": "2026-12-12T07:18:25Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.423,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "af3a0ccb6990",
-        "title": "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter Dynamics",
-        "summary": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-12T06:47:51Z",
-        "first_seen": "2026-12-12T21:08:19Z",
-        "importance": null,
-        "score": 2.4,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6479c46af6ac",
-        "title": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte Carlo Algorithms and AI Foundation Models",
-        "summary": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-12T06:38:07Z",
-        "first_seen": "2026-12-12T21:08:19Z",
-        "importance": null,
-        "score": 2.392,
+        "score": 1.778,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "94bdf142b81f",
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-13T15:26:13Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.3,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "e27f47090181",
         "title": "EVE Online data breach exposes players' real-world identities",
@@ -498,7 +514,7 @@
         "published": "2026-12-12T17:50:56Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.969,
+        "score": 2.178,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +530,7 @@
         "published": "2026-12-12T15:16:54Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.826,
+        "score": 2.073,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +546,7 @@
         "published": "2026-12-12T14:10:19Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.766,
+        "score": 2.029,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +562,7 @@
         "published": "2026-12-11T22:06:33Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 2.03,
+        "score": 1.489,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +578,7 @@
         "published": "2026-12-11T20:16:48Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.96,
+        "score": 1.438,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +594,7 @@
         "published": "2026-12-11T19:28:28Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.93,
+        "score": 1.415,
         "summary_source": "feed",
         "related": []
       },
@@ -594,23 +610,7 @@
         "published": "2026-12-11T18:20:25Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.888,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3d64588ea918",
-        "title": "Unpatched critical orjson Python library flaws allow code execution",
-        "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-11T17:48:35Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 1.869,
+        "score": 1.385,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-12T01:10:18Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 2.153,
+        "score": 1.58,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-10T15:36:06Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.128,
+        "score": 0.828,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-10T15:03:03Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.116,
+        "score": 0.819,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-09T18:01:26Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.745,
+        "score": 0.546,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-12-09T14:00:00Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.689,
+        "score": 0.506,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +708,7 @@
         "published": "2026-12-08T16:09:19Z",
         "first_seen": "2026-12-08T17:17:25Z",
         "importance": null,
-        "score": 0.453,
+        "score": 0.332,
         "summary_source": "feed",
         "related": []
       },
@@ -724,12 +724,76 @@
         "published": "2026-12-03T18:19:00Z",
         "first_seen": "2026-12-03T19:07:40Z",
         "importance": null,
-        "score": 0.047,
+        "score": 0.034,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "d5c157c82f4e",
+        "title": "Thanks To Donald Trump, There’s A New World Order In Energy",
+        "summary": "Actions have consequences, even for those who think they are above the law. In 2023, Donald Trump told a group of oil and gas executives — lead by Harold Hamm, the tycoon who spearheaded the use of fracking to unlock hard to reach oil and gas reserves — to pony ... [continued]",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/13/thanks-to-donald-trump-theres-a-new-world-order-in-energy/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-13T16:44:34Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.384,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "3a8a2004222c",
+        "title": "Tesla Investors Are Jumping To SpaceX Just As Tesla’s Good News Piles Up",
+        "summary": "A quick disclaimer before I start, this article has some negative thoughts about Elon Musk and about Tesla. I still support both of them, I’m a Tesla shareholder, I’ve driven electric for 15 years, and I believe in their future.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/13/tesla-investors-are-jumping-to-spacex-just-as-teslas-good-news-piles-up/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-13T16:21:33Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.359,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "8e0a0a9b5ee7",
+        "title": "Enjoy Those (Relatively) Low Gas Prices While You Can",
+        "summary": "An end to the Iran war is nowhere in sight, but drivers in the US are still clinging to their gasmobiles despite the high cost of fuel.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/13/iran-war-fracking-wastewater-fuel-price-us-ev-sales/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-13T16:05:23Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.342,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "bb544fa36222",
+        "title": "A $6 Million Seabed Mining Auction, and No Revenue Share for American Samoa",
+        "summary": "The company that pushed Washington to open seabed leases near American Samoa did not show up to bid. When the auction closed on November 19, Wetstone U.S.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/13/american-samoa-seabed-auction-revenue-share/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-13T15:19:37Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.293,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "cfe9e3e418e1",
         "title": "Is Rivian Going to Really Compete with Tesla with $50 Point-to-Point Driving Assistance?",
@@ -742,7 +806,7 @@
         "published": "2026-12-13T02:30:40Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.508,
+        "score": 2.573,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +822,7 @@
         "published": "2026-12-13T00:34:55Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.38,
+        "score": 2.479,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +838,7 @@
         "published": "2026-12-12T16:35:32Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.898,
+        "score": 2.126,
         "summary_source": "feed",
         "related": []
       },
@@ -790,76 +854,28 @@
         "published": "2026-12-12T15:14:11Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.823,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "014b81083195",
-        "title": "California’s 300 MW of Customer Load Wasn’t 300 MW of Grid Flexibility",
-        "summary": "California’s Enersponse evaluation shows why customer load, estimated demand response and planning capability are different measures of grid flexibility.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/12/californias-300-mw-of-customer-load-wasnt-300-mw-of-grid-flexibility/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-12T14:57:02Z",
-        "first_seen": "2026-12-12T21:08:19Z",
-        "importance": null,
-        "score": 2.808,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f4e92b598223",
-        "title": "Australia Progresses To Its Renewable Energy Target Despite Obstacles & Naysayers",
-        "summary": "Despite the hard data and frequent records in renewable generation being exceeded, there are still some who continue to talk down Australia’s progress towards its renewable energy target.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-12T04:57:17Z",
-        "first_seen": "2026-12-12T21:08:19Z",
-        "importance": null,
-        "score": 2.316,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "77bee0ee835a",
-        "title": "Britain’s Grid Flexibility Savings Are Not a Revenue Forecast",
-        "summary": "Grid flexibility can defer investment and lower system costs. Providers still need contracts and enough margin to deliver the service.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/11/britain-grid-flexibility-savings-not-revenue-forecast/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-11T21:30:43Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 2.007,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "69e75d77a1de",
-        "title": "Could Electrified Flight Become Routine?",
-        "summary": "During my recent visit the XPENG headquarters, I watched the ARIDGE flying car demonstration and the reactions of nearby people. The experience started to make me think that electrified flight could become routine.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/11/could-electrified-flight-become-routine/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-11T21:23:14Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 2.002,
+        "score": 2.071,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Energy": [
+      {
+        "id": "41a682b378d1",
+        "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+        "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor",
+        "why_it_matters": "",
+        "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+        "source": "Carbon Brief",
+        "type": "news",
+        "sector": "Energy",
+        "published": "2026-12-14T01:01:00Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.968,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "852ecaaa4976",
         "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
@@ -872,7 +888,7 @@
         "published": "2026-12-11T12:36:10Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.691,
+        "score": 1.24,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +904,7 @@
         "published": "2026-12-11T12:08:52Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.676,
+        "score": 1.229,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +920,7 @@
         "published": "2026-12-11T10:46:18Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.632,
+        "score": 1.197,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +936,7 @@
         "published": "2026-12-11T08:19:41Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.557,
+        "score": 1.142,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +952,7 @@
         "published": "2026-12-11T06:50:34Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.513,
+        "score": 1.11,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +968,7 @@
         "published": "2026-12-10T13:32:52Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.085,
+        "score": 0.795,
         "summary_source": "feed",
         "related": []
       },
@@ -968,23 +984,7 @@
         "published": "2026-12-10T11:08:38Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.035,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f94a00dfd811",
-        "title": "Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland",
-        "summary": "IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.",
-        "why_it_matters": "",
-        "link": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
-        "source": "Energy-Storage.news",
-        "type": "news",
-        "sector": "Energy",
-        "published": "2026-12-10T10:13:24Z",
-        "first_seen": "2026-12-11T06:51:41Z",
-        "importance": null,
-        "score": 1.017,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       }
@@ -1002,7 +1002,7 @@
         "published": "2026-12-11T16:34:01Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.825,
+        "score": 1.338,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1018,7 @@
         "published": "2026-12-11T15:03:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.772,
+        "score": 1.3,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-12-11T10:00:14Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.608,
+        "score": 1.179,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-12-10T15:29:56Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.126,
+        "score": 0.826,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-12-10T10:37:23Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.025,
+        "score": 0.752,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1082,7 @@
         "published": "2026-12-09T18:49:16Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.756,
+        "score": 0.555,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-09T15:00:00Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.703,
+        "score": 0.515,
         "summary_source": "feed",
         "related": []
       },
@@ -1114,12 +1114,44 @@
         "published": "2026-12-09T07:39:36Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.61,
+        "score": 0.447,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Biotech": [
+      {
+        "id": "8708b079b353",
+        "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+        "summary": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-13T22:03:48Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.749,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "2a0a99fe0bc2",
+        "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+        "summary": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-13T12:00:00Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.089,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "27f67fee00fe",
         "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
@@ -1132,7 +1164,7 @@
         "published": "2026-12-12T22:49:42Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.268,
+        "score": 2.397,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1180,7 @@
         "published": "2026-12-12T15:00:00Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.81,
+        "score": 2.061,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1196,7 @@
         "published": "2026-12-12T09:30:00Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.528,
+        "score": 1.854,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1212,7 @@
         "published": "2026-12-12T02:04:17Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 2.191,
+        "score": 1.607,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1228,7 @@
         "published": "2026-12-11T19:36:43Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.935,
+        "score": 1.419,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,39 +1244,7 @@
         "published": "2026-12-11T18:36:08Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.898,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c87e1e03028f",
-        "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
-        "summary": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-11T15:39:10Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 1.793,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5e5aecb33bc9",
-        "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-        "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-10T22:51:21Z",
-        "first_seen": "2026-12-11T06:51:41Z",
-        "importance": null,
-        "score": 1.297,
+        "score": 1.392,
         "summary_source": "feed",
         "related": []
       }
@@ -1262,7 +1262,7 @@
         "published": "2026-12-11T18:30:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.894,
+        "score": 1.389,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1278,7 @@
         "published": "2026-12-11T17:44:50Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.867,
+        "score": 1.369,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1294,7 @@
         "published": "2026-12-11T16:34:15Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.825,
+        "score": 1.338,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1310,7 @@
         "published": "2026-12-11T15:20:29Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.782,
+        "score": 1.307,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1326,7 @@
         "published": "2026-12-10T21:18:29Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.259,
+        "score": 0.924,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1342,7 @@
         "published": "2026-12-10T20:00:00Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.228,
+        "score": 0.901,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1358,7 @@
         "published": "2026-12-10T16:40:40Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.152,
+        "score": 0.845,
         "summary_source": "feed",
         "related": []
       },
@@ -1374,7 +1374,7 @@
         "published": "2026-12-10T15:24:33Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.124,
+        "score": 0.825,
         "summary_source": "feed",
         "related": []
       }
@@ -1392,7 +1392,7 @@
         "published": "2026-12-11T22:37:08Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 2.05,
+        "score": 1.504,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1408,7 @@
         "published": "2026-12-11T18:52:13Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.907,
+        "score": 1.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-12-10T23:49:12Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.322,
+        "score": 0.969,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-12-10T21:46:09Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.271,
+        "score": 0.932,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-12-10T16:27:27Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.147,
+        "score": 0.841,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1472,7 @@
         "published": "2026-12-09T23:29:14Z",
         "first_seen": "2026-12-10T10:02:34Z",
         "importance": null,
-        "score": 0.827,
+        "score": 0.607,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,7 +1488,7 @@
         "published": "2026-12-09T19:41:35Z",
         "first_seen": "2026-12-10T10:02:34Z",
         "importance": null,
-        "score": 0.769,
+        "score": 0.564,
         "summary_source": "feed",
         "related": []
       },
@@ -1504,7 +1504,7 @@
         "published": "2026-12-11T05:00:00Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.73,
+        "score": 0.536,
         "summary_source": "feed",
         "related": []
       }
@@ -1522,7 +1522,7 @@
         "published": "2026-12-11T20:12:41Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.957,
+        "score": 1.436,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1538,7 @@
         "published": "2026-12-11T17:23:06Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.854,
+        "score": 1.36,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-12-10T23:15:22Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.307,
+        "score": 0.959,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1570,7 @@
         "published": "2026-12-10T21:48:27Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.272,
+        "score": 0.933,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1586,7 @@
         "published": "2026-12-10T21:45:25Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.27,
+        "score": 0.932,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1602,7 @@
         "published": "2026-12-09T18:01:09Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.745,
+        "score": 0.546,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1618,7 @@
         "published": "2026-12-09T17:02:25Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.731,
+        "score": 0.536,
         "summary_source": "feed",
         "related": []
       },
@@ -1634,7 +1634,7 @@
         "published": "2026-12-09T16:36:19Z",
         "first_seen": "2026-12-09T19:30:41Z",
         "importance": null,
-        "score": 0.725,
+        "score": 0.532,
         "summary_source": "feed",
         "related": []
       }
@@ -1652,7 +1652,7 @@
         "published": "2026-12-11T18:58:13Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.911,
+        "score": 1.402,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1668,7 @@
         "published": "2026-12-11T12:00:38Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.671,
+        "score": 1.226,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1684,7 @@
         "published": "2026-12-10T22:56:36Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.3,
+        "score": 0.953,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1700,7 @@
         "published": "2026-12-10T18:24:17Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.191,
+        "score": 0.873,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1716,7 @@
         "published": "2026-12-10T13:00:05Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.073,
+        "score": 0.787,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1732,7 @@
         "published": "2026-12-10T12:00:31Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.053,
+        "score": 0.772,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,7 +1748,7 @@
         "published": "2026-12-10T12:00:04Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 1.053,
+        "score": 0.772,
         "summary_source": "feed",
         "related": []
       },
@@ -1764,12 +1764,28 @@
         "published": "2026-12-09T19:33:00Z",
         "first_seen": "2026-12-10T10:02:34Z",
         "importance": null,
-        "score": 0.767,
+        "score": 0.563,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "43f42c6cf7ad",
+        "title": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+        "summary": "DuckLabs has introduced DuckDB Scales, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in Amazon Athena, with an open-source release planned for the first half of 2027.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-13T15:59:00Z",
+        "first_seen": "2026-12-14T01:25:50Z",
+        "importance": null,
+        "score": 3.335,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "6479b62ef230",
         "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
@@ -1782,7 +1798,7 @@
         "published": "2026-12-13T06:31:00Z",
         "first_seen": "2026-12-13T09:19:55Z",
         "importance": null,
-        "score": 3.789,
+        "score": 2.779,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1814,7 @@
         "published": "2026-12-12T09:30:00Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.528,
+        "score": 1.854,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1830,7 @@
         "published": "2026-12-12T07:54:00Z",
         "first_seen": "2026-12-12T21:08:19Z",
         "importance": null,
-        "score": 2.451,
+        "score": 1.798,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1846,7 @@
         "published": "2026-12-11T22:00:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 2.026,
+        "score": 1.486,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1862,7 @@
         "published": "2026-12-11T16:26:38Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.82,
+        "score": 1.335,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,7 +1878,7 @@
         "published": "2026-12-11T16:19:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.816,
+        "score": 1.332,
         "summary_source": "feed",
         "related": []
       },
@@ -1878,169 +1894,164 @@
         "published": "2026-12-11T16:09:00Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 1.81,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6b0a0aa3a190",
-        "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-        "summary": "GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer productivity By Craig Risi",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-11T12:00:00Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 1.671,
+        "score": 1.328,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
       {
-        "id": "8fbbcd0c00f8",
-        "title": "A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running (Rachel Brazil/Knowable Magazine)",
-        "summary": "Rachel Brazil / Knowable Magazine : A look at the increasingly prevalent companies and academic facilities that combine robotics and AI to keep a constant cycle of experiments running — Fully automated setups would conduct experiments from A to Z — designing, executing…",
+        "id": "f8d2fe4ea04e",
+        "title": "An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it \"found no evidence of a cybersecurity event\" (Simon Sharwood/The Register)",
+        "summary": "Simon Sharwood / The Register : An Azure Storage failure hits 30+ of its regions; Microsoft says a recent change may be to blame, and that it “found no evidence of a cybersecurity event” — Looks like a bad update is the cause rather than an AI-powered cyberattack — Microsoft's…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261213/p10",
+        "link": "https://www.techmeme.com/261213/p22",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-13T07:00:00Z",
-        "first_seen": "2026-12-13T09:19:55Z",
+        "published": "2026-12-14T01:07:46Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 3.442,
+        "score": 3.579,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "a8f1064d60f5",
-        "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A (TechNode)",
-        "summary": "TechNode : China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A — Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence…",
+        "id": "44bdc86f8291",
+        "title": "Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai (Will DePue/Unemployment Labs)",
+        "summary": "Will DePue / Unemployment Labs : Analysis: Tencent and Alibaba models carry fingerprints of Blackwell GPUs, bringing the total to six Chinese AI labs; Alibaba logs point to Ulanqab and Shanghai — Print / save PDF Cite this report Download evidence.zip Read the November report —…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261213/p9",
+        "link": "https://www.techmeme.com/261213/p21",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-13T06:55:02Z",
-        "first_seen": "2026-12-13T09:19:55Z",
+        "published": "2026-12-14T00:05:00Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 3.436,
+        "score": 3.508,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "4f809656ea38",
-        "title": "Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion (Dan Willis/FinTech Global)",
-        "summary": "Dan Willis / FinTech Global : Setpoint, whose AI-powered tools help lenders and borrowers navigate asset-backed financing transactions, raised ~$330M from Hg to drive its European expansion — Setpoint, an AI platform setting the operating standard for asset-backed finance (ABF)…",
+        "id": "322abc1641e7",
+        "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs (Truman Dickerson/Business Insider)",
+        "summary": "Truman Dickerson / Business Insider : OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs — OpenAI released solutions to about a dozen long-standing math problems on…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261213/p8",
+        "link": "https://www.techmeme.com/261213/p20",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-13T06:50:01Z",
-        "first_seen": "2026-12-13T09:19:55Z",
+        "published": "2026-12-13T22:56:06Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
         "score": 3.431,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "08c69f07212f",
-        "title": "Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A (Abhinaya Prabhu/Tech Funding News)",
-        "summary": "Abhinaya Prabhu / Tech Funding News : Berlin- and NY-based Rematiq, which offers AI-powered regulatory automation software for medical device and life sciences companies, raised a $23M Series A — - Berlin-based REMATIQ has raised a $23M Series A co-led by Acton Capital and Karma…",
+        "id": "14c4eafa210e",
+        "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B (Kang Yoon-seung/Yonhap News Agency)",
+        "summary": "Kang Yoon-seung / Yonhap News Agency : Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B — Samsung Electronics Co. is considering an equity investment of around 300…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261213/p7",
+        "link": "https://www.techmeme.com/261213/p19",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-13T06:40:02Z",
-        "first_seen": "2026-12-13T09:19:55Z",
+        "published": "2026-12-13T21:50:02Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 3.42,
+        "score": 3.359,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "26995a458040",
-        "title": "Sonera, which develops compliance technology for businesses to manage outbound customer communications, raised $126M from Silversmith (Ventureburn)",
-        "summary": "Ventureburn : Sonera, which develops compliance technology for businesses to manage outbound customer communications, raised $126M from Silversmith — Sonera Raises $126M to Expand Outbound Communications Platform — Sonera, a communications tech firm, has raised $126 million in…",
+        "id": "dc3d21465f28",
+        "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries (Connie Loizos/TechCrunch)",
+        "summary": "Connie Loizos / TechCrunch : C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story “the tip of the iceberg” and flags Foxconn-linked chip transshipment intermediaries — When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261213/p6",
+        "link": "https://www.techmeme.com/261213/p18",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-13T06:35:01Z",
-        "first_seen": "2026-12-13T09:19:55Z",
+        "published": "2026-12-13T20:26:04Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 3.414,
+        "score": 3.27,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "9409e5106d6d",
-        "title": "Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners (Wall Street Journal)",
-        "summary": "Wall Street Journal : Big funds like BlackRock and Fidelity joining efforts to shore up Bitcoin's security amid AI encryption fears risk a clash with ideological Bitcoin hardliners — Big fund managers are helping defend bitcoin from the AI threat, but the firms' priorities might…",
+        "id": "9f88f8779008",
+        "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle (Bloomberg)",
+        "summary": "Bloomberg : Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle — Through market selloffs, scandals and voter backlash toward data centers, Donald Trump's faith in AI hasn't…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261213/p5",
+        "link": "https://www.techmeme.com/261213/p17",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-13T06:30:01Z",
-        "first_seen": "2026-12-13T09:19:55Z",
+        "published": "2026-12-13T18:56:00Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 3.409,
+        "score": 3.177,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "8168d429ac67",
-        "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more (Bloomberg)",
-        "summary": "Bloomberg : A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more — Facing old age alone, people are dressing, cuddling and caring for robots — offering a glimpse of how…",
+        "id": "a00013cb5f29",
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "summary": "",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261212/p18",
-        "source": "Techmeme",
+        "link": "https://gravitylinux.org/blog/m4-release/",
+        "source": "Hacker News",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-12T20:26:06Z",
-        "first_seen": "2026-12-12T21:08:19Z",
+        "published": "2026-12-13T19:39:58Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 2.808,
-        "summary_source": "feed",
+        "score": 2.864,
+        "summary_source": "none",
         "related": []
       },
       {
-        "id": "1b850b4c2f98",
-        "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog (Dietrich Knauth/Reuters)",
-        "summary": "Dietrich Knauth / Reuters : Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog — Bankrupt Character.AI may have collected data from more than 100 million users under the age of…",
+        "id": "9f1d675bd4fc",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "summary": "",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261212/p17",
-        "source": "Techmeme",
+        "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "Hacker News",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-12T19:00:01Z",
-        "first_seen": "2026-12-12T21:08:19Z",
+        "published": "2026-12-13T19:06:06Z",
+        "first_seen": "2026-12-14T01:25:50Z",
         "importance": null,
-        "score": 2.732,
-        "summary_source": "feed",
+        "score": 2.833,
+        "summary_source": "none",
         "related": []
       }
     ]
   },
   "emerging": [
     {
-      "term": "significant",
+      "term": "surprise",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "41a682b378d1",
+        "8708b079b353",
+        "2d35f90b5f06"
+      ],
+      "score": 5.83
+    },
+    {
+      "term": "high",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "baf706de9681",
-        "1c4f391ef473",
-        "ebcd15d08b75"
+        "1d973c10b032",
+        "8e0a0a9b5ee7",
+        "65bfa0705721"
       ],
-      "score": 6.46
+      "score": 5.25
     },
     {
       "term": "amazon",
@@ -2051,72 +2062,60 @@
         "eda2f1ed565b",
         "b4a683cc208e"
       ],
-      "score": 6.0
+      "score": 4.94
     },
     {
-      "term": "game",
-      "sources": 3,
-      "sectors": 3,
+      "term": "significant",
+      "sources": 4,
+      "sectors": 4,
       "ids": [
-        "e27f47090181",
-        "248b6b65a5f7",
-        "6479b62ef230"
+        "baf706de9681",
+        "1c4f391ef473",
+        "ebcd15d08b75"
       ],
-      "score": 5.25
+      "score": 4.94
     },
     {
-      "term": "multiple",
+      "term": "days",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "3d64588ea918",
-        "27f67fee00fe",
-        "629aea4d68b4"
-      ],
-      "score": 4.77
-    },
-    {
-      "term": "popular",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "3d64588ea918",
-        "d39f943e4702",
-        "8168d429ac67"
-      ],
-      "score": 4.77
-    },
-    {
-      "term": "equipment",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "3a36f66655f6",
-        "8bd89036a7d8",
-        "b5bdfa005808"
+        "0b15b418d2ef",
+        "4988a271021c",
+        "9f1d675bd4fc"
       ],
       "score": 4.38
     },
     {
-      "term": "going",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "cfe9e3e418e1",
-        "c87e1e03028f",
-        "26e7785c5660"
-      ],
-      "score": 4.04
-    },
-    {
-      "term": "kicked off",
+      "term": "donald trump",
       "sources": 2,
       "sectors": 2,
       "ids": [
-        "27f67fee00fe",
-        "248b6b65a5f7"
+        "d5c157c82f4e",
+        "9f88f8779008"
       ],
-      "score": 3.89
+      "score": 4.38
+    },
+    {
+      "term": "order",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "94bdf142b81f",
+        "d5c157c82f4e",
+        "d4e9df405c49"
+      ],
+      "score": 4.38
+    },
+    {
+      "term": "south korean",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "637f91d6b559",
+        "14c4eafa210e"
+      ],
+      "score": 4.38
     }
   ],
   "stock_watch": [],
@@ -2396,7 +2395,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 19,
+      "new_items": 27,
       "summarised": 0
     }
   }
