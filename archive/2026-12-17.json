@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-17T16:07:57Z",
-  "last_updated": "2026-12-17 16:07 UTC",
+  "generated_at": "2026-12-17T21:33:35Z",
+  "last_updated": "2026-12-17 21:33 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,88 +14,120 @@
   ],
   "top_stories": [
     {
-      "id": "cddd61c9b902",
-      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
-      "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic",
+      "id": "d6e005dc4cb2",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
       "why_it_matters": "",
-      "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-      "source": "SpaceNews",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "BleepingComputer",
       "type": "news",
-      "sector": "Space",
-      "published": "2026-12-17T16:00:00Z",
-      "first_seen": "2026-12-17T16:07:57Z",
+      "sector": "CyberSecurity",
+      "published": "2026-12-17T20:19:23Z",
+      "first_seen": "2026-12-17T21:33:35Z",
       "importance": null,
-      "score": 3.99,
+      "score": 3.906,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "c77050bcc2e9",
-      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-      "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s",
+      "id": "1fadb8b0e364",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
       "why_it_matters": "",
-      "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-      "source": "SpaceNews",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
       "type": "news",
-      "sector": "Space",
-      "published": "2026-12-17T15:52:56Z",
-      "first_seen": "2026-12-17T16:07:57Z",
+      "sector": "AI",
+      "published": "2026-12-17T19:24:18Z",
+      "first_seen": "2026-12-17T21:33:35Z",
       "importance": null,
-      "score": 3.981,
+      "score": 3.837,
+      "summary_source": "none",
+      "related": []
+    },
+    {
+      "id": "b3cac64a98af",
+      "title": "Redis suffers security breach exposing customer database backups",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-12-17T19:24:00Z",
+      "first_seen": "2026-12-17T21:33:35Z",
+      "importance": null,
+      "score": 3.837,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "4d1a49668ac1",
-      "title": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France",
-      "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity.",
+      "id": "043523cda6aa",
+      "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+      "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS.",
       "why_it_matters": "",
-      "link": "https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france/",
-      "source": "Energy-Storage.news",
-      "type": "news",
-      "sector": "Energy",
-      "published": "2026-12-17T15:47:40Z",
-      "first_seen": "2026-12-17T16:07:57Z",
-      "importance": null,
-      "score": 3.974,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "cc6684e31688",
-      "title": "Rocket Lab wraps Iridium deal",
-      "summary": "Following recent FCC approval, Rocket Lab has completed its acquisition of Iridium, including its globally coordinated L-band spectrum rights. #pressrelease",
-      "why_it_matters": "",
-      "link": "https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal",
-      "source": "Light Reading",
-      "type": "news",
-      "sector": "Telecommunications",
-      "published": "2026-12-17T15:38:32Z",
-      "first_seen": "2026-12-17T16:07:57Z",
-      "importance": null,
-      "score": 3.962,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "390a4c4e91c0",
-      "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-      "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines.",
-      "why_it_matters": "",
-      "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+      "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
       "source": "EE Times",
       "type": "news",
       "sector": "Semiconductors",
-      "published": "2026-12-17T15:30:09Z",
-      "first_seen": "2026-12-17T16:07:57Z",
+      "published": "2026-12-17T19:10:12Z",
+      "first_seen": "2026-12-17T21:33:35Z",
       "importance": null,
-      "score": 3.952,
+      "score": 3.82,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "402c8eebbf22",
+      "title": "ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System",
+      "summary": "ORCA Computing has closed a £32 ($40.9M USD) million Series B funding round, bringing the company’s total capital raised to £56.3 ($71.0M USD) million.",
+      "why_it_matters": "",
+      "link": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+      "source": "Quantum Computing Report",
+      "type": "news",
+      "sector": "Quantum",
+      "published": "2026-12-17T19:09:30Z",
+      "first_seen": "2026-12-17T21:33:35Z",
+      "importance": null,
+      "score": 3.819,
       "summary_source": "feed",
       "related": []
     }
   ],
   "sectors": {
     "AI": [
+      {
+        "id": "1fadb8b0e364",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "source": "Hugging Face",
+        "type": "news",
+        "sector": "AI",
+        "published": "2026-12-17T19:24:18Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.837,
+        "summary_source": "none",
+        "related": []
+      },
+      {
+        "id": "f518eb1d02d0",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "Hugging Face",
+        "type": "news",
+        "sector": "AI",
+        "published": "2026-12-17T17:52:43Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.726,
+        "summary_source": "none",
+        "related": []
+      },
       {
         "id": "8bc4846ee094",
         "title": "SmolSwarm: learning to collaborate through self-distillation",
@@ -108,7 +140,23 @@
         "published": "2026-12-17T00:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.932,
+        "score": 2.641,
+        "summary_source": "none",
+        "related": []
+      },
+      {
+        "id": "ecd31d0c320e",
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "source": "Hugging Face",
+        "type": "news",
+        "sector": "AI",
+        "published": "2026-12-17T00:00:00Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 2.641,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +172,7 @@
         "published": "2026-12-16T12:20:44Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.343,
+        "score": 2.11,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +188,7 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.937,
+        "score": 1.745,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +204,7 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.937,
+        "score": 1.745,
         "summary_source": "feed",
         "related": []
       },
@@ -172,60 +220,28 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.937,
+        "score": 1.745,
         "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "61aaf03f264a",
-        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://huggingface.co/blog/tokenizers-v1-release",
-        "source": "Hugging Face",
-        "type": "news",
-        "sector": "AI",
-        "published": "2026-12-16T00:00:00Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 1.847,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "df86e430f47d",
-        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-        "source": "Hugging Face",
-        "type": "news",
-        "sector": "AI",
-        "published": "2026-12-15T18:00:53Z",
-        "first_seen": "2026-12-16T06:49:52Z",
-        "importance": null,
-        "score": 1.646,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "a16a526bd874",
-        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-        "source": "Hugging Face",
-        "type": "news",
-        "sector": "AI",
-        "published": "2026-12-15T15:47:52Z",
-        "first_seen": "2026-12-16T06:49:52Z",
-        "importance": null,
-        "score": 1.577,
-        "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "043523cda6aa",
+        "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+        "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-17T19:10:12Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.82,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "390a4c4e91c0",
         "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
@@ -238,7 +254,7 @@
         "published": "2026-12-17T15:30:09Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.952,
+        "score": 3.56,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +270,7 @@
         "published": "2026-12-17T15:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.914,
+        "score": 3.525,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +286,7 @@
         "published": "2026-12-17T14:15:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.858,
+        "score": 3.475,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +302,7 @@
         "published": "2026-12-17T14:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.839,
+        "score": 3.458,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +318,7 @@
         "published": "2026-12-17T08:07:26Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.428,
+        "score": 3.088,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +334,7 @@
         "published": "2026-12-17T08:06:08Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.427,
+        "score": 3.087,
         "summary_source": "feed",
         "related": []
       },
@@ -334,28 +350,28 @@
         "published": "2026-12-17T08:03:18Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.424,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f43aca2907f0",
-        "title": "Does Photonics Have a Moore’s Law?",
-        "summary": "Electronics has scaled feature sizes. What can photonics scale?",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/does-photonics-have-a-moores-law/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-17T08:02:12Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.423,
+        "score": 3.084,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "402c8eebbf22",
+        "title": "ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System",
+        "summary": "ORCA Computing has closed a £32 ($40.9M USD) million Series B funding round, bringing the company’s total capital raised to £56.3 ($71.0M USD) million.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-17T19:09:30Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.819,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "db97d4708dfc",
         "title": "QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects",
@@ -368,7 +384,7 @@
         "published": "2026-12-17T04:21:11Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.188,
+        "score": 2.872,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +400,7 @@
         "published": "2026-12-17T03:47:28Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.154,
+        "score": 2.841,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +416,7 @@
         "published": "2026-12-17T01:09:41Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.998,
+        "score": 2.701,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +432,7 @@
         "published": "2026-12-17T00:12:47Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.944,
+        "score": 2.652,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +448,7 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.937,
+        "score": 1.745,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +464,7 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.937,
+        "score": 1.745,
         "summary_source": "feed",
         "related": []
       },
@@ -464,28 +480,76 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.937,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b8bfbd73b36c",
-        "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing",
-        "summary": "San Diego-based Monarch Quantum has secured a $40 million convertible note investment from Quantinuum to expand its U.S. quantum photonics manufacturing capabilities.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-15T18:33:17Z",
-        "first_seen": "2026-12-16T06:49:52Z",
-        "importance": null,
-        "score": 1.663,
+        "score": 1.745,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "d6e005dc4cb2",
+        "title": "Booking.com warns of third-party breach exposing ID verification data",
+        "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-17T20:19:23Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.906,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b3cac64a98af",
+        "title": "Redis suffers security breach exposing customer database backups",
+        "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-17T19:24:00Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.837,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "19af62977ab5",
+        "title": "Germany sends Android device alerts to Keenadu malware victims",
+        "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-17T17:32:37Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.702,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "d73171ea00c7",
+        "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+        "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-17T16:38:25Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.638,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "3baa85d3a711",
         "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
@@ -498,7 +562,7 @@
         "published": "2026-12-17T15:29:51Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.951,
+        "score": 3.559,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +578,7 @@
         "published": "2026-12-17T15:01:11Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.915,
+        "score": 3.527,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +594,7 @@
         "published": "2026-12-17T14:27:54Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.874,
+        "score": 3.489,
         "summary_source": "feed",
         "related": []
       },
@@ -546,76 +610,28 @@
         "published": "2026-12-17T13:24:48Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.796,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e2ac58fd97c5",
-        "title": "New Cryptanalytic Results Against ECC",
-        "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier.",
-        "why_it_matters": "",
-        "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-        "source": "Schneier on Security",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-17T12:06:30Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.702,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2617ec8fba67",
-        "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-17T01:34:34Z",
-        "first_seen": "2026-12-17T01:57:22Z",
-        "importance": null,
-        "score": 3.022,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8ffcb2704a5c",
-        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-16T22:32:21Z",
-        "first_seen": "2026-12-17T01:57:22Z",
-        "importance": null,
-        "score": 2.851,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ecfc9f3e0335",
-        "title": "Hostelworld data breach exposes guest bookings, contact details",
-        "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-16T21:37:40Z",
-        "first_seen": "2026-12-17T01:57:22Z",
-        "importance": null,
-        "score": 2.801,
+        "score": 3.419,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Space": [
+      {
+        "id": "0c84d8863e1b",
+        "title": "Using space to fix the weather forecast with Rei Goffer",
+        "summary": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather",
+        "why_it_matters": "",
+        "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+        "source": "SpaceNews",
+        "type": "news",
+        "sector": "Space",
+        "published": "2026-12-17T18:31:12Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.773,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "cddd61c9b902",
         "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -628,7 +644,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.99,
+        "score": 3.594,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +660,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.981,
+        "score": 3.586,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +676,7 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.665,
+        "score": 2.401,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +692,7 @@
         "published": "2026-12-16T15:00:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.465,
+        "score": 2.221,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +708,7 @@
         "published": "2026-12-16T15:00:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.465,
+        "score": 2.221,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +724,7 @@
         "published": "2026-12-12T01:10:18Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 0.298,
+        "score": 0.268,
         "summary_source": "feed",
         "related": []
       },
@@ -724,28 +740,44 @@
         "published": "2026-12-10T15:36:06Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.156,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2211a9cd4035",
-        "title": "A new test for Space Force acquisition",
-        "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done",
-        "why_it_matters": "",
-        "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
-        "source": "SpaceNews",
-        "type": "news",
-        "sector": "Space",
-        "published": "2026-12-10T15:03:03Z",
-        "first_seen": "2026-12-11T06:51:41Z",
-        "importance": null,
-        "score": 0.154,
+        "score": 0.14,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "f03f5d317517",
+        "title": "Dutch Renewable Diesel Prices Show Why Barges Need More Than Biofuels",
+        "summary": "Dutch barge operators began 2026 with an expensive surprise. On January 15, Koninklijke Binnenvaart Nederland reported renewable diesel at about €1.40 per litre, up from €0.70 the previous year, while conventional marine diesel cost roughly €0.50.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/17/dutch-renewable-diesel-prices-show-why-barges-need-more-than-biofuels/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-17T17:01:52Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.666,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "d4a2c17808b0",
+        "title": "Trump Stabs Coal Workers In Back Again With $4.3 Billion Geothermal Loan",
+        "summary": "Despite last year's sharp U-turn in federal energy policy, the Trump administration is putting serious money behind the domestic geothermal energy industry with a $4.3 billion loan to expand the Project Cape facility in Utah",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/17/fervo-geothermal-energy-trump-policy-coal-fail/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-17T16:25:03Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.623,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "0428d55bab6e",
         "title": "Want To Own A Secure Florida Property? Buy Near Mangroves",
@@ -758,7 +790,7 @@
         "published": "2026-12-17T12:33:59Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.735,
+        "score": 3.364,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +806,7 @@
         "published": "2026-12-17T03:45:49Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.152,
+        "score": 2.84,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +822,7 @@
         "published": "2026-12-17T03:31:25Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.138,
+        "score": 2.826,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +838,7 @@
         "published": "2026-12-17T03:12:06Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.118,
+        "score": 2.809,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +854,7 @@
         "published": "2026-12-17T03:03:40Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.11,
+        "score": 2.801,
         "summary_source": "feed",
         "related": []
       },
@@ -838,44 +870,28 @@
         "published": "2026-12-17T01:41:07Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 3.029,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b9f30e64a9b1",
-        "title": "How Much Will Tesla FSD Approval Increase Tesla Sales In Europe?",
-        "summary": "The European Union (EU) has agreed to allow Tesla’s Supervised FSD across the EU. (Yes, note that it’s not called “Full Self Driving” in Europe, but FSD is traditionally and broadly how we know and discuss the software.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/16/how-much-will-tesla-fsd-approval-increase-tesla-sales-in-europe/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-17T00:07:49Z",
-        "first_seen": "2026-12-17T01:57:22Z",
-        "importance": null,
-        "score": 2.939,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "13c2378ded34",
-        "title": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
-        "summary": "Norway offered Vireon more than €10 million to build four hydrogen truck refuelling stations on the routes between Oslo and Trondheim. The company announced the awards in February 2025, then declined them in April.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-16T17:07:46Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 2.569,
+        "score": 2.728,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Energy": [
+      {
+        "id": "5a47bc5e2d08",
+        "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+        "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”",
+        "why_it_matters": "",
+        "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+        "source": "Carbon Brief",
+        "type": "news",
+        "sector": "Energy",
+        "published": "2026-12-17T17:56:27Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.731,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "4d1a49668ac1",
         "title": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France",
@@ -888,7 +904,7 @@
         "published": "2026-12-17T15:47:40Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.974,
+        "score": 3.58,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +920,7 @@
         "published": "2026-12-17T13:12:04Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.78,
+        "score": 3.405,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +936,7 @@
         "published": "2026-12-17T13:04:25Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.771,
+        "score": 3.397,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +952,7 @@
         "published": "2026-12-17T12:42:29Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.745,
+        "score": 3.373,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +968,7 @@
         "published": "2026-12-17T05:34:26Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.264,
+        "score": 2.94,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +984,7 @@
         "published": "2026-12-16T23:01:00Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.877,
+        "score": 2.592,
         "summary_source": "feed",
         "related": []
       },
@@ -984,28 +1000,44 @@
         "published": "2026-12-16T13:02:05Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.374,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "dd8b1124110b",
-        "title": "US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment",
-        "summary": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation.",
-        "why_it_matters": "",
-        "link": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
-        "source": "Energy-Storage.news",
-        "type": "news",
-        "sector": "Energy",
-        "published": "2026-12-16T12:49:24Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 2.364,
+        "score": 2.138,
         "summary_source": "feed",
         "related": []
       }
     ],
     "MedTech": [
+      {
+        "id": "9cbff59ac853",
+        "title": "Edwards recalls Ecliptis left atrial appendage device",
+        "summary": "Following FDA clearance of the LAA exclusion device in June, Edwards told customers in November to stop using Ecliptis due to a clip detachment issue.",
+        "why_it_matters": "",
+        "link": "https://www.medtechdive.com/news/edwards-recalls-ecliptis-left-atrial-appendage-device/886184/",
+        "source": "MedTech Dive",
+        "type": "news",
+        "sector": "MedTech",
+        "published": "2026-12-17T16:40:56Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.641,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "07e63a7c3da4",
+        "title": "Medtronic invests in IVL firm Spectrumedics",
+        "summary": "The agreement gives Medtronic rights to distribute Spectrumedics’ intravascular lithotripsy device internationally and includes an option to acquire the startup.",
+        "why_it_matters": "",
+        "link": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/",
+        "source": "MedTech Dive",
+        "type": "news",
+        "sector": "MedTech",
+        "published": "2026-12-17T16:29:24Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.628,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "2a0a2b691027",
         "title": "BD hires Karim Mansour as president of Europe",
@@ -1018,7 +1050,7 @@
         "published": "2026-12-17T07:45:59Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.405,
+        "score": 3.067,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1066,7 @@
         "published": "2026-12-16T16:40:50Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.547,
+        "score": 2.294,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1082,7 @@
         "published": "2026-12-16T16:12:40Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.524,
+        "score": 2.273,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1098,7 @@
         "published": "2026-12-15T15:54:29Z",
         "first_seen": "2026-12-16T06:49:52Z",
         "importance": null,
-        "score": 1.581,
+        "score": 1.424,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1114,7 @@
         "published": "2026-12-15T09:59:31Z",
         "first_seen": "2026-12-16T06:49:52Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.27,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,44 +1130,28 @@
         "published": "2026-12-14T20:59:23Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 1.098,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6b62fd85b676",
-        "title": "Oura closes acquisition of Counsel Health",
-        "summary": "Oura bought the virtual primary care company for $625 million, hoping to turn health insights from its wearables into clinical decisions.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/oura-closes-acquisition-of-counsel-health/877234/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-14T16:34:40Z",
-        "first_seen": "2026-12-15T13:31:08Z",
-        "importance": null,
-        "score": 1.009,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e1d3cdf1b2bf",
-        "title": "Medtronic completes Contego Medical tuck-in",
-        "summary": "The $380 million deal expands Medtronic’s portfolio of treatments for carotid artery disease and is the latest in a series of investments aimed at strengthening core business lines.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/medtronic-completes-contego-medical-tuck-in/877240/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-14T16:34:29Z",
-        "first_seen": "2026-12-15T13:31:08Z",
-        "importance": null,
-        "score": 1.009,
+        "score": 0.989,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Biotech": [
+      {
+        "id": "98e46d627949",
+        "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
+        "summary": "Health secretary Robert F. Kennedy Jr. is giving HHS employees extra days off for the holidays, a major shift from how the Trump administration has previously treated federal workers.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-17T16:54:29Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.657,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "0835ba33f562",
         "title": "STAT+: CDC backs vaccines in measles fight",
@@ -1148,7 +1164,7 @@
         "published": "2026-12-17T15:16:50Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.935,
+        "score": 3.544,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1180,7 @@
         "published": "2026-12-17T14:40:01Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.889,
+        "score": 3.503,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1196,7 @@
         "published": "2026-12-17T14:35:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.883,
+        "score": 3.497,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1212,7 @@
         "published": "2026-12-17T13:59:57Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.839,
+        "score": 3.458,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1228,7 @@
         "published": "2026-12-16T20:00:54Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.715,
+        "score": 2.446,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,7 +1244,7 @@
         "published": "2026-12-16T18:26:10Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.634,
+        "score": 2.373,
         "summary_source": "feed",
         "related": []
       },
@@ -1244,28 +1260,28 @@
         "published": "2026-12-16T18:20:49Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.63,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "fe4817827df4",
-        "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-        "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-16T17:07:32Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 2.568,
+        "score": 2.369,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Telecommunications": [
+      {
+        "id": "c59ff642aab0",
+        "title": "Optimum files Chapter 11 with plan to slash debt by $18B",
+        "summary": "Optimum filed a prepackaged Chapter 11 plan that would cut debt by $18 billion, shift control to lenders, leave Patrick Drahi with a small stake and potentially make the operator a more attractive takeover target.",
+        "why_it_matters": "",
+        "link": "https://www.lightreading.com/finance/optimum-files-chapter-11-with-plan-to-slash-debt-by-18b",
+        "source": "Light Reading",
+        "type": "news",
+        "sector": "Telecommunications",
+        "published": "2026-12-17T17:48:25Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.721,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "cc6684e31688",
         "title": "Rocket Lab wraps Iridium deal",
@@ -1278,7 +1294,7 @@
         "published": "2026-12-17T15:38:32Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.962,
+        "score": 3.569,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1310,7 @@
         "published": "2026-12-17T13:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.766,
+        "score": 3.392,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1326,7 @@
         "published": "2026-12-17T12:30:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.73,
+        "score": 3.36,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1342,7 @@
         "published": "2026-12-17T12:07:34Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.703,
+        "score": 3.336,
         "summary_source": "none",
         "related": []
       },
@@ -1342,7 +1358,7 @@
         "published": "2026-12-17T07:30:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.387,
+        "score": 3.051,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1374,7 @@
         "published": "2026-12-17T07:30:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.387,
+        "score": 3.051,
         "summary_source": "feed",
         "related": []
       },
@@ -1374,23 +1390,7 @@
         "published": "2026-12-16T22:03:10Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.824,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "0961a05aaddd",
-        "title": "Skylo: Mobile satellite is not just insurance for no coverage",
-        "summary": "Skylo unveiled a full technology stack for direct-to-device mobile satellite that includes everything from 3GPP standards-based RAN to billing platforms.",
-        "why_it_matters": "",
-        "link": "https://www.lightreading.com/satellite/skylo-mobile-satellite-is-not-just-insurance-for-no-coverage",
-        "source": "Light Reading",
-        "type": "news",
-        "sector": "Telecommunications",
-        "published": "2026-12-16T16:14:56Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 2.525,
+        "score": 2.544,
         "summary_source": "feed",
         "related": []
       }
@@ -1408,7 +1408,7 @@
         "published": "2026-12-16T23:35:43Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.909,
+        "score": 2.621,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-12-16T20:37:46Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.748,
+        "score": 2.475,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-12-16T16:00:13Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.514,
+        "score": 2.264,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-12-16T15:00:02Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.466,
+        "score": 2.221,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1472,7 @@
         "published": "2026-12-15T21:08:36Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.748,
+        "score": 1.575,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,7 +1488,7 @@
         "published": "2026-12-15T17:51:13Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.641,
+        "score": 1.478,
         "summary_source": "feed",
         "related": []
       },
@@ -1504,7 +1504,7 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.614,
+        "score": 1.454,
         "summary_source": "feed",
         "related": []
       },
@@ -1520,7 +1520,7 @@
         "published": "2026-12-17T05:00:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 1.614,
+        "score": 1.454,
         "summary_source": "feed",
         "related": []
       }
@@ -1538,7 +1538,23 @@
         "published": "2026-12-17T14:36:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.884,
+        "score": 3.499,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "95a510c1a86f",
+        "title": "California’s Incarcerated Youth Need Access to Technology as Law Requires",
+        "summary": "New Report Raises Serious Concerns About Juvenile Detention Facilities’ Compliance with AB 2448 SAN FRANCISCO — California county probation facilities appear to be falling short of their obligations under state law to provide incarcerated youth with access to computer technology…",
+        "why_it_matters": "",
+        "link": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
+        "source": "EFF Deeplinks",
+        "type": "news",
+        "sector": "Policy",
+        "published": "2026-12-17T08:00:00Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.081,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1570,7 @@
         "published": "2026-12-16T20:20:49Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.733,
+        "score": 2.462,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1586,7 @@
         "published": "2026-12-14T22:01:02Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 1.12,
+        "score": 1.009,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1602,7 @@
         "published": "2026-12-14T17:00:31Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 1.017,
+        "score": 0.916,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1618,7 @@
         "published": "2026-12-14T17:00:00Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 1.017,
+        "score": 0.916,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1634,7 @@
         "published": "2026-12-11T20:27:49Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 0.272,
+        "score": 0.245,
         "summary_source": "feed",
         "related": []
       },
@@ -1634,23 +1650,7 @@
         "published": "2026-12-11T20:12:41Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 0.27,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2d35f90b5f06",
-        "title": "The U.S. Combined Federal Campaign Is Back",
-        "summary": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026 .",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-11T17:23:06Z",
-        "first_seen": "2026-12-12T02:56:02Z",
-        "importance": null,
-        "score": 0.256,
+        "score": 0.244,
         "summary_source": "feed",
         "related": []
       }
@@ -1668,7 +1668,7 @@
         "published": "2026-12-17T12:00:51Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.695,
+        "score": 3.328,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1684,7 @@
         "published": "2026-12-16T22:40:04Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.858,
+        "score": 2.574,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1700,7 @@
         "published": "2026-12-16T21:51:20Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 2.813,
+        "score": 2.534,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1716,7 @@
         "published": "2026-12-16T15:15:05Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.477,
+        "score": 2.232,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1732,7 @@
         "published": "2026-12-16T12:00:45Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.328,
+        "score": 2.097,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,7 +1748,7 @@
         "published": "2026-12-16T00:30:00Z",
         "first_seen": "2026-12-16T06:49:52Z",
         "importance": null,
-        "score": 1.865,
+        "score": 1.68,
         "summary_source": "feed",
         "related": []
       },
@@ -1764,7 +1764,7 @@
         "published": "2026-12-15T19:09:00Z",
         "first_seen": "2026-12-16T06:49:52Z",
         "importance": null,
-        "score": 1.682,
+        "score": 1.515,
         "summary_source": "feed",
         "related": []
       },
@@ -1780,12 +1780,28 @@
         "published": "2026-12-15T18:44:04Z",
         "first_seen": "2026-12-16T06:49:52Z",
         "importance": null,
-        "score": 1.669,
+        "score": 1.503,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "4d9b28ec0d65",
+        "title": "Google ML Kit Decisions API Brings Fast Text- and Image-based Decisions to Android",
+        "summary": "Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation. It is intended for local classification and scoring, with more complex tasks delegated to cloud-based Gemini models.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-17T19:00:00Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.808,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "846b87c236d1",
         "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
@@ -1798,7 +1814,7 @@
         "published": "2026-12-17T13:21:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.791,
+        "score": 3.415,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1830,7 @@
         "published": "2026-12-17T11:53:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.686,
+        "score": 3.32,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1846,7 @@
         "published": "2026-12-17T09:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.487,
+        "score": 3.141,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1862,7 @@
         "published": "2026-12-17T06:06:00Z",
         "first_seen": "2026-12-17T07:57:06Z",
         "importance": null,
-        "score": 3.297,
+        "score": 2.97,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,7 +1878,7 @@
         "published": "2026-12-16T17:31:44Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.588,
+        "score": 2.332,
         "summary_source": "feed",
         "related": []
       },
@@ -1878,7 +1894,7 @@
         "published": "2026-12-16T15:38:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.496,
+        "score": 2.248,
         "summary_source": "feed",
         "related": []
       },
@@ -1894,28 +1910,108 @@
         "published": "2026-12-16T14:56:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 2.462,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8d453f9b96e4",
-        "title": "Presentation: Reliable Retrieval for Production AI Systems",
-        "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-16T11:00:00Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 2.283,
+        "score": 2.218,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "3527c0a2a654",
+        "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+        "summary": "Perplexity : Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task — A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261217/p58",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-17T21:20:00Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.584,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "4a79ed9d56d0",
+        "title": "Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients (CTech)",
+        "summary": "CTech : Deel faces backlash over a new service that negotiates staff exits and covers up to $75K per worker in settlement and legal costs for employer-of-record clients — The Israeli-founded HR giant will negotiate employee departures and cover legal costs for companies using…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261217/p57",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-17T20:45:01Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.544,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "bd86ae7b8861",
+        "title": "AT&T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach (Elias Schisgall/Wall Street Journal)",
+        "summary": "Elias Schisgall / Wall Street Journal : AT&T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach — The company also agreed to strengthen its data-security practices, including…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261217/p56",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-17T20:20:01Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.516,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "7c534c88cb61",
+        "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+        "summary": "Robert Hart / The Verge : Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more — Can OpenAI's flagship model be used to recover shredded documents, guess passwords, and read…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261217/p55",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-17T20:01:08Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.495,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a742c17a86bb",
+        "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+        "summary": "Jyoti Mann / The Information : Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents — Meta Platforms plans to launch a version of its Muse AI assistant for large…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261217/p54",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-17T19:45:01Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.477,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "98460eb445f2",
+        "title": "Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal (Matt Egan/CNN)",
+        "summary": "Matt Egan / CNN : Nvidia stock jumps 10%+, on track for its best day since Jensen Huang was reinstated, as traders conclude Lutnick's testimony did not intensify the scandal — US stocks raced back to life Thursday as traders concluded the bipartisan grilling of Commerce…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261217/p53",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-17T19:35:01Z",
+        "first_seen": "2026-12-17T21:33:35Z",
+        "importance": null,
+        "score": 3.466,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "3e9570a7c888",
         "title": "Lutnick says Nvidia's internal no-sale list, which included Megaspeed, was \"identical in effect\" to Commerce's Entity List; senators in both parties disagree (Axios)",
@@ -1928,7 +2024,7 @@
         "published": "2026-12-17T16:05:02Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.597,
+        "score": 3.24,
         "summary_source": "feed",
         "related": []
       },
@@ -1944,104 +2040,8 @@
         "published": "2026-12-17T15:56:12Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 3.586,
+        "score": 3.231,
         "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ab7e06e75420",
-        "title": "Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 (Anhata Rooprai/Reuters)",
-        "summary": "Anhata Rooprai / Reuters : Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 — Micron Technology (MU.O) on Thursday said it would invest $25 billion to build its first…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261217/p38",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-17T15:41:08Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.569,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "22f715051a44",
-        "title": "Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April (The Information)",
-        "summary": "The Information : Source: the timeline for OpenAI's first device, expected to be a $300+ donut-shaped speaker, has slipped from February 2027 to at least March or April — OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company's long-awaited first…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261217/p37",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-17T15:35:01Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.562,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f4677a7e6bbd",
-        "title": "Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C (Tim De Chant/TechCrunch)",
-        "summary": "Tim De Chant / TechCrunch : Crux, an energy financing platform that says its AI agents are 3x more accurate than frontier models at financial modeling, raised a $100M Series C — With demand for electricity rising for the first time in a generation, it's a good time to be in the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261217/p36",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-17T15:20:01Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.545,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ca0238b2d78c",
-        "title": "In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration (Alicia Diaz/Bloomberg)",
-        "summary": "Alicia Diaz / Bloomberg : In his opening remarks, Commerce Secretary Howard Lutnick defends his department and tries to deflect criticism from President Trump to the Biden administration — Commerce Secretary Howard Lutnick defended his department's efforts to enforce export…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261217/p35",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-17T14:41:02Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.501,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3dbbdf9ef6b8",
-        "title": "Bill C-22's passage is a generational mistake",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-17T14:24:52Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.096,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "7623d38f2965",
-        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://news.ycombinator.com/item?id=50936177",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-17T14:24:41Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 3.096,
-        "summary_source": "none",
         "related": []
       }
     ]
@@ -2070,59 +2070,37 @@
       "score": 7.5
     },
     {
-      "term": "export",
+      "term": "local",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "8d7bf38023e2",
-        "ed5f12d00466",
-        "ca0238b2d78c"
-      ],
-      "score": 7.5
-    },
-    {
-      "term": "increase",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "3ab6559f6437",
-        "b9f30e64a9b1",
-        "04291bbc302a"
-      ],
-      "score": 7.5
-    },
-    {
-      "term": "capabilities",
-      "sources": 5,
-      "sectors": 5,
-      "ids": [
-        "3ab6559f6437",
-        "390a4c4e91c0",
-        "b8bfbd73b36c"
-      ],
-      "score": 7.21
-    },
-    {
-      "term": "component",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "8ffcb2704a5c",
-        "0835ba33f562",
-        "333524f30e22"
+        "1a319769fd41",
+        "4d9b28ec0d65",
+        "3527c0a2a654"
       ],
       "score": 6.56
     },
     {
-      "term": "manufacturing",
-      "sources": 5,
-      "sectors": 4,
+      "term": "read",
+      "sources": 3,
+      "sectors": 3,
       "ids": [
         "5851cb4d6fbc",
-        "15912f8e8972",
-        "b8bfbd73b36c"
+        "e90db16dcf2a",
+        "7c534c88cb61"
       ],
-      "score": 6.18
+      "score": 6.56
+    },
+    {
+      "term": "device",
+      "sources": 4,
+      "sectors": 3,
+      "ids": [
+        "390a4c4e91c0",
+        "15912f8e8972",
+        "19af62977ab5"
+      ],
+      "score": 6.36
     },
     {
       "term": "selected",
@@ -2134,6 +2112,28 @@
         "a5f3e666fa7f"
       ],
       "score": 5.83
+    },
+    {
+      "term": "yesterday",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "ed5f12d00466",
+        "6e606c8bc71d",
+        "e56723b15aed"
+      ],
+      "score": 5.83
+    },
+    {
+      "term": "adding",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "1fadb8b0e364",
+        "390a4c4e91c0",
+        "09ebb18d2ba1"
+      ],
+      "score": 5.25
     }
   ],
   "stock_watch": [],
@@ -2413,7 +2413,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 46,
+      "new_items": 30,
       "summarised": 0
     }
   },
