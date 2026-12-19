@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-18T21:21:06Z",
-  "last_updated": "2026-12-18 21:21 UTC",
+  "generated_at": "2026-12-19T00:56:08Z",
+  "last_updated": "2026-12-19 00:56 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,82 @@
   ],
   "top_stories": [
     {
-      "id": "62b4ac4ccc61",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+      "id": "f79666ccf16d",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-18T21:11:31Z",
-      "first_seen": "2026-12-18T21:21:06Z",
-      "importance": null,
-      "score": 3.988,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "63383eb2a0c7",
-      "title": "Spain Creates One Semiconductor Company Every Month",
-      "summary": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor ecosystem in Spain.",
-      "why_it_matters": "",
-      "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
-      "source": "EE Times",
-      "type": "news",
-      "sector": "Semiconductors",
-      "published": "2026-12-18T21:00:00Z",
-      "first_seen": "2026-12-18T21:21:06Z",
-      "importance": null,
-      "score": 3.973,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "8bee1155469a",
-      "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
-      "summary": "This is the last full week startups had to announce funding rounds before the holidays, and they certainly stepped up to the plate, with four companies announced rounds of $1 billion or more.",
-      "why_it_matters": "",
-      "link": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-      "source": "Crunchbase News",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch Venture",
       "type": "news",
       "sector": "Funding & M&A",
-      "published": "2026-12-18T20:53:14Z",
-      "first_seen": "2026-12-18T21:21:06Z",
+      "published": "2026-12-18T23:43:27Z",
+      "first_seen": "2026-12-19T00:56:08Z",
       "importance": null,
-      "score": 3.964,
+      "score": 3.908,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "ab67e8cf8d0e",
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.",
+      "id": "655c5f7630e5",
+      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+      "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables…",
       "why_it_matters": "",
-      "link": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "source": "The Robot Report",
+      "link": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+      "source": "SemiEngineering",
       "type": "news",
-      "sector": "Robotics",
-      "published": "2026-12-18T20:44:04Z",
-      "first_seen": "2026-12-18T21:21:06Z",
+      "sector": "Semiconductors",
+      "published": "2026-12-18T23:39:30Z",
+      "first_seen": "2026-12-19T00:56:08Z",
       "importance": null,
-      "score": 3.953,
+      "score": 3.903,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "56f8279e68c2",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
+      "id": "9652c2d7673d",
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process…",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+      "source": "SemiEngineering",
+      "type": "news",
+      "sector": "Semiconductors",
+      "published": "2026-12-18T23:20:02Z",
+      "first_seen": "2026-12-19T00:56:08Z",
+      "importance": null,
+      "score": 3.879,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "fa097f98fdcb",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "source": "BleepingComputer",
       "type": "news",
       "sector": "CyberSecurity",
-      "published": "2026-12-18T20:12:09Z",
-      "first_seen": "2026-12-18T21:21:06Z",
+      "published": "2026-12-18T22:41:27Z",
+      "first_seen": "2026-12-19T00:56:08Z",
       "importance": null,
-      "score": 3.912,
+      "score": 3.831,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "da9945cc7023",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "why_it_matters": "",
+      "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "source": "TechCrunch Venture",
+      "type": "news",
+      "sector": "Funding & M&A",
+      "published": "2026-12-18T22:30:13Z",
+      "first_seen": "2026-12-19T00:56:08Z",
+      "importance": null,
+      "score": 3.817,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-18T05:00:13Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 2.92,
+        "score": 2.725,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-18T00:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.652,
+        "score": 2.475,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-17T22:51:03Z",
         "first_seen": "2026-12-18T01:03:10Z",
         "importance": null,
-        "score": 2.594,
+        "score": 2.421,
         "summary_source": "none",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-17T19:24:18Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.427,
+        "score": 2.265,
         "summary_source": "none",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-17T17:52:43Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.357,
+        "score": 2.2,
         "summary_source": "none",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.752,
+        "score": 1.635,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.752,
+        "score": 1.635,
         "summary_source": "feed",
         "related": []
       },
@@ -220,12 +220,76 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.752,
+        "score": 1.635,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "655c5f7630e5",
+        "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+        "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables…",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-18T23:39:30Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.903,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "9652c2d7673d",
+        "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+        "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process…",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-18T23:20:02Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.879,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "8ab5d7b41e0d",
+        "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
+        "summary": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: “Model checking can provide formal guarantees about a design’s correctness, but does not scale to large out-of-order (OoO) cores.",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-18T22:53:25Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.846,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "da1cbd8195df",
+        "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+        "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University.",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-18T22:37:50Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.826,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "63383eb2a0c7",
         "title": "Spain Creates One Semiconductor Company Every Month",
@@ -238,7 +302,7 @@
         "published": "2026-12-18T21:00:00Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.973,
+        "score": 3.708,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +318,7 @@
         "published": "2026-12-18T16:44:45Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.661,
+        "score": 3.416,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +334,7 @@
         "published": "2026-12-18T08:45:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.138,
+        "score": 2.929,
         "summary_source": "feed",
         "related": []
       },
@@ -286,76 +350,28 @@
         "published": "2026-12-18T08:01:34Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.095,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "043523cda6aa",
-        "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
-        "summary": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting with AWS.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-17T19:10:12Z",
-        "first_seen": "2026-12-17T21:33:35Z",
-        "importance": null,
-        "score": 2.416,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "390a4c4e91c0",
-        "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
-        "summary": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-17T15:30:09Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 2.251,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4f5e6dd0d5f8",
-        "title": "De-Risk Electronics Design with Material Characterization",
-        "summary": "Precise Validation for Your Electronics Design. Discover how material characterization can inform decision-making for more reliable electronics, from PSAs and TIMs to materials used in flexible circuits.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-17T15:00:00Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 2.23,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5851cb4d6fbc",
-        "title": "Trust Makes AI Acceleration Possible in Semiconductor Engineering",
-        "summary": "Read how Calibre uses AI to accelerate semiconductor verification and manufacturing while maintaining the accuracy and reliability engineers trust.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-17T14:15:00Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 2.198,
+        "score": 2.888,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "18d1aabf3eba",
+        "title": "Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for 2027 Sydney Deployment",
+        "summary": "Silicon Quantum Computing (SQC) has entered into a multi-year agreement with Maybell Quantum to deploy the ColdCloud cryogenic cooling platform at SQC's facility in Sydney, Australia, in 2027.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-18T21:33:13Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.748,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "c981ae5ea317",
         "title": "AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant Systems",
@@ -368,7 +384,7 @@
         "published": "2026-12-18T17:13:10Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.694,
+        "score": 3.448,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +400,7 @@
         "published": "2026-12-18T16:28:39Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.642,
+        "score": 3.399,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +416,7 @@
         "published": "2026-12-18T16:21:06Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.633,
+        "score": 3.391,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +432,7 @@
         "published": "2026-12-18T13:03:29Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.41,
+        "score": 3.182,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +448,7 @@
         "published": "2026-12-18T12:56:42Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.402,
+        "score": 3.175,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +464,7 @@
         "published": "2026-12-18T12:42:07Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.386,
+        "score": 3.161,
         "summary_source": "feed",
         "related": []
       },
@@ -464,28 +480,44 @@
         "published": "2026-12-18T12:21:45Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.364,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2a5eb4eacfab",
-        "title": "Help AG Partners with IonQ to Integrate PQC and QKD into Quantum 360 Managed Security Offering",
-        "summary": "Help AG has partnered with IonQ to integrate post-quantum cryptography and quantum key distribution technologies into its Quantum 360 managed security offering in the UAE and Saudi Arabia.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/help-ag-partners-with-ionq-to-integrate-pqc-and-qkd-into-quantum-360-managed-security-offering/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-18T12:19:27Z",
-        "first_seen": "2026-12-18T15:58:05Z",
-        "importance": null,
-        "score": 3.362,
+        "score": 3.14,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "fa097f98fdcb",
+        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+        "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-18T22:41:27Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.831,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b04be46eef68",
+        "title": "Friday Squid Blogging: Two Hours of Squid",
+        "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing.",
+        "why_it_matters": "",
+        "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+        "source": "Schneier on Security",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-18T22:03:46Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.785,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "62b4ac4ccc61",
         "title": "FreshBooks takes accounting platform offline after security threat",
@@ -498,7 +530,7 @@
         "published": "2026-12-18T21:11:31Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.988,
+        "score": 3.722,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +546,7 @@
         "published": "2026-12-18T20:12:09Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.912,
+        "score": 3.652,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +562,7 @@
         "published": "2026-12-18T19:54:51Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.891,
+        "score": 3.631,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +578,7 @@
         "published": "2026-12-18T15:00:10Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.54,
+        "score": 3.304,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +594,7 @@
         "published": "2026-12-18T12:01:55Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.343,
+        "score": 3.12,
         "summary_source": "feed",
         "related": []
       },
@@ -578,39 +610,7 @@
         "published": "2026-12-18T11:24:48Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.303,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "21ba927bb4c9",
-        "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-        "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-18T10:20:40Z",
-        "first_seen": "2026-12-18T15:58:05Z",
-        "importance": null,
-        "score": 3.236,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "beac7c88a88e",
-        "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-        "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-18T09:16:32Z",
-        "first_seen": "2026-12-18T15:58:05Z",
-        "importance": null,
-        "score": 3.17,
+        "score": 3.083,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.386,
+        "score": 2.227,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.273,
+        "score": 2.122,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.268,
+        "score": 2.117,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.518,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-12-16T15:00:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.405,
+        "score": 1.311,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +708,7 @@
         "published": "2026-12-16T15:00:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.405,
+        "score": 1.311,
         "summary_source": "feed",
         "related": []
       },
@@ -724,7 +724,7 @@
         "published": "2026-12-12T01:10:18Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 0.17,
+        "score": 0.158,
         "summary_source": "feed",
         "related": []
       },
@@ -740,7 +740,7 @@
         "published": "2026-12-10T15:36:06Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.089,
+        "score": 0.083,
         "summary_source": "feed",
         "related": []
       }
@@ -758,7 +758,7 @@
         "published": "2026-12-18T15:30:39Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.575,
+        "score": 3.336,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +774,7 @@
         "published": "2026-12-18T14:52:53Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.531,
+        "score": 3.296,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +790,7 @@
         "published": "2026-12-18T14:48:03Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.526,
+        "score": 3.291,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +806,7 @@
         "published": "2026-12-18T11:03:24Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.281,
+        "score": 3.062,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +822,7 @@
         "published": "2026-12-18T04:08:29Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 2.872,
+        "score": 2.68,
         "summary_source": "feed",
         "related": []
       },
@@ -838,7 +838,7 @@
         "published": "2026-12-18T03:50:40Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 2.855,
+        "score": 2.665,
         "summary_source": "feed",
         "related": []
       },
@@ -854,7 +854,7 @@
         "published": "2026-12-18T02:24:05Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 2.777,
+        "score": 2.592,
         "summary_source": "feed",
         "related": []
       },
@@ -870,7 +870,7 @@
         "published": "2026-12-18T00:59:26Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 2.703,
+        "score": 2.523,
         "summary_source": "feed",
         "related": []
       }
@@ -888,7 +888,7 @@
         "published": "2026-12-18T12:36:36Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.38,
+        "score": 3.155,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-12-18T12:10:52Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.353,
+        "score": 3.129,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +920,7 @@
         "published": "2026-12-18T10:03:27Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.218,
+        "score": 3.004,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +936,7 @@
         "published": "2026-12-18T09:54:17Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.209,
+        "score": 2.995,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +952,7 @@
         "published": "2026-12-18T08:46:07Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.139,
+        "score": 2.93,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +968,7 @@
         "published": "2026-12-18T07:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 3.034,
+        "score": 2.832,
         "summary_source": "feed",
         "related": []
       },
@@ -984,7 +984,7 @@
         "published": "2026-12-17T17:56:27Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.36,
+        "score": 2.202,
         "summary_source": "feed",
         "related": []
       },
@@ -1000,7 +1000,7 @@
         "published": "2026-12-17T15:47:40Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.264,
+        "score": 2.113,
         "summary_source": "feed",
         "related": []
       }
@@ -1018,7 +1018,7 @@
         "published": "2026-12-18T19:55:25Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.892,
+        "score": 3.632,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-12-18T16:04:32Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.614,
+        "score": 3.373,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-12-18T15:34:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.578,
+        "score": 3.34,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-12-18T09:55:10Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.21,
+        "score": 2.996,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1082,7 @@
         "published": "2026-12-17T16:40:56Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.303,
+        "score": 2.15,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-17T16:29:24Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.295,
+        "score": 2.142,
         "summary_source": "feed",
         "related": []
       },
@@ -1114,7 +1114,7 @@
         "published": "2026-12-17T07:45:59Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.94,
+        "score": 1.811,
         "summary_source": "feed",
         "related": []
       },
@@ -1130,12 +1130,28 @@
         "published": "2026-12-16T16:40:50Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.451,
+        "score": 1.354,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Biotech": [
+      {
+        "id": "caaf3ce9c1dd",
+        "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+        "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-18T22:16:48Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.801,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "6f6686991bde",
         "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
@@ -1148,7 +1164,7 @@
         "published": "2026-12-18T17:21:39Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.704,
+        "score": 3.457,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1180,7 @@
         "published": "2026-12-18T15:58:05Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.606,
+        "score": 3.366,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1196,7 @@
         "published": "2026-12-18T15:27:03Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.57,
+        "score": 3.332,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1212,7 @@
         "published": "2026-12-18T15:14:15Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.556,
+        "score": 3.319,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1228,7 @@
         "published": "2026-12-18T14:56:13Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.535,
+        "score": 3.3,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,7 +1244,7 @@
         "published": "2026-12-18T14:47:41Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.526,
+        "score": 3.291,
         "summary_source": "feed",
         "related": []
       },
@@ -1244,23 +1260,7 @@
         "published": "2026-12-17T22:22:42Z",
         "first_seen": "2026-12-18T01:03:10Z",
         "importance": null,
-        "score": 2.57,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ca4df73ced1b",
-        "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
-        "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-17T21:53:42Z",
-        "first_seen": "2026-12-18T01:03:10Z",
-        "importance": null,
-        "score": 2.546,
+        "score": 2.399,
         "summary_source": "feed",
         "related": []
       }
@@ -1278,7 +1278,7 @@
         "published": "2026-12-18T15:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.54,
+        "score": 3.304,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1294,7 @@
         "published": "2026-12-18T14:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.472,
+        "score": 3.241,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1310,7 @@
         "published": "2026-12-18T13:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.406,
+        "score": 3.179,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1326,7 @@
         "published": "2026-12-18T11:54:35Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.335,
+        "score": 3.113,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1342,7 @@
         "published": "2026-12-17T17:48:25Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 2.354,
+        "score": 2.197,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1358,7 @@
         "published": "2026-12-17T15:38:32Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.258,
+        "score": 2.107,
         "summary_source": "feed",
         "related": []
       },
@@ -1374,7 +1374,7 @@
         "published": "2026-12-17T13:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.146,
+        "score": 2.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1390,7 +1390,7 @@
         "published": "2026-12-17T12:30:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.125,
+        "score": 1.983,
         "summary_source": "feed",
         "related": []
       }
@@ -1408,7 +1408,7 @@
         "published": "2026-12-18T20:44:04Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.953,
+        "score": 3.689,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-12-17T19:18:33Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.423,
+        "score": 2.261,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-12-17T16:27:38Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.293,
+        "score": 2.14,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-12-17T15:55:53Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.27,
+        "score": 2.119,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1472,7 @@
         "published": "2026-12-16T23:35:43Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.657,
+        "score": 1.547,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,7 +1488,7 @@
         "published": "2026-12-16T20:37:46Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.565,
+        "score": 1.461,
         "summary_source": "feed",
         "related": []
       },
@@ -1504,7 +1504,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.46,
+        "score": 1.362,
         "summary_source": "feed",
         "related": []
       },
@@ -1520,7 +1520,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.46,
+        "score": 1.362,
         "summary_source": "feed",
         "related": []
       }
@@ -1538,7 +1538,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.911,
+        "score": 3.65,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-12-18T16:46:21Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.662,
+        "score": 3.418,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1570,7 @@
         "published": "2026-12-17T21:52:28Z",
         "first_seen": "2026-12-18T01:03:10Z",
         "importance": null,
-        "score": 2.545,
+        "score": 2.376,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1586,7 @@
         "published": "2026-12-17T14:36:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.213,
+        "score": 2.065,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1602,7 @@
         "published": "2026-12-17T08:00:00Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.949,
+        "score": 1.819,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1618,7 @@
         "published": "2026-12-16T20:20:49Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.557,
+        "score": 1.453,
         "summary_source": "feed",
         "related": []
       },
@@ -1634,7 +1634,7 @@
         "published": "2026-12-14T22:01:02Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 0.638,
+        "score": 0.596,
         "summary_source": "feed",
         "related": []
       },
@@ -1650,12 +1650,44 @@
         "published": "2026-12-14T17:00:31Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 0.579,
+        "score": 0.541,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Funding & M&A": [
+      {
+        "id": "f79666ccf16d",
+        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+        "why_it_matters": "",
+        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+        "source": "TechCrunch Venture",
+        "type": "news",
+        "sector": "Funding & M&A",
+        "published": "2026-12-18T23:43:27Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.908,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "da9945cc7023",
+        "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+        "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+        "why_it_matters": "",
+        "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+        "source": "TechCrunch Venture",
+        "type": "news",
+        "sector": "Funding & M&A",
+        "published": "2026-12-18T22:30:13Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.817,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "8bee1155469a",
         "title": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
@@ -1668,7 +1700,7 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.964,
+        "score": 3.7,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1716,7 @@
         "published": "2026-12-18T12:00:56Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.342,
+        "score": 3.119,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1732,7 @@
         "published": "2026-12-17T12:00:51Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 2.105,
+        "score": 1.965,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1748,7 @@
         "published": "2026-12-16T22:40:04Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.628,
+        "score": 1.52,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1764,7 @@
         "published": "2026-12-16T21:51:20Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.603,
+        "score": 1.496,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,39 +1780,7 @@
         "published": "2026-12-16T15:15:05Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 1.411,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f0fad0514c33",
-        "title": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
-        "summary": "A total of 23 companies joined The Crunchbase Unicorn Board in November, the fewest in any month so far this year.",
-        "why_it_matters": "",
-        "link": "https://news.crunchbase.com/startups/new-unicorns-crunchbase-board-valuation-anthropic-ai-deeptech/",
-        "source": "Crunchbase News",
-        "type": "news",
-        "sector": "Funding & M&A",
-        "published": "2026-12-16T12:00:45Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 1.326,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4fc7d8d3942d",
-        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-        "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-        "why_it_matters": "",
-        "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-        "source": "TechCrunch Venture",
-        "type": "news",
-        "sector": "Funding & M&A",
-        "published": "2026-12-16T00:30:00Z",
-        "first_seen": "2026-12-16T06:49:52Z",
-        "importance": null,
-        "score": 1.062,
+        "score": 1.317,
         "summary_source": "feed",
         "related": []
       }
@@ -1798,7 +1798,7 @@
         "published": "2026-12-18T16:25:42Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.638,
+        "score": 3.396,
         "summary_source": "none",
         "related": []
       },
@@ -1814,7 +1814,7 @@
         "published": "2026-12-18T16:18:00Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.629,
+        "score": 3.387,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1830,7 @@
         "published": "2026-12-18T16:00:00Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.608,
+        "score": 3.368,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1846,7 @@
         "published": "2026-12-18T15:02:28Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.542,
+        "score": 3.306,
         "summary_source": "none",
         "related": []
       },
@@ -1862,7 +1862,7 @@
         "published": "2026-12-18T14:16:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.49,
+        "score": 3.257,
         "summary_source": "feed",
         "related": []
       },
@@ -1878,7 +1878,7 @@
         "published": "2026-12-18T12:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.341,
+        "score": 3.118,
         "summary_source": "feed",
         "related": []
       },
@@ -1894,7 +1894,7 @@
         "published": "2026-12-18T11:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.277,
+        "score": 3.059,
         "summary_source": "feed",
         "related": []
       },
@@ -1910,12 +1910,108 @@
         "published": "2026-12-18T10:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 3.215,
+        "score": 3.0,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "f6353f08ba1d",
+        "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+        "summary": "Ina Fried / Axios : Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users — Meta is taking a step toward turning people's conversations with its Muse AI agent into fuel for…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261218/p43",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-19T00:15:00Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.553,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "4cf3a89f6890",
+        "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+        "summary": "New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261218/p42",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-19T00:06:08Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.543,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "e3b964911e71",
+        "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+        "summary": "Jay Peters / The Verge : OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 — OpenAI's speedy computer use tool is coming to a new platform and will briefly be available on more…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261218/p41",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-18T23:51:10Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.526,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "2136d518f765",
+        "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+        "summary": "Emily Birnbaum / Bloomberg : Letter: Nvidia's board told Sen.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261218/p40",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-18T23:10:00Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.479,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "2eafdca1da64",
+        "title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+        "summary": "Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261218/p39",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-18T22:51:21Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.459,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "bdb5c2476905",
+        "title": "AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)",
+        "summary": "Elad Gil / Elad Blog : AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters — Everything continues to accelerate in AI.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261218/p38",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-18T22:15:03Z",
+        "first_seen": "2026-12-19T00:56:08Z",
+        "importance": null,
+        "score": 3.419,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "d94add8cedcb",
         "title": "A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 \"Flawed\", and a new audit found issues in all five benchmarks it examined (Hamel's Blog)",
@@ -1928,7 +2024,7 @@
         "published": "2026-12-18T21:00:53Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.577,
+        "score": 3.338,
         "summary_source": "feed",
         "related": []
       },
@@ -1944,109 +2040,24 @@
         "published": "2026-12-18T20:40:03Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 3.553,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ff239f4435a1",
-        "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
-        "summary": "Annie Palmer / CNBC : Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program — Amazon is enlisting Zipline to handle some of its drone deliveries, an unlikely pairing between two rivals, as the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261218/p32",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-18T20:15:02Z",
-        "first_seen": "2026-12-18T21:21:06Z",
-        "importance": null,
-        "score": 3.524,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e98bc0184bdb",
-        "title": "An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)",
-        "summary": "Allyson Versprille / Bloomberg : An air traffic controller turned whistleblower tells Congress that the FAA's rollout of an AI tool is confusing controllers and putting flight safety at risk — The Federal Aviation Administration's rapid rollout of a new artificial intelligence…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261218/p31",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-18T20:00:49Z",
-        "first_seen": "2026-12-18T21:21:06Z",
-        "importance": null,
-        "score": 3.508,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6145569780ab",
-        "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)",
-        "summary": "Blake Brittain / Reuters : A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on “speculation” — Apple (AAPL.O) has convinced a Delaware federal judge to reduce a $110.7 million verdict…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261218/p30",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-18T19:51:03Z",
-        "first_seen": "2026-12-18T21:21:06Z",
-        "importance": null,
-        "score": 3.497,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b0e499095c1f",
-        "title": "Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N. Korea's TraderTraitor (Ben Weiss/Bloomberg)",
-        "summary": "Ben Weiss / Bloomberg : Binance says CITA Lab was the startup that targeted a staffer with a fake job interview in its $6.3B hack; FBI calls CITA a front for N.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261218/p29",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-18T19:40:01Z",
-        "first_seen": "2026-12-18T21:21:06Z",
-        "importance": null,
-        "score": 3.485,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5c5206a7bd96",
-        "title": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
-        "summary": "Steven Church / Bloomberg : A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids — Walt Disney Co. won court permission to license technology behind artificial-intelligence…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261218/p17",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-18T15:51:00Z",
-        "first_seen": "2026-12-18T15:58:05Z",
-        "importance": null,
-        "score": 3.238,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5101f5ed1d0d",
-        "title": "Filing: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers (Sergiu Gatlan/BleepingComputer)",
-        "summary": "Sergiu Gatlan / BleepingComputer : Filing: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers — Deloitte, one of the world's largest accounting firms, revealed earlier this week…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261218/p16",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-18T15:15:01Z",
-        "first_seen": "2026-12-18T15:58:05Z",
-        "importance": null,
-        "score": 3.201,
+        "score": 3.316,
         "summary_source": "feed",
         "related": []
       }
     ]
   },
   "emerging": [
+    {
+      "term": "background",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "6dc8c357d7be",
+        "b04be46eef68",
+        "d94add8cedcb"
+      ],
+      "score": 5.83
+    },
     {
       "term": "four",
       "sources": 4,
@@ -2056,7 +2067,7 @@
         "36a7aad4d11a",
         "6bbb56d22313"
       ],
-      "score": 7.64
+      "score": 5.6
     },
     {
       "term": "deadline",
@@ -2067,18 +2078,29 @@
         "de00c72f4053",
         "e88f8eb55156"
       ],
-      "score": 7.5
+      "score": 5.25
     },
     {
-      "term": "spain",
+      "term": "platform",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "18d1aabf3eba",
+        "62b4ac4ccc61",
+        "c63e56028ee8"
+      ],
+      "score": 4.94
+    },
+    {
+      "term": "risks",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "63383eb2a0c7",
-        "c63e56028ee8",
-        "6145569780ab"
+        "7c727fafc9f4",
+        "39b95c15dbb6",
+        "2eafdca1da64"
       ],
-      "score": 6.56
+      "score": 4.77
     },
     {
       "term": "speed",
@@ -2089,29 +2111,7 @@
         "6f6686991bde",
         "ab67e8cf8d0e"
       ],
-      "score": 6.56
-    },
-    {
-      "term": "world",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "21ba927bb4c9",
-        "500415011949",
-        "c4b8ce3f787d"
-      ],
-      "score": 6.0
-    },
-    {
-      "term": "revealed",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "21ba927bb4c9",
-        "13c3127b01e9",
-        "5101f5ed1d0d"
-      ],
-      "score": 5.83
+      "score": 4.77
     },
     {
       "term": "cryptography",
@@ -2119,10 +2119,10 @@
       "sectors": 3,
       "ids": [
         "aed92e1a143e",
-        "2a5eb4eacfab",
-        "34a3dfd08f1d"
+        "34a3dfd08f1d",
+        "e88f8eb55156"
       ],
-      "score": 5.25
+      "score": 4.38
     },
     {
       "term": "enterprise",
@@ -2133,7 +2133,7 @@
         "8715c2a8149c",
         "550177a79aad"
       ],
-      "score": 5.25
+      "score": 4.38
     }
   ],
   "stock_watch": [],
@@ -2413,7 +2413,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 36,
+      "new_items": 22,
       "summarised": 0
     }
   }
