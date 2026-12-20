@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generated_at": "2026-12-19T20:38:08Z",
-  "last_updated": "2026-12-19 20:38 UTC",
-  "is_sunday_edition": false,
+  "generated_at": "2026-12-20T00:12:55Z",
+  "last_updated": "2026-12-20 00:12 UTC",
+  "is_sunday_edition": true,
   "priority_sectors": [
     "AI",
     "Semiconductors",
@@ -25,7 +25,23 @@
       "published": "2026-12-19T19:46:39Z",
       "first_seen": "2026-12-19T20:38:08Z",
       "importance": null,
-      "score": 3.934,
+      "score": 3.672,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "33e232b149d3",
+      "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+      "summary": "Gill Plimmer / Financial Times : A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China — Fully automated underground wastewater plant highlights the country's advances in…",
+      "why_it_matters": "",
+      "link": "https://www.techmeme.com/261219/p15",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-12-20T00:00:14Z",
+      "first_seen": "2026-12-20T00:12:55Z",
+      "importance": null,
+      "score": 3.585,
       "summary_source": "feed",
       "related": []
     },
@@ -41,7 +57,7 @@
       "published": "2026-12-19T17:33:09Z",
       "first_seen": "2026-12-19T20:38:08Z",
       "importance": null,
-      "score": 3.769,
+      "score": 3.518,
       "summary_source": "feed",
       "related": []
     },
@@ -57,7 +73,7 @@
       "published": "2026-12-19T17:22:44Z",
       "first_seen": "2026-12-19T20:38:08Z",
       "importance": null,
-      "score": 3.757,
+      "score": 3.507,
       "summary_source": "feed",
       "related": []
     },
@@ -73,23 +89,7 @@
       "published": "2026-12-19T17:02:36Z",
       "first_seen": "2026-12-19T20:38:08Z",
       "importance": null,
-      "score": 3.733,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "b48d8291c67b",
-      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
-      "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-19T15:26:32Z",
-      "first_seen": "2026-12-19T20:38:08Z",
-      "importance": null,
-      "score": 3.619,
+      "score": 3.484,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-18T05:00:13Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.865,
+        "score": 1.741,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-18T00:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 1.694,
+        "score": 1.581,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-17T22:51:03Z",
         "first_seen": "2026-12-18T01:03:10Z",
         "importance": null,
-        "score": 1.657,
+        "score": 1.546,
         "summary_source": "none",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-17T19:24:18Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.55,
+        "score": 1.447,
         "summary_source": "none",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-17T17:52:43Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.505,
+        "score": 1.405,
         "summary_source": "none",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.119,
+        "score": 1.044,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.119,
+        "score": 1.044,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.119,
+        "score": 1.044,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-12-19T01:00:00Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.741,
+        "score": 2.558,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-12-18T23:39:30Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.671,
+        "score": 2.493,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-18T23:20:02Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.654,
+        "score": 2.477,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-18T22:53:25Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.632,
+        "score": 2.456,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-18T22:37:50Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.619,
+        "score": 2.444,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-18T21:00:00Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.538,
+        "score": 2.369,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-18T16:44:45Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.338,
+        "score": 2.182,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-12-18T08:45:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.004,
+        "score": 1.871,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-19T19:46:39Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.934,
+        "score": 3.672,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-19T17:22:44Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.757,
+        "score": 3.507,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-19T16:40:59Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.707,
+        "score": 3.46,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-19T16:21:53Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.684,
+        "score": 3.439,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-12-19T01:36:43Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.773,
+        "score": 2.589,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-12-19T00:21:22Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.707,
+        "score": 2.527,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-12-18T22:35:01Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.616,
+        "score": 2.442,
         "summary_source": "feed",
         "related": []
       },
@@ -480,7 +480,7 @@
         "published": "2026-12-18T21:33:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.565,
+        "score": 2.394,
         "summary_source": "feed",
         "related": []
       }
@@ -498,7 +498,7 @@
         "published": "2026-12-19T15:26:32Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.619,
+        "score": 3.378,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +514,7 @@
         "published": "2026-12-19T15:17:34Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.609,
+        "score": 3.369,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +530,7 @@
         "published": "2026-12-18T22:41:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.622,
+        "score": 2.447,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +546,7 @@
         "published": "2026-12-18T22:03:46Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.59,
+        "score": 2.418,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +562,7 @@
         "published": "2026-12-18T21:11:31Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.547,
+        "score": 2.377,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +578,7 @@
         "published": "2026-12-18T20:12:09Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.499,
+        "score": 2.332,
         "summary_source": "feed",
         "related": []
       },
@@ -594,7 +594,7 @@
         "published": "2026-12-18T19:54:51Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.485,
+        "score": 2.32,
         "summary_source": "feed",
         "related": []
       },
@@ -610,7 +610,7 @@
         "published": "2026-12-18T15:00:10Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.261,
+        "score": 2.11,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.524,
+        "score": 1.423,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.452,
+        "score": 1.355,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.449,
+        "score": 1.352,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.97,
+        "score": 0.905,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-12-16T15:00:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.897,
+        "score": 0.837,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +708,7 @@
         "published": "2026-12-16T15:00:00Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.897,
+        "score": 0.837,
         "summary_source": "feed",
         "related": []
       },
@@ -724,7 +724,7 @@
         "published": "2026-12-12T01:10:18Z",
         "first_seen": "2026-12-12T02:56:02Z",
         "importance": null,
-        "score": 0.108,
+        "score": 0.101,
         "summary_source": "feed",
         "related": []
       },
@@ -740,7 +740,7 @@
         "published": "2026-12-10T15:36:06Z",
         "first_seen": "2026-12-11T06:51:41Z",
         "importance": null,
-        "score": 0.057,
+        "score": 0.053,
         "summary_source": "feed",
         "related": []
       }
@@ -758,7 +758,7 @@
         "published": "2026-12-19T17:33:09Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.769,
+        "score": 3.518,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +774,7 @@
         "published": "2026-12-19T17:02:36Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.733,
+        "score": 3.484,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +790,7 @@
         "published": "2026-12-19T15:48:29Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.645,
+        "score": 3.402,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +806,7 @@
         "published": "2026-12-19T14:45:32Z",
         "first_seen": "2026-12-19T15:13:41Z",
         "importance": null,
-        "score": 3.572,
+        "score": 3.334,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +822,7 @@
         "published": "2026-12-19T04:12:35Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.915,
+        "score": 2.721,
         "summary_source": "feed",
         "related": []
       },
@@ -838,7 +838,7 @@
         "published": "2026-12-19T03:15:56Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.863,
+        "score": 2.672,
         "summary_source": "feed",
         "related": []
       },
@@ -854,7 +854,7 @@
         "published": "2026-12-19T02:53:48Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.843,
+        "score": 2.653,
         "summary_source": "feed",
         "related": []
       },
@@ -870,7 +870,7 @@
         "published": "2026-12-19T02:15:09Z",
         "first_seen": "2026-12-19T07:06:22Z",
         "importance": null,
-        "score": 2.808,
+        "score": 2.621,
         "summary_source": "feed",
         "related": []
       }
@@ -888,7 +888,7 @@
         "published": "2026-12-18T12:36:36Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.159,
+        "score": 2.015,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-12-18T12:10:52Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.141,
+        "score": 1.999,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +920,7 @@
         "published": "2026-12-18T10:03:27Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.056,
+        "score": 1.919,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +936,7 @@
         "published": "2026-12-18T09:54:17Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.049,
+        "score": 1.913,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +952,7 @@
         "published": "2026-12-18T08:46:07Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.005,
+        "score": 1.872,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +968,7 @@
         "published": "2026-12-18T07:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 1.938,
+        "score": 1.809,
         "summary_source": "feed",
         "related": []
       },
@@ -984,7 +984,7 @@
         "published": "2026-12-17T17:56:27Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.507,
+        "score": 1.407,
         "summary_source": "feed",
         "related": []
       },
@@ -1000,7 +1000,7 @@
         "published": "2026-12-17T15:47:40Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.446,
+        "score": 1.35,
         "summary_source": "feed",
         "related": []
       }
@@ -1018,7 +1018,7 @@
         "published": "2026-12-18T19:55:25Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.486,
+        "score": 2.32,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-12-18T16:04:32Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.308,
+        "score": 2.154,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-12-18T15:34:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.286,
+        "score": 2.133,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-12-18T09:55:10Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.05,
+        "score": 1.914,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1082,7 @@
         "published": "2026-12-17T16:40:56Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.471,
+        "score": 1.373,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-17T16:29:24Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.466,
+        "score": 1.368,
         "summary_source": "feed",
         "related": []
       },
@@ -1114,7 +1114,7 @@
         "published": "2026-12-17T07:45:59Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.239,
+        "score": 1.156,
         "summary_source": "feed",
         "related": []
       },
@@ -1130,7 +1130,7 @@
         "published": "2026-12-16T16:40:50Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.927,
+        "score": 0.865,
         "summary_source": "feed",
         "related": []
       }
@@ -1148,7 +1148,7 @@
         "published": "2026-12-19T12:00:00Z",
         "first_seen": "2026-12-19T15:13:41Z",
         "importance": null,
-        "score": 3.387,
+        "score": 3.162,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1164,7 @@
         "published": "2026-12-18T22:16:48Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.601,
+        "score": 2.428,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1180,7 @@
         "published": "2026-12-18T17:21:39Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.366,
+        "score": 2.208,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1196,7 @@
         "published": "2026-12-18T15:58:05Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.303,
+        "score": 2.15,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1212,7 @@
         "published": "2026-12-18T15:27:03Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.28,
+        "score": 2.129,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,7 +1228,7 @@
         "published": "2026-12-18T15:14:15Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.271,
+        "score": 2.12,
         "summary_source": "feed",
         "related": []
       },
@@ -1244,7 +1244,7 @@
         "published": "2026-12-18T14:56:13Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.258,
+        "score": 2.108,
         "summary_source": "feed",
         "related": []
       },
@@ -1260,7 +1260,7 @@
         "published": "2026-12-18T14:47:41Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.252,
+        "score": 2.102,
         "summary_source": "feed",
         "related": []
       }
@@ -1278,7 +1278,7 @@
         "published": "2026-12-18T15:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.261,
+        "score": 2.11,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1294,7 @@
         "published": "2026-12-18T14:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.218,
+        "score": 2.07,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1310,7 @@
         "published": "2026-12-18T13:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.175,
+        "score": 2.03,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1326,7 @@
         "published": "2026-12-18T11:54:35Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.13,
+        "score": 1.988,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1342,7 @@
         "published": "2026-12-17T17:48:25Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.503,
+        "score": 1.403,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1358,7 @@
         "published": "2026-12-17T15:38:32Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.442,
+        "score": 1.346,
         "summary_source": "feed",
         "related": []
       },
@@ -1374,7 +1374,7 @@
         "published": "2026-12-17T13:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.37,
+        "score": 1.279,
         "summary_source": "feed",
         "related": []
       },
@@ -1390,7 +1390,7 @@
         "published": "2026-12-17T12:30:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.357,
+        "score": 1.267,
         "summary_source": "feed",
         "related": []
       }
@@ -1408,7 +1408,7 @@
         "published": "2026-12-18T20:44:04Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.525,
+        "score": 2.356,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-12-17T19:18:33Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.547,
+        "score": 1.444,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-12-17T16:27:38Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.465,
+        "score": 1.367,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-12-17T15:55:53Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.45,
+        "score": 1.353,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1472,7 @@
         "published": "2026-12-16T23:35:43Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.059,
+        "score": 0.988,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,7 +1488,7 @@
         "published": "2026-12-16T20:37:46Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.0,
+        "score": 0.933,
         "summary_source": "feed",
         "related": []
       },
@@ -1504,7 +1504,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 0.932,
+        "score": 0.87,
         "summary_source": "feed",
         "related": []
       },
@@ -1520,7 +1520,7 @@
         "published": "2026-12-18T05:00:00Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 0.932,
+        "score": 0.87,
         "summary_source": "feed",
         "related": []
       }
@@ -1538,7 +1538,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.498,
+        "score": 2.332,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-12-18T16:46:21Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.339,
+        "score": 2.183,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1570,7 @@
         "published": "2026-12-17T21:52:28Z",
         "first_seen": "2026-12-18T01:03:10Z",
         "importance": null,
-        "score": 1.626,
+        "score": 1.517,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1586,7 @@
         "published": "2026-12-17T14:36:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.413,
+        "score": 1.319,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1602,7 @@
         "published": "2026-12-17T08:00:00Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 1.245,
+        "score": 1.162,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1618,7 @@
         "published": "2026-12-16T20:20:49Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 0.994,
+        "score": 0.928,
         "summary_source": "feed",
         "related": []
       },
@@ -1634,7 +1634,7 @@
         "published": "2026-12-14T22:01:02Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 0.408,
+        "score": 0.38,
         "summary_source": "feed",
         "related": []
       },
@@ -1650,7 +1650,7 @@
         "published": "2026-12-14T17:00:31Z",
         "first_seen": "2026-12-15T13:31:08Z",
         "importance": null,
-        "score": 0.37,
+        "score": 0.345,
         "summary_source": "feed",
         "related": []
       }
@@ -1668,7 +1668,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.674,
+        "score": 2.496,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1684,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 2.612,
+        "score": 2.438,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1700,7 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.532,
+        "score": 2.363,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1716,7 @@
         "published": "2026-12-18T12:00:56Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.134,
+        "score": 1.992,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1732,7 @@
         "published": "2026-12-17T12:00:51Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 1.345,
+        "score": 1.255,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,7 +1748,7 @@
         "published": "2026-12-16T22:40:04Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.04,
+        "score": 0.971,
         "summary_source": "feed",
         "related": []
       },
@@ -1764,7 +1764,7 @@
         "published": "2026-12-16T21:51:20Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 1.024,
+        "score": 0.956,
         "summary_source": "feed",
         "related": []
       },
@@ -1780,7 +1780,7 @@
         "published": "2026-12-16T15:15:05Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.902,
+        "score": 0.841,
         "summary_source": "feed",
         "related": []
       }
@@ -1798,7 +1798,7 @@
         "published": "2026-12-19T14:17:00Z",
         "first_seen": "2026-12-19T15:13:41Z",
         "importance": null,
-        "score": 3.539,
+        "score": 3.304,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1814,7 @@
         "published": "2026-12-19T10:29:00Z",
         "first_seen": "2026-12-19T15:13:41Z",
         "importance": null,
-        "score": 3.29,
+        "score": 3.071,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1830,7 @@
         "published": "2026-12-18T16:25:42Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.324,
+        "score": 2.169,
         "summary_source": "none",
         "related": []
       },
@@ -1846,7 +1846,7 @@
         "published": "2026-12-18T16:18:00Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.318,
+        "score": 2.164,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,7 +1862,7 @@
         "published": "2026-12-18T16:00:00Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.305,
+        "score": 2.151,
         "summary_source": "feed",
         "related": []
       },
@@ -1878,7 +1878,7 @@
         "published": "2026-12-18T15:02:28Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 2.263,
+        "score": 2.112,
         "summary_source": "none",
         "related": []
       },
@@ -1894,7 +1894,7 @@
         "published": "2026-12-18T14:16:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.229,
+        "score": 2.081,
         "summary_source": "feed",
         "related": []
       },
@@ -1910,12 +1910,44 @@
         "published": "2026-12-18T12:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 2.134,
+        "score": 1.992,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "33e232b149d3",
+        "title": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+        "summary": "Gill Plimmer / Financial Times : A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China — Fully automated underground wastewater plant highlights the country's advances in…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261219/p15",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-20T00:00:14Z",
+        "first_seen": "2026-12-20T00:12:55Z",
+        "importance": null,
+        "score": 3.585,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a1ad0e0650ba",
+        "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+        "summary": "Esther Fung / Wall Street Journal : Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 — They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261219/p14",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-19T21:00:50Z",
+        "first_seen": "2026-12-20T00:12:55Z",
+        "importance": null,
+        "score": 3.385,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "332925a4f8ba",
         "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
@@ -1928,8 +1960,24 @@
         "published": "2026-12-19T17:55:00Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.416,
+        "score": 3.189,
         "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a9dd90cbad16",
+        "title": "Don't Pay Claude API Rates",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-19T22:47:07Z",
+        "first_seen": "2026-12-20T00:12:55Z",
+        "importance": null,
+        "score": 3.113,
+        "summary_source": "none",
         "related": []
       },
       {
@@ -1944,7 +1992,7 @@
         "published": "2026-12-19T16:20:01Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.314,
+        "score": 3.093,
         "summary_source": "feed",
         "related": []
       },
@@ -1960,7 +2008,7 @@
         "published": "2026-12-19T15:40:02Z",
         "first_seen": "2026-12-19T20:38:08Z",
         "importance": null,
-        "score": 3.272,
+        "score": 3.054,
         "summary_source": "feed",
         "related": []
       },
@@ -1976,71 +2024,23 @@
         "published": "2026-12-19T13:35:02Z",
         "first_seen": "2026-12-19T15:13:41Z",
         "importance": null,
-        "score": 3.143,
+        "score": 2.934,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "09739d761cc8",
-        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "id": "91b8e010b5ea",
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
         "summary": "",
         "why_it_matters": "",
-        "link": "https://news.ycombinator.com/item?id=50968353",
+        "link": "https://news.ycombinator.com/item?id=50968901",
         "source": "Hacker News",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-19T18:29:30Z",
-        "first_seen": "2026-12-19T20:38:08Z",
+        "published": "2026-12-19T19:18:21Z",
+        "first_seen": "2026-12-20T00:12:55Z",
         "importance": null,
-        "score": 3.071,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "8b160f097240",
-        "title": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
-        "summary": "CNBC : A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment — An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261219/p9",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-19T10:35:01Z",
-        "first_seen": "2026-12-19T15:13:41Z",
-        "importance": null,
-        "score": 2.967,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ab761e531223",
-        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://github.com/the-shop/mitnc",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-19T16:14:51Z",
-        "first_seen": "2026-12-19T20:38:08Z",
-        "importance": null,
-        "score": 2.941,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "47709a65b72c",
-        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-19T15:58:33Z",
-        "first_seen": "2026-12-19T20:38:08Z",
-        "importance": null,
-        "score": 2.925,
+        "score": 2.911,
         "summary_source": "none",
         "related": []
       }
@@ -2048,15 +2048,26 @@
   },
   "emerging": [
     {
+      "term": "errors",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "7ad1363a6e80",
+        "c4b8ce3f787d",
+        "a1ad0e0650ba"
+      ],
+      "score": 4.77
+    },
+    {
       "term": "claude",
       "sources": 4,
       "sectors": 3,
       "ids": [
         "b48d8291c67b",
         "543714902a32",
-        "a35fbf6c7450"
+        "a9dd90cbad16"
       ],
-      "score": 5.83
+      "score": 4.67
     },
     {
       "term": "ground",
@@ -2067,7 +2078,7 @@
         "cf2499d147e1",
         "83a4979afa04"
       ],
-      "score": 5.83
+      "score": 4.38
     },
     {
       "term": "formal verification",
@@ -2077,18 +2088,7 @@
         "8ab5d7b41e0d",
         "332925a4f8ba"
       ],
-      "score": 5.0
-    },
-    {
-      "term": "following",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "795bd730f79f",
-        "24bf034cd96d",
-        "9cbff59ac853"
-      ],
-      "score": 4.94
+      "score": 3.89
     },
     {
       "term": "among",
@@ -2099,7 +2099,7 @@
         "9984d113f290",
         "24bf034cd96d"
       ],
-      "score": 4.77
+      "score": 3.75
     },
     {
       "term": "compliance",
@@ -2110,29 +2110,29 @@
         "739116ccc3de",
         "95a510c1a86f"
       ],
-      "score": 4.77
+      "score": 3.75
     },
     {
-      "term": "semiconductor",
-      "sources": 4,
-      "sectors": 3,
-      "ids": [
-        "9652c2d7673d",
-        "63383eb2a0c7",
-        "8389c4b559f0"
-      ],
-      "score": 4.67
-    },
-    {
-      "term": "enterprise",
+      "term": "financial",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "1c131372d662",
-        "8715c2a8149c",
-        "550177a79aad"
+        "08a626145e9d",
+        "78d0acc6fb3d",
+        "33e232b149d3"
       ],
-      "score": 4.38
+      "score": 3.75
+    },
+    {
+      "term": "country",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "cf2499d147e1",
+        "5a47bc5e2d08",
+        "33e232b149d3"
+      ],
+      "score": 3.5
     }
   ],
   "stock_watch": [],
@@ -2412,7 +2412,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 17,
+      "new_items": 5,
       "summarised": 0
     }
   }
