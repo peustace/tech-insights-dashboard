@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-21T19:34:49Z",
-  "last_updated": "2026-12-21 19:34 UTC",
+  "generated_at": "2026-12-22T02:55:47Z",
+  "last_updated": "2026-12-22 02:55 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -10,87 +10,93 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "4 feed(s) returned no items; see Feed status at the bottom of the page."
+    "5 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
     {
-      "id": "e0f634a55f53",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities.",
+      "id": "e4e078e76b0b",
+      "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+      "summary": "Ana Maria Constantin / The Next Web : Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland — Google's app for managing AI coding agents is out on Android and iOS, but not in the EEA, the UK or…",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-21T19:02:59Z",
-      "first_seen": "2026-12-21T19:34:49Z",
+      "link": "https://www.techmeme.com/261221/p47",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-12-21T23:55:01Z",
+      "first_seen": "2026-12-22T02:55:47Z",
       "importance": null,
-      "score": 3.959,
+      "score": 4.147,
+      "summary_source": "feed",
+      "related": [
+        {
+          "source": "Hacker News",
+          "link": "https://antigravity.google/blog/antigravity-mobile/",
+          "title": "Google Antigravity on Android and iOS"
+        }
+      ]
+    },
+    {
+      "id": "ee642b8b760e",
+      "title": "BYD Sales Outside of China Up 84.7% in 2026",
+      "summary": "Following up on my reports on BYD’s November passenger vehicle sales and BYD’s November electric bus and commercial vehicle sales compared to November of last year, as well as comparisons across the first 11 months of the year, here’s a look at BYD’s sales outside of China.",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2026-12-22T01:54:44Z",
+      "first_seen": "2026-12-22T02:55:47Z",
+      "importance": null,
+      "score": 3.922,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "40434c451b22",
-      "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-      "summary": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul.",
+      "id": "34d91c46738e",
+      "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+      "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions.",
       "why_it_matters": "",
-      "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "source": "EFF Deeplinks",
+      "link": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
+      "source": "CleanTechnica",
       "type": "news",
-      "sector": "Policy",
-      "published": "2026-12-21T18:54:10Z",
-      "first_seen": "2026-12-21T19:34:49Z",
-      "importance": null,
-      "score": 3.948,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "a0c1328f12c7",
-      "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
-      "summary": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt: “AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, reliably unreliable digital processors…",
-      "why_it_matters": "",
-      "link": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
-      "source": "SemiEngineering",
-      "type": "news",
-      "sector": "Semiconductors",
-      "published": "2026-12-21T18:37:33Z",
-      "first_seen": "2026-12-21T19:34:49Z",
-      "importance": null,
-      "score": 3.927,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "28d40460ada9",
-      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
-      "summary": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second…",
-      "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/",
-      "source": "InfoQ",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-21T18:20:00Z",
-      "first_seen": "2026-12-21T19:34:49Z",
-      "importance": null,
-      "score": 3.905,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "13d33f36ccb0",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "",
-      "why_it_matters": "",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face",
-      "type": "news",
-      "sector": "AI",
-      "published": "2026-12-21T18:12:39Z",
-      "first_seen": "2026-12-21T19:34:49Z",
+      "sector": "Renewables",
+      "published": "2026-12-22T01:33:20Z",
+      "first_seen": "2026-12-22T02:55:47Z",
       "importance": null,
       "score": 3.896,
-      "summary_source": "none",
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "23ef7b57daa5",
+      "title": "U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS",
+      "summary": "The U.S. Department of Energy's FY 2027 Open Solicitation allocates approximately $400 million across six core program offices to fund research in Quantum Information Science, including quantum routing, materials, bioimaging, and nuclear physics.",
+      "why_it_matters": "",
+      "link": "https://quantumcomputingreport.com/u-s-department-of-energy-fy-2027-open-solicitation-funds-quantum-routing-materials-bioimaging-and-nuclear-physics-qis/",
+      "source": "Quantum Computing Report",
+      "type": "news",
+      "sector": "Quantum",
+      "published": "2026-12-22T00:05:26Z",
+      "first_seen": "2026-12-22T02:55:47Z",
+      "importance": null,
+      "score": 3.787,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "210eddfd492f",
+      "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+      "summary": "The IBM Silicon Spin Qubit Team demonstrated multi-round quantum error correction across three codes on an 18-qubit silicon processor using a cryoCMOS controller.",
+      "why_it_matters": "",
+      "link": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/",
+      "source": "Quantum Computing Report",
+      "type": "news",
+      "sector": "Quantum",
+      "published": "2026-12-21T23:32:32Z",
+      "first_seen": "2026-12-22T02:55:47Z",
+      "importance": null,
+      "score": 3.747,
+      "summary_source": "feed",
       "related": []
     }
   ],
@@ -108,7 +114,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.896,
+        "score": 3.382,
         "summary_source": "none",
         "related": []
       },
@@ -124,7 +130,7 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.817,
+        "score": 3.313,
         "summary_source": "none",
         "related": []
       },
@@ -140,7 +146,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.813,
+        "score": 1.573,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +162,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.813,
+        "score": 1.573,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +178,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.813,
+        "score": 1.573,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +194,7 @@
         "published": "2026-12-18T05:00:13Z",
         "first_seen": "2026-12-18T07:25:18Z",
         "importance": null,
-        "score": 0.755,
+        "score": 0.656,
         "summary_source": "none",
         "related": []
       },
@@ -204,28 +210,44 @@
         "published": "2026-12-18T00:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.686,
+        "score": 0.595,
         "summary_source": "none",
         "related": []
       },
       {
-        "id": "6e027aca967e",
-        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "id": "1fadb8b0e364",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
         "summary": "",
         "why_it_matters": "",
-        "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "source": "Hugging Face",
         "type": "news",
         "sector": "AI",
-        "published": "2026-12-17T22:51:03Z",
-        "first_seen": "2026-12-18T01:03:10Z",
+        "published": "2026-12-17T19:24:18Z",
+        "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.671,
+        "score": 0.545,
         "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "25a4afa8d9b6",
+        "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+        "summary": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge to deepen ties in semiconductors, talent, and supply chains despite trade friction.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-21T23:00:00Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.708,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "a0c1328f12c7",
         "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
@@ -238,7 +260,7 @@
         "published": "2026-12-21T18:37:33Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.927,
+        "score": 3.409,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +276,7 @@
         "published": "2026-12-21T16:19:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.757,
+        "score": 3.262,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +292,7 @@
         "published": "2026-12-21T15:30:45Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.699,
+        "score": 3.211,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +308,7 @@
         "published": "2026-12-21T15:15:20Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.68,
+        "score": 3.195,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +324,7 @@
         "published": "2026-12-21T14:00:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.593,
+        "score": 3.118,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +340,7 @@
         "published": "2026-12-21T08:04:59Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.206,
+        "score": 2.783,
         "summary_source": "feed",
         "related": []
       },
@@ -334,28 +356,76 @@
         "published": "2026-12-21T08:03:22Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.204,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "af93e801180b",
-        "title": "Agentic Coverage Closure",
-        "summary": "Accelerating functional verification with multi-agent AI.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/agentic-coverage-closure/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-21T08:02:39Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.203,
+        "score": 2.781,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "23ef7b57daa5",
+        "title": "U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS",
+        "summary": "The U.S. Department of Energy's FY 2027 Open Solicitation allocates approximately $400 million across six core program offices to fund research in Quantum Information Science, including quantum routing, materials, bioimaging, and nuclear physics.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/u-s-department-of-energy-fy-2027-open-solicitation-funds-quantum-routing-materials-bioimaging-and-nuclear-physics-qis/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-22T00:05:26Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.787,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "210eddfd492f",
+        "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
+        "summary": "The IBM Silicon Spin Qubit Team demonstrated multi-round quantum error correction across three codes on an 18-qubit silicon processor using a cryoCMOS controller.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-21T23:32:32Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.747,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "f222c5f80d47",
+        "title": "SemiQon Licenses Exclusive Rights from VTT to Commercialize Chip-Scale Electrical Cryo-Coolers",
+        "summary": "SemiQon has licensed exclusive commercial rights from VTT for patented chip-scale electrical cryo-cooling technology developed via the EU SoCool project. This solid-state solution replaces scarce liquid helium-3 stages to significantly shrink quantum cooling infrastructure.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/semiqon-licenses-exclusive-rights-from-vtt-to-commercialize-chip-scale-electrical-cryo-coolers/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-21T23:22:40Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.736,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "0c993966077e",
+        "title": "Finland’s SQLab Receives €9 Million ($9.6 Million USD) to Develop 3D-Packaged Autonomous QPU Operating at 10 Millikelvin",
+        "summary": "Finland’s SQLab has received €9 million to develop a 3D-packaged autonomous quantum processing unit operating at 10 millikelvin.",
+        "why_it_matters": "",
+        "link": "https://quantumcomputingreport.com/finlands-sqlab-receives-e9-million-9-6-million-usd-to-develop-3d-packaged-autonomous-qpu-operating-at-10-millikelvin/",
+        "source": "Quantum Computing Report",
+        "type": "news",
+        "sector": "Quantum",
+        "published": "2026-12-21T23:08:34Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.719,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "041cc4e7fc4f",
         "title": "Open Quantum Institute, Google Quantum AI, Microsoft, and NVIDIA Catalog 24 Super-Quadratic Advantage Regimes",
@@ -368,7 +438,7 @@
         "published": "2026-12-21T07:42:25Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.183,
+        "score": 2.763,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +454,7 @@
         "published": "2026-12-21T05:59:17Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 3.079,
+        "score": 2.673,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +470,7 @@
         "published": "2026-12-21T05:44:33Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 3.064,
+        "score": 2.66,
         "summary_source": "feed",
         "related": []
       },
@@ -416,76 +486,60 @@
         "published": "2026-12-21T05:15:35Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 3.036,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "245419c71e37",
-        "title": "Quobly and STMicroelectronics Detail 28nm FD-SOI CMOS Architecture and Cryogenic Design Kit for 300mm Silicon Spin Qubits",
-        "summary": "Quobly and STMicroelectronics detailed a 28nm FD-SOI CMOS architecture and cryogenic design kit for silicon spin qubits at IEDM 2026.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/quobly-and-stmicroelectronics-detail-28nm-fd-soi-cmos-architecture-and-cryogenic-design-kit-for-300mm-silicon-spin-qubits/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-21T04:51:23Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 3.013,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6a722410c3e5",
-        "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
-        "summary": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against background noise.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.29498",
-        "source": "arXiv quant-ph",
-        "type": "paper",
-        "sector": "Quantum",
-        "published": "2026-12-21T05:00:00Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 1.813,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f4ca2a361db4",
-        "title": "Mixed-state quantum topological order without topological entanglement",
-        "summary": "Topological entanglement entropy (TEE) is an example of a topological entanglement marker: A combination of subsystem von Neumann entropies constructed to capture an aspect of long-range entanglement (LRE), and to vanish when it is absent.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.29500",
-        "source": "arXiv quant-ph",
-        "type": "paper",
-        "sector": "Quantum",
-        "published": "2026-12-21T05:00:00Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 1.813,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d8e902bf7407",
-        "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
-        "summary": "Stabilizer R\\'enyi entropies (SREs) quantify the magic of quantum states. Here, we use SREs to bound the worst-case and average numbers of $T$-gates required to approximately prepare pure states.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.29507",
-        "source": "arXiv quant-ph",
-        "type": "paper",
-        "sector": "Quantum",
-        "published": "2026-12-21T05:00:00Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 1.813,
+        "score": 2.635,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "4c84bb075fce",
+        "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+        "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group.",
+        "why_it_matters": "",
+        "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+        "source": "Krebs on Security",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-21T23:05:56Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.716,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b3bd24498d16",
+        "title": "Yazio data breach exposes personal data of 26.5 million users",
+        "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-21T23:00:16Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.709,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "024dd704f34f",
+        "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+        "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-21T21:02:55Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.572,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "e0f634a55f53",
         "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
@@ -498,7 +552,7 @@
         "published": "2026-12-21T19:02:59Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.959,
+        "score": 3.437,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +568,7 @@
         "published": "2026-12-21T16:01:21Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.735,
+        "score": 3.242,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +584,7 @@
         "published": "2026-12-21T15:26:55Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.694,
+        "score": 3.207,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +600,7 @@
         "published": "2026-12-21T15:01:11Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.664,
+        "score": 3.18,
         "summary_source": "feed",
         "related": []
       },
@@ -562,55 +616,7 @@
         "published": "2026-12-21T12:02:10Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.459,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "9acd8c5401dd",
-        "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-        "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-21T03:53:54Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 2.958,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f35e85e67f55",
-        "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-        "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-20T15:26:44Z",
-        "first_seen": "2026-12-20T20:49:21Z",
-        "importance": null,
-        "score": 2.327,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b48d8291c67b",
-        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-        "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-19T15:26:32Z",
-        "first_seen": "2026-12-19T20:38:08Z",
-        "importance": null,
-        "score": 1.466,
+        "score": 3.003,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +634,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.617,
+        "score": 0.536,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +650,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.588,
+        "score": 0.51,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +666,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.587,
+        "score": 0.509,
         "summary_source": "feed",
         "related": []
       },
@@ -676,12 +682,76 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.393,
+        "score": 0.341,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "ee642b8b760e",
+        "title": "BYD Sales Outside of China Up 84.7% in 2026",
+        "summary": "Following up on my reports on BYD’s November passenger vehicle sales and BYD’s November electric bus and commercial vehicle sales compared to November of last year, as well as comparisons across the first 11 months of the year, here’s a look at BYD’s sales outside of China.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-22T01:54:44Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.922,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "34d91c46738e",
+        "title": "Got Clouds? No Problem! US Air Force Tests New Solar Panel Optimizer",
+        "summary": "Solar panels equipped with new internal \"brains\" can optimize the output of solar arrays under weather, shade, and other adverse conditions.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/21/solar-panels-us-air-force-usaf-optivolt-fortress-ameria-energy-policy/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-22T01:33:20Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.896,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b0989cb2dda5",
+        "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
+        "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-21T20:31:34Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.536,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a3e088331188",
+        "title": "Recyclable Plastics From Carbon Dioxide Are Scientists’ Christmas Present To The World",
+        "summary": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-21T20:08:41Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.51,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "b47dda78a773",
         "title": "EU Ministers Fail to Agree Car Emission and Made in Europe Laws",
@@ -694,7 +764,7 @@
         "published": "2026-12-21T16:38:59Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.781,
+        "score": 3.282,
         "summary_source": "feed",
         "related": []
       },
@@ -710,7 +780,7 @@
         "published": "2026-12-21T16:21:23Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.759,
+        "score": 3.263,
         "summary_source": "feed",
         "related": []
       },
@@ -726,7 +796,7 @@
         "published": "2026-12-21T14:57:23Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.659,
+        "score": 3.176,
         "summary_source": "feed",
         "related": []
       },
@@ -742,71 +812,7 @@
         "published": "2026-12-21T14:02:29Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.595,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c2b8787d011d",
-        "title": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
-        "summary": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73% EV market share! This record achievement is thanks to a significant ICE (internal combustion engine) vehicle crash.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-21T04:55:23Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 3.016,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f181d8456245",
-        "title": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
-        "summary": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I’ll share my driving impressions below.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-20T23:57:07Z",
-        "first_seen": "2026-12-21T00:48:01Z",
-        "importance": null,
-        "score": 2.741,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e7cb5955e086",
-        "title": "Zombie Clean Hydrogen Project Survives The Trump Chopper…Now Comes The Hard Part",
-        "summary": "The $7 billion on-again, off-again Regional Clean Hydrogen Hubs program is on again, with California among the awardees to benefit from the restoration of funding.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/20/zombie-clean-hydrogen-arches-california-trump-energy-policy/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-20T14:56:05Z",
-        "first_seen": "2026-12-20T15:28:06Z",
-        "importance": null,
-        "score": 2.304,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4e686c001b39",
-        "title": "Fervo’s Geothermal Pilot Recovered 70% of Its Water. Cape Targets More Than 99%.",
-        "summary": "Fervo Energy’s Project Red pilot in Nevada has returned around 70% of the water circulated through its engineered geothermal reservoir. Monthly regulatory records put recovery mostly between 70% and 77%.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/20/fervos-geothermal-pilot-recovered-70-of-its-water-cape-targets-more-than-99/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-20T14:31:51Z",
-        "first_seen": "2026-12-20T15:28:06Z",
-        "importance": null,
-        "score": 2.286,
+        "score": 3.121,
         "summary_source": "feed",
         "related": []
       }
@@ -824,7 +830,7 @@
         "published": "2026-12-21T14:44:28Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.644,
+        "score": 3.163,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +846,7 @@
         "published": "2026-12-21T14:04:11Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.597,
+        "score": 3.123,
         "summary_source": "feed",
         "related": []
       },
@@ -856,7 +862,7 @@
         "published": "2026-12-21T14:02:08Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.595,
+        "score": 3.121,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +878,7 @@
         "published": "2026-12-21T13:05:55Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.531,
+        "score": 3.065,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +894,7 @@
         "published": "2026-12-18T12:36:36Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.874,
+        "score": 0.759,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +910,7 @@
         "published": "2026-12-18T12:10:52Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.867,
+        "score": 0.753,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +926,7 @@
         "published": "2026-12-18T10:03:27Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.832,
+        "score": 0.723,
         "summary_source": "feed",
         "related": []
       },
@@ -936,12 +942,28 @@
         "published": "2026-12-18T09:54:17Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.83,
+        "score": 0.721,
         "summary_source": "feed",
         "related": []
       }
     ],
     "MedTech": [
+      {
+        "id": "f0f3576ace1a",
+        "title": "Insulet crowns new medical chief as competitors close in",
+        "summary": "Dr. David Kendall joined the company on Monday, following the departure of longtime chief medical officer Dr.",
+        "why_it_matters": "",
+        "link": "https://www.medtechdive.com/news/insulet-crowns-new-medical-chief-as-competitors-close-in/886504/",
+        "source": "MedTech Dive",
+        "type": "news",
+        "sector": "MedTech",
+        "published": "2026-12-21T20:31:10Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.536,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "f0dea9a0044e",
         "title": "Senate passes healthcare package in Congress’ final hours",
@@ -954,7 +976,23 @@
         "published": "2026-12-21T15:02:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.665,
+        "score": 3.181,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "aae968573121",
+        "title": "Elucid upsizes Series D funding round to $80M",
+        "summary": "The company secured additional investment after the Food and Drug Administration cleared its coronary software platform, FFR-IQ.",
+        "why_it_matters": "",
+        "link": "https://www.medtechdive.com/news/elucid-upsizes-series-d-funding-round-to-80m/886399/",
+        "source": "MedTech Dive",
+        "type": "news",
+        "sector": "MedTech",
+        "published": "2026-12-21T07:31:54Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 2.753,
         "summary_source": "feed",
         "related": []
       },
@@ -970,7 +1008,7 @@
         "published": "2026-12-18T19:55:25Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.007,
+        "score": 0.874,
         "summary_source": "feed",
         "related": []
       },
@@ -986,7 +1024,7 @@
         "published": "2026-12-18T16:04:32Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.935,
+        "score": 0.811,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1040,7 @@
         "published": "2026-12-18T15:34:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.926,
+        "score": 0.803,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1056,7 @@
         "published": "2026-12-18T09:55:10Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.83,
+        "score": 0.721,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,39 +1072,7 @@
         "published": "2026-12-17T16:40:56Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.596,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "07e63a7c3da4",
-        "title": "Medtronic invests in IVL firm Spectrumedics",
-        "summary": "The agreement gives Medtronic rights to distribute Spectrumedics’ intravascular lithotripsy device internationally and includes an option to acquire the startup.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/medtronic-invests-in-ivl-firm-spectrumedics/886180/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-17T16:29:24Z",
-        "first_seen": "2026-12-17T21:33:35Z",
-        "importance": null,
-        "score": 0.594,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2a0a2b691027",
-        "title": "BD hires Karim Mansour as president of Europe",
-        "summary": "The appointment puts the veteran of 3M and Solventum in charge of a region that BD sees as a significant growth opportunity.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/bd-hires-karim-mansour-as-president-of-europe/886132/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-17T07:45:59Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 0.502,
+        "score": 0.517,
         "summary_source": "feed",
         "related": []
       }
@@ -1084,7 +1090,7 @@
         "published": "2026-12-21T17:53:08Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.872,
+        "score": 3.361,
         "summary_source": "feed",
         "related": []
       },
@@ -1100,7 +1106,7 @@
         "published": "2026-12-21T15:37:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.707,
+        "score": 3.218,
         "summary_source": "feed",
         "related": []
       },
@@ -1116,7 +1122,7 @@
         "published": "2026-12-21T14:51:02Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.652,
+        "score": 3.17,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1138,7 @@
         "published": "2026-12-21T14:46:55Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.647,
+        "score": 3.166,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1154,7 @@
         "published": "2026-12-20T19:56:40Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 2.538,
+        "score": 2.203,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1170,7 @@
         "published": "2026-12-19T12:00:00Z",
         "first_seen": "2026-12-19T15:13:41Z",
         "importance": null,
-        "score": 1.372,
+        "score": 1.191,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1186,7 @@
         "published": "2026-12-18T22:16:48Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 1.053,
+        "score": 0.914,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,12 +1202,28 @@
         "published": "2026-12-18T17:21:39Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.958,
+        "score": 0.832,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Telecommunications": [
+      {
+        "id": "0176fada7c8f",
+        "title": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
+        "summary": "AT&T, T-Mobile and Verizon want an alternative to Starlink. Their D2D joint venture is starting with AST SpaceMobile, which has 13 satellites in orbit.",
+        "why_it_matters": "",
+        "link": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
+        "source": "Light Reading",
+        "type": "news",
+        "sector": "Telecommunications",
+        "published": "2026-12-21T20:29:27Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.534,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "b5c85c55f4e0",
         "title": "AT&T to plow $75M into cybersecurity following 2024 data breach",
@@ -1214,7 +1236,7 @@
         "published": "2026-12-21T16:53:45Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.798,
+        "score": 3.297,
         "summary_source": "feed",
         "related": []
       },
@@ -1230,7 +1252,7 @@
         "published": "2026-12-21T08:00:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.201,
+        "score": 2.778,
         "summary_source": "feed",
         "related": []
       },
@@ -1246,7 +1268,7 @@
         "published": "2026-12-21T07:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 3.14,
+        "score": 2.725,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1284,7 @@
         "published": "2026-12-21T04:19:23Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 2.982,
+        "score": 2.588,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1300,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.51,
+        "score": 1.311,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1316,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.51,
+        "score": 1.311,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,23 +1332,7 @@
         "published": "2026-12-18T15:00:00Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.916,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a874f698bd5c",
-        "title": "FCC's 7GHz auction plan takes a big step forward",
-        "summary": "The FCC voted to advance plans for a 2028 auction of the 7GHz band for 5G and 6G, setting up a debate over Wi-Fi protections, power levels and small-carrier access.",
-        "why_it_matters": "",
-        "link": "https://www.lightreading.com/6g/fcc-s-7ghz-auction-plan-takes-a-big-step-forward",
-        "source": "Light Reading",
-        "type": "news",
-        "sector": "Telecommunications",
-        "published": "2026-12-18T14:00:00Z",
-        "first_seen": "2026-12-18T15:58:05Z",
-        "importance": null,
-        "score": 0.898,
+        "score": 0.795,
         "summary_source": "feed",
         "related": []
       }
@@ -1344,7 +1350,7 @@
         "published": "2026-12-21T17:32:40Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.846,
+        "score": 3.339,
         "summary_source": "feed",
         "related": []
       },
@@ -1360,7 +1366,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.51,
+        "score": 1.311,
         "summary_source": "feed",
         "related": []
       },
@@ -1376,7 +1382,7 @@
         "published": "2026-12-21T05:00:00Z",
         "first_seen": "2026-12-21T07:58:51Z",
         "importance": null,
-        "score": 1.51,
+        "score": 1.311,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1398,7 @@
         "published": "2026-12-18T20:44:04Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.022,
+        "score": 0.888,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1414,7 @@
         "published": "2026-12-18T17:30:01Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.961,
+        "score": 0.834,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1430,7 @@
         "published": "2026-12-17T19:18:33Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.627,
+        "score": 0.544,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1446,7 @@
         "published": "2026-12-17T16:27:38Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.593,
+        "score": 0.515,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1462,7 @@
         "published": "2026-12-17T15:55:53Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.587,
+        "score": 0.51,
         "summary_source": "feed",
         "related": []
       }
@@ -1474,7 +1480,7 @@
         "published": "2026-12-21T18:54:10Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.948,
+        "score": 3.427,
         "summary_source": "feed",
         "related": []
       },
@@ -1490,7 +1496,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.012,
+        "score": 0.878,
         "summary_source": "feed",
         "related": []
       },
@@ -1506,7 +1512,7 @@
         "published": "2026-12-18T16:46:21Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.947,
+        "score": 0.822,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1528,7 @@
         "published": "2026-12-17T21:52:28Z",
         "first_seen": "2026-12-18T01:03:10Z",
         "importance": null,
-        "score": 0.658,
+        "score": 0.572,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1544,7 @@
         "published": "2026-12-17T14:36:13Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.572,
+        "score": 0.497,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1560,7 @@
         "published": "2026-12-17T08:00:00Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.504,
+        "score": 0.438,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,28 +1576,28 @@
         "published": "2026-12-16T20:20:49Z",
         "first_seen": "2026-12-17T01:57:22Z",
         "importance": null,
-        "score": 0.403,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ff0ed88d8678",
-        "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
-        "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-14T22:01:02Z",
-        "first_seen": "2026-12-15T13:31:08Z",
-        "importance": null,
-        "score": 0.165,
+        "score": 0.35,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Funding & M&A": [
+      {
+        "id": "068a242f973d",
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+        "why_it_matters": "",
+        "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+        "source": "TechCrunch Venture",
+        "type": "news",
+        "sector": "Funding & M&A",
+        "published": "2026-12-21T21:41:00Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.616,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "f3a11d1c36dd",
         "title": "Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, Especially In AI",
@@ -1604,7 +1610,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.457,
+        "score": 3.001,
         "summary_source": "feed",
         "related": []
       },
@@ -1620,7 +1626,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 2.36,
+        "score": 2.048,
         "summary_source": "feed",
         "related": []
       },
@@ -1636,7 +1642,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 1.083,
+        "score": 0.94,
         "summary_source": "feed",
         "related": []
       },
@@ -1652,7 +1658,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 1.058,
+        "score": 0.918,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1674,7 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 1.025,
+        "score": 0.89,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1690,7 @@
         "published": "2026-12-18T12:00:56Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.864,
+        "score": 0.75,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,28 +1706,28 @@
         "published": "2026-12-17T12:00:51Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.545,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4c11d1f596a2",
-        "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
-        "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
-        "why_it_matters": "",
-        "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-        "source": "TechCrunch Venture",
-        "type": "news",
-        "sector": "Funding & M&A",
-        "published": "2026-12-16T22:40:04Z",
-        "first_seen": "2026-12-17T01:57:22Z",
-        "importance": null,
-        "score": 0.421,
+        "score": 0.473,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "d56bef06e125",
+        "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+        "summary": "groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents. A moderator checks agent conclusions against the evidence, while engineers can inspect findings and steer the investigation from Slack.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/groundcover-investigations/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-21T22:12:00Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.652,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "28d40460ada9",
         "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
@@ -1734,7 +1740,7 @@
         "published": "2026-12-21T18:20:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.905,
+        "score": 3.39,
         "summary_source": "feed",
         "related": []
       },
@@ -1750,7 +1756,7 @@
         "published": "2026-12-21T17:30:16Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.843,
+        "score": 3.336,
         "summary_source": "feed",
         "related": []
       },
@@ -1766,7 +1772,7 @@
         "published": "2026-12-21T17:17:53Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.828,
+        "score": 3.323,
         "summary_source": "none",
         "related": []
       },
@@ -1782,7 +1788,7 @@
         "published": "2026-12-21T16:07:31Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.743,
+        "score": 3.249,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1804,7 @@
         "published": "2026-12-21T16:00:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.734,
+        "score": 3.241,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1820,7 @@
         "published": "2026-12-21T15:39:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.708,
+        "score": 3.219,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,28 +1836,114 @@
         "published": "2026-12-21T14:36:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.634,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2d708f4e7025",
-        "title": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability",
-        "summary": "Amazon Web Services (AWS) is making it easier for organisations to modernise existing data lakes by introducing managed migration of Apache Hive tables to Apache Iceberg through Amazon S3 Tables. By Craig Risi",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-21T12:00:00Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.457,
+        "score": 3.155,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "e4e078e76b0b",
+        "title": "Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland (Ana Maria Constantin/The Next Web)",
+        "summary": "Ana Maria Constantin / The Next Web : Google launches Antigravity apps for Android and iOS; they're not currently available in the European Economic Area, the UK, or Switzerland — Google's app for managing AI coding agents is out on Android and iOS, but not in the EEA, the UK or…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261221/p47",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-21T23:55:01Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 4.147,
+        "summary_source": "feed",
+        "related": [
+          {
+            "source": "Hacker News",
+            "link": "https://antigravity.google/blog/antigravity-mobile/",
+            "title": "Google Antigravity on Android and iOS"
+          }
+        ]
+      },
+      {
+        "id": "f927f828d09e",
+        "title": "An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months (Hewa)",
+        "summary": "Hewa : An investigation that lured operatives to a GPS-tracked HDD in London finds hackers, likely China-backed, hijacked The Intercept's Signal tip line for months — A sophisticated operation coordinated from China and involving personnel in London targeted The Intercept, a…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261221/p48",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-22T01:35:12Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.508,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "c623cefe6038",
+        "title": "Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 (Ana-Maria Stanciuc/The Next Web)",
+        "summary": "Ana-Maria Stanciuc / The Next Web : Baltimore-based Apkudo, which uses AI to grade used phones and other devices for trade-in programs, announces $105M in funding, after last raising ~$38M in 2023 — Japanese bank MUFG anchored the financing, nearly three times Apkudo's last…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261221/p46",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-21T23:30:00Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.37,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1b7572a578ce",
+        "title": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis)",
+        "summary": "Artificial Analysis : Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed — Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261221/p45",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-21T23:01:38Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.339,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "28aff5243ae5",
+        "title": "Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each (Theodore Schleifer/New York Times)",
+        "summary": "Theodore Schleifer / New York Times : Elon Musk and SpaceX begin donating SpaceX shares to Trump Accounts, fulfilling a pledge that could top $20B; SpaceX says 9.2M accounts received two shares each — Elon Musk, the world's richest man, is making his largest charitable donation…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261221/p44",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-21T22:45:00Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.322,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "9a6b456ef278",
+        "title": "Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove \"all engagement metrics\" from the feed to reduce \"pixel noise\" (Kevin Dolak/The Hollywood Reporter)",
+        "summary": "Kevin Dolak / The Hollywood Reporter : Elon Musk confirms that X removed view counts from posts in its main feed and plans to remove “all engagement metrics” from the feed to reduce “pixel noise” — The platform's owner says post quality “is all that should matter,” but critics…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261221/p43",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-21T22:15:08Z",
+        "first_seen": "2026-12-22T02:55:47Z",
+        "importance": null,
+        "score": 3.29,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "5650a64f4a11",
         "title": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels (Anhata Rooprai/Reuters)",
@@ -1864,7 +1956,7 @@
         "published": "2026-12-21T19:01:16Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.561,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -1880,193 +1972,97 @@
         "published": "2026-12-21T18:55:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 3.554,
+        "score": 3.085,
         "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ba2d00383460",
-        "title": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B (Business Insider)",
-        "summary": "Business Insider : AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B — Micro1 is purchasing OpenHands for more than $100 million, bringing an agentic AI coding startup inside one of the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261221/p33",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-21T18:25:01Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.52,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4f915bee1e64",
-        "title": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
-        "summary": "Anthropic : Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL — We're publishing two technical reports on our process for alignment—how we train our AI models to behave…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261221/p32",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-21T18:05:00Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.498,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "79ea1e65df08",
-        "title": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
-        "summary": "Tim Fernholz / TechCrunch : Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents — The startup behind Pi, a popular open-source AI model harness, is releasing Pi Roam, a…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261221/p31",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-21T17:20:00Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.448,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6203b504325e",
-        "title": "Prozo, which provides fulfillment and supply chain services to consumer brands in India, raised a ~$35.8M Series C led by L Catterton (Harsh Upadhyay/Entrackr)",
-        "summary": "Harsh Upadhyay / Entrackr : Prozo, which provides fulfillment and supply chain services to consumer brands in India, raised a ~$35.8M Series C led by L Catterton — Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore ($35.8 million) in its Series C…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261221/p30",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-21T17:15:02Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.442,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2ea55c3cb4e2",
-        "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-21T18:04:34Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.109,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "e43c58285732",
-        "title": "Ask HN: So, where is all the improvement?",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://news.ycombinator.com/item?id=50993690",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-21T17:27:26Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 3.072,
-        "summary_source": "none",
         "related": []
       }
     ]
   },
   "emerging": [
     {
-      "term": "share",
+      "term": "coding agents",
+      "sources": 4,
+      "sectors": 3,
+      "ids": [
+        "a4c4ee756221",
+        "d81a8afe9ce7",
+        "e4e078e76b0b"
+      ],
+      "score": 7.29
+    },
+    {
+      "term": "stories",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "c2b8787d011d",
-        "f181d8456245",
-        "a019cf1b4ad1"
+        "b0989cb2dda5",
+        "d58cea9ddb5a",
+        "d81a8afe9ce7"
       ],
       "score": 5.83
     },
     {
-      "term": "network",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "69c59f0b319e",
-        "18c76e83562b",
-        "1f7a26bce874"
-      ],
-      "score": 5.6
-    },
-    {
-      "term": "like",
+      "term": "operation",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "76ec8eab6242",
-        "a6419ddfcf8a",
-        "0591b283c1ad"
+        "e0f634a55f53",
+        "2a2d102e4bad",
+        "f927f828d09e"
       ],
-      "score": 4.77
+      "score": 5.25
     },
     {
-      "term": "states",
+      "term": "area",
       "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "d8e902bf7407",
-        "f35e85e67f55",
-        "da75af9db604"
-      ],
-      "score": 4.38
-    },
-    {
-      "term": "supply chain",
-      "sources": 2,
       "sectors": 2,
       "ids": [
-        "3dc2b8fe0ddb",
-        "6203b504325e"
+        "10a6fc3ca5d3",
+        "e4e078e76b0b"
+      ],
+      "score": 4.67
+    },
+    {
+      "term": "commercial",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "f222c5f80d47",
+        "ee642b8b760e",
+        "2a2d102e4bad"
       ],
       "score": 4.38
     },
     {
-      "term": "able",
+      "term": "raising",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "a0c1328f12c7",
-        "da75af9db604",
-        "de00c72f4053"
+        "de00c72f4053",
+        "10a6fc3ca5d3",
+        "c623cefe6038"
+      ],
+      "score": 4.38
+    },
+    {
+      "term": "against",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "4c84bb075fce",
+        "d56bef06e125",
+        "5650a64f4a11"
       ],
       "score": 4.04
     },
     {
-      "term": "doesn",
+      "term": "outside",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "52aeb6e55577",
-        "34a3dfd08f1d",
-        "f79666ccf16d"
-      ],
-      "score": 4.04
-    },
-    {
-      "term": "passes",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "f0dea9a0044e",
-        "6e3db015b6fa",
-        "d1e5646c276a"
+        "ee642b8b760e",
+        "febdd2761509",
+        "5650a64f4a11"
       ],
       "score": 4.04
     }
@@ -2137,7 +2133,7 @@
         "source": "Krebs on Security",
         "url": "https://krebsonsecurity.com/feed/",
         "status": "ok",
-        "entries": 1,
+        "entries": 2,
         "error": null
       },
       {
@@ -2248,9 +2244,9 @@
         "sector": "Robotics",
         "source": "The Robot Report",
         "url": "https://www.therobotreport.com/feed/",
-        "status": "ok",
-        "entries": 4,
-        "error": null
+        "status": "error",
+        "entries": 0,
+        "error": "HTTP 403"
       },
       {
         "sector": "Robotics",
@@ -2348,7 +2344,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 55,
+      "new_items": 28,
       "summarised": 0
     }
   }
