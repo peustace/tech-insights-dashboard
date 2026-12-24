@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-24T16:53:29Z",
-  "last_updated": "2026-12-24 16:53 UTC",
+  "generated_at": "2026-12-24T22:15:43Z",
+  "last_updated": "2026-12-24 22:15 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -10,9 +10,73 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "5 feed(s) returned no items; see Feed status at the bottom of the page."
+    "6 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
+    {
+      "id": "3760f4d1e55d",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness.",
+      "why_it_matters": "",
+      "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+      "source": "InfoQ",
+      "type": "news",
+      "sector": "Developer Tools",
+      "published": "2026-12-24T21:00:00Z",
+      "first_seen": "2026-12-24T22:15:43Z",
+      "importance": null,
+      "score": 3.904,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "f93b755fc130",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-12-24T20:35:45Z",
+      "first_seen": "2026-12-24T22:15:43Z",
+      "importance": null,
+      "score": 3.874,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "c4501f960f34",
+      "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+      "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+      "why_it_matters": "",
+      "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+      "source": "STAT",
+      "type": "news",
+      "sector": "Biotech",
+      "published": "2026-12-24T19:00:00Z",
+      "first_seen": "2026-12-24T22:15:43Z",
+      "importance": null,
+      "score": 3.756,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "b578f61fa22e",
+      "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
+      "summary": "A new report from the Sabine Center at Columbia University takes underscores crucial gaps in \"orphan well\" regulation across the US.",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2026-12-24T18:20:19Z",
+      "first_seen": "2026-12-24T22:15:43Z",
+      "importance": null,
+      "score": 3.709,
+      "summary_source": "feed",
+      "related": []
+    },
     {
       "id": "5524920b9746",
       "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
@@ -25,7 +89,7 @@
       "published": "2026-12-24T12:05:06Z",
       "first_seen": "2026-12-24T16:53:29Z",
       "importance": null,
-      "score": 4.032,
+      "score": 3.709,
       "summary_source": "feed",
       "related": [
         {
@@ -34,70 +98,6 @@
           "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
         }
       ]
-    },
-    {
-      "id": "6bea954a8cc5",
-      "title": "Germany’s CHP Reform Is a Warning for Its Hydrogen Plans",
-      "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-24T16:31:37Z",
-      "first_seen": "2026-12-24T16:53:29Z",
-      "importance": null,
-      "score": 3.972,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "31bcc0a14c38",
-      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
-      "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
-      "why_it_matters": "",
-      "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
-      "source": "Stack Overflow Blog",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-24T16:20:18Z",
-      "first_seen": "2026-12-24T16:53:29Z",
-      "importance": null,
-      "score": 3.958,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "a194e6ab7b16",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
-      "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-24T14:00:43Z",
-      "first_seen": "2026-12-24T16:53:29Z",
-      "importance": null,
-      "score": 3.784,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "4e7661852ce3",
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized.",
-      "why_it_matters": "",
-      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "source": "IEEE Spectrum Robotics",
-      "type": "news",
-      "sector": "Robotics",
-      "published": "2026-12-24T14:00:03Z",
-      "first_seen": "2026-12-24T16:53:29Z",
-      "importance": null,
-      "score": 3.783,
-      "summary_source": "feed",
-      "related": []
     }
   ],
   "sectors": {
@@ -114,7 +114,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.909,
+        "score": 1.721,
         "summary_source": "feed",
         "related": []
       },
@@ -130,7 +130,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.909,
+        "score": 1.721,
         "summary_source": "feed",
         "related": []
       },
@@ -146,7 +146,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.909,
+        "score": 1.721,
         "summary_source": "feed",
         "related": []
       },
@@ -162,7 +162,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.203,
+        "score": 1.084,
         "summary_source": "feed",
         "related": []
       },
@@ -178,7 +178,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.203,
+        "score": 1.084,
         "summary_source": "feed",
         "related": []
       },
@@ -194,7 +194,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.203,
+        "score": 1.084,
         "summary_source": "feed",
         "related": []
       },
@@ -210,7 +210,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.026,
+        "score": 0.925,
         "summary_source": "none",
         "related": []
       },
@@ -226,12 +226,28 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.005,
+        "score": 0.906,
         "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "522d54fcb2be",
+        "title": "What Do You Want to Build This Holiday?",
+        "summary": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-24T17:16:22Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.634,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "9b2d9db67ed5",
         "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
@@ -244,7 +260,7 @@
         "published": "2026-12-24T12:05:53Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.647,
+        "score": 3.289,
         "summary_source": "feed",
         "related": []
       },
@@ -260,7 +276,7 @@
         "published": "2026-12-24T09:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.436,
+        "score": 3.099,
         "summary_source": "feed",
         "related": []
       },
@@ -276,7 +292,7 @@
         "published": "2026-12-23T23:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.834,
+        "score": 2.556,
         "summary_source": "feed",
         "related": []
       },
@@ -292,7 +308,7 @@
         "published": "2026-12-23T16:04:32Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.481,
+        "score": 2.237,
         "summary_source": "feed",
         "related": []
       },
@@ -308,7 +324,7 @@
         "published": "2026-12-23T15:13:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.441,
+        "score": 2.201,
         "summary_source": "feed",
         "related": []
       },
@@ -324,7 +340,7 @@
         "published": "2026-12-23T13:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.338,
+        "score": 2.108,
         "summary_source": "feed",
         "related": []
       },
@@ -340,23 +356,7 @@
         "published": "2026-12-23T08:01:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.125,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "cb94c1f3daa9",
-        "title": "Chip Industry Technical Paper Roundup: Dec. 23",
-        "summary": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause analysis; LLM-assisted formal verification; low-crosstalk optical multiplexers; cell-embedded HW trojan detection.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-23T08:01:46Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.125,
+        "score": 1.916,
         "summary_source": "feed",
         "related": []
       }
@@ -374,7 +374,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.909,
+        "score": 1.721,
         "summary_source": "feed",
         "related": []
       },
@@ -390,7 +390,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.909,
+        "score": 1.721,
         "summary_source": "feed",
         "related": []
       },
@@ -406,7 +406,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.909,
+        "score": 1.721,
         "summary_source": "feed",
         "related": []
       },
@@ -422,7 +422,7 @@
         "published": "2026-12-22T23:27:05Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.801,
+        "score": 1.624,
         "summary_source": "feed",
         "related": []
       },
@@ -438,7 +438,7 @@
         "published": "2026-12-22T23:26:37Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.801,
+        "score": 1.624,
         "summary_source": "feed",
         "related": []
       },
@@ -454,7 +454,7 @@
         "published": "2026-12-22T23:19:15Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.797,
+        "score": 1.62,
         "summary_source": "feed",
         "related": []
       },
@@ -470,7 +470,7 @@
         "published": "2026-12-22T22:54:56Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.783,
+        "score": 1.608,
         "summary_source": "feed",
         "related": []
       },
@@ -486,12 +486,28 @@
         "published": "2026-12-22T22:47:57Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.779,
+        "score": 1.604,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "f93b755fc130",
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-24T20:35:45Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.874,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "a194e6ab7b16",
         "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -504,7 +520,7 @@
         "published": "2026-12-24T14:00:43Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.784,
+        "score": 3.413,
         "summary_source": "feed",
         "related": []
       },
@@ -520,7 +536,7 @@
         "published": "2026-12-24T13:02:50Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.715,
+        "score": 3.35,
         "summary_source": "feed",
         "related": []
       },
@@ -536,7 +552,7 @@
         "published": "2026-12-24T12:07:46Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.65,
+        "score": 3.291,
         "summary_source": "feed",
         "related": []
       },
@@ -552,7 +568,7 @@
         "published": "2026-12-24T10:50:25Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.56,
+        "score": 3.21,
         "summary_source": "feed",
         "related": []
       },
@@ -568,7 +584,7 @@
         "published": "2026-12-24T09:49:51Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.492,
+        "score": 3.149,
         "summary_source": "feed",
         "related": []
       },
@@ -584,7 +600,7 @@
         "published": "2026-12-23T20:56:29Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.724,
+        "score": 2.457,
         "summary_source": "feed",
         "related": []
       },
@@ -600,23 +616,7 @@
         "published": "2026-12-23T20:19:22Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.692,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "fe3010d47e6b",
-        "title": "W3C resets all account passwords after hackers breach its systems",
-        "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T18:33:14Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 2.602,
+        "score": 2.427,
         "summary_source": "feed",
         "related": []
       }
@@ -634,7 +634,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.603,
+        "score": 1.446,
         "summary_source": "feed",
         "related": []
       },
@@ -650,7 +650,7 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.531,
+        "score": 1.38,
         "summary_source": "feed",
         "related": []
       },
@@ -666,7 +666,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.163,
+        "score": 0.147,
         "summary_source": "feed",
         "related": []
       },
@@ -682,7 +682,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.155,
+        "score": 0.14,
         "summary_source": "feed",
         "related": []
       },
@@ -698,7 +698,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.154,
+        "score": 0.139,
         "summary_source": "feed",
         "related": []
       },
@@ -714,12 +714,44 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.103,
+        "score": 0.093,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "b578f61fa22e",
+        "title": "Pay First, Drill Later: Lessons From 3.5 Million Orphan Wells",
+        "summary": "A new report from the Sabine Center at Columbia University takes underscores crucial gaps in \"orphan well\" regulation across the US.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/24/orphan-wells-pollution-regulation-legislation-us-well-done-foundation/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-24T18:20:19Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.709,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "f7c53e43ecc2",
+        "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
+        "summary": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continues to have trouble making its cars recognize 70 foot long, 80 ... [continued]",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-24T17:50:18Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.673,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "6bea954a8cc5",
         "title": "Germany’s CHP Reform Is a Warning for Its Hydrogen Plans",
@@ -732,7 +764,7 @@
         "published": "2026-12-24T16:31:37Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.972,
+        "score": 3.582,
         "summary_source": "feed",
         "related": []
       },
@@ -748,7 +780,7 @@
         "published": "2026-12-24T03:05:38Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.067,
+        "score": 2.766,
         "summary_source": "feed",
         "related": []
       },
@@ -764,7 +796,7 @@
         "published": "2026-12-24T02:27:25Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.029,
+        "score": 2.732,
         "summary_source": "feed",
         "related": []
       },
@@ -780,7 +812,7 @@
         "published": "2026-12-24T01:36:08Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.98,
+        "score": 2.687,
         "summary_source": "feed",
         "related": []
       },
@@ -796,7 +828,7 @@
         "published": "2026-12-23T18:46:58Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.613,
+        "score": 2.357,
         "summary_source": "feed",
         "related": []
       },
@@ -812,39 +844,7 @@
         "published": "2026-12-23T18:30:31Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.6,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7490b5a07b2a",
-        "title": "SEG Solar to Build AI-Powered, Fully Automated 4 GW Module Factory in Texas",
-        "summary": "HOUSTON, Texas — SEG Solar (“SEG”), a leading U.S. vertically integrated solar manufacturer, this week announced Tomball #3, its fourth U.S. module factory and its first fully automated, AI-enabled smart plant.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/23/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-23T18:20:55Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 2.592,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5686c7400196",
-        "title": "New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen",
-        "summary": "The green hydrogen movement hit a roadblock here in the US last year, but signs of recovery have already begun to emerge.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/23/new-solar-panels-leave-the-electrolyzer-take-the-green-hydrogen/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-23T17:32:44Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 2.552,
+        "score": 2.344,
         "summary_source": "feed",
         "related": []
       }
@@ -862,7 +862,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.317,
+        "score": 2.991,
         "summary_source": "feed",
         "related": []
       },
@@ -878,7 +878,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.304,
+        "score": 2.98,
         "summary_source": "feed",
         "related": []
       },
@@ -894,7 +894,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.251,
+        "score": 2.932,
         "summary_source": "feed",
         "related": []
       },
@@ -910,7 +910,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.429,
+        "score": 2.19,
         "summary_source": "feed",
         "related": []
       },
@@ -926,7 +926,7 @@
         "published": "2026-12-23T13:38:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.367,
+        "score": 2.134,
         "summary_source": "feed",
         "related": []
       },
@@ -942,7 +942,7 @@
         "published": "2026-12-23T13:19:16Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.352,
+        "score": 2.121,
         "summary_source": "feed",
         "related": []
       },
@@ -958,7 +958,7 @@
         "published": "2026-12-23T13:06:17Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.343,
+        "score": 2.113,
         "summary_source": "feed",
         "related": []
       },
@@ -974,7 +974,7 @@
         "published": "2026-12-22T15:05:21Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.533,
+        "score": 1.383,
         "summary_source": "feed",
         "related": []
       }
@@ -992,7 +992,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.453,
+        "score": 2.212,
         "summary_source": "feed",
         "related": []
       },
@@ -1008,7 +1008,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.401,
+        "score": 2.165,
         "summary_source": "feed",
         "related": []
       },
@@ -1024,7 +1024,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.169,
+        "score": 1.956,
         "summary_source": "feed",
         "related": []
       },
@@ -1040,7 +1040,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.576,
+        "score": 1.421,
         "summary_source": "feed",
         "related": []
       },
@@ -1056,7 +1056,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.572,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1072,7 +1072,7 @@
         "published": "2026-12-22T10:34:17Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.406,
+        "score": 1.267,
         "summary_source": "feed",
         "related": []
       },
@@ -1088,7 +1088,7 @@
         "published": "2026-12-21T20:31:10Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 1.072,
+        "score": 0.967,
         "summary_source": "feed",
         "related": []
       },
@@ -1104,12 +1104,28 @@
         "published": "2026-12-21T15:02:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.965,
+        "score": 0.87,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Biotech": [
+      {
+        "id": "c4501f960f34",
+        "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+        "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-24T19:00:00Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.756,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "9a72d02c5e88",
         "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
@@ -1122,7 +1138,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.469,
+        "score": 3.129,
         "summary_source": "feed",
         "related": []
       },
@@ -1138,7 +1154,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.469,
+        "score": 3.129,
         "summary_source": "feed",
         "related": []
       },
@@ -1154,7 +1170,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.469,
+        "score": 3.129,
         "summary_source": "feed",
         "related": []
       },
@@ -1170,7 +1186,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.624,
+        "score": 2.366,
         "summary_source": "feed",
         "related": []
       },
@@ -1186,7 +1202,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.624,
+        "score": 2.366,
         "summary_source": "feed",
         "related": []
       },
@@ -1202,7 +1218,7 @@
         "published": "2026-12-23T15:28:21Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.452,
+        "score": 2.211,
         "summary_source": "feed",
         "related": []
       },
@@ -1218,23 +1234,7 @@
         "published": "2026-12-23T14:43:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.417,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "9247d7507c70",
-        "title": "How health insurance decides who deserves care and coverage",
-        "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-23T14:38:55Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.413,
+        "score": 2.18,
         "summary_source": "feed",
         "related": []
       }
@@ -1252,7 +1252,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.406,
+        "score": 2.17,
         "summary_source": "feed",
         "related": []
       },
@@ -1268,7 +1268,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.383,
+        "score": 2.149,
         "summary_source": "feed",
         "related": []
       },
@@ -1284,7 +1284,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.886,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -1300,7 +1300,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.591,
+        "score": 1.434,
         "summary_source": "feed",
         "related": []
       },
@@ -1316,7 +1316,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.591,
+        "score": 1.434,
         "summary_source": "feed",
         "related": []
       },
@@ -1332,7 +1332,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.591,
+        "score": 1.434,
         "summary_source": "feed",
         "related": []
       },
@@ -1348,7 +1348,7 @@
         "published": "2026-12-22T13:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.473,
+        "score": 1.328,
         "summary_source": "feed",
         "related": []
       },
@@ -1364,7 +1364,7 @@
         "published": "2026-12-22T08:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.338,
+        "score": 1.206,
         "summary_source": "feed",
         "related": []
       }
@@ -1382,7 +1382,7 @@
         "published": "2026-12-24T14:00:03Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.783,
+        "score": 3.412,
         "summary_source": "feed",
         "related": []
       },
@@ -1398,7 +1398,7 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.43,
+        "score": 2.191,
         "summary_source": "feed",
         "related": []
       },
@@ -1414,7 +1414,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.591,
+        "score": 1.434,
         "summary_source": "feed",
         "related": []
       },
@@ -1430,7 +1430,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.591,
+        "score": 1.434,
         "summary_source": "feed",
         "related": []
       },
@@ -1446,7 +1446,7 @@
         "published": "2026-12-21T17:32:40Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.013,
+        "score": 0.913,
         "summary_source": "feed",
         "related": []
       },
@@ -1462,7 +1462,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.002,
+        "score": 0.904,
         "summary_source": "feed",
         "related": []
       },
@@ -1478,7 +1478,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.002,
+        "score": 0.904,
         "summary_source": "feed",
         "related": []
       },
@@ -1494,12 +1494,28 @@
         "published": "2026-12-22T05:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.631,
+        "score": 0.569,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Policy": [
+      {
+        "id": "841d339407b1",
+        "title": "Meeting the Moment: Standing Up to Online Intimidation",
+        "summary": "Intellectual property is supposed to incentivize creativity and innovation by allowing artists and inventors to make money off a limited-time exclusive right to their work. Today, copyright especially is used to limit expression rather than promote it.",
+        "why_it_matters": "",
+        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+        "source": "EFF Deeplinks",
+        "type": "news",
+        "sector": "Policy",
+        "published": "2026-12-24T17:16:02Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.633,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "b37ad42e2781",
         "title": "Meeting the Moment: A Secure Internet Is a Free Internet",
@@ -1512,7 +1528,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.566,
+        "score": 2.314,
         "summary_source": "feed",
         "related": []
       },
@@ -1528,7 +1544,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.487,
+        "score": 2.242,
         "summary_source": "feed",
         "related": []
       },
@@ -1544,7 +1560,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.754,
+        "score": 1.582,
         "summary_source": "feed",
         "related": []
       },
@@ -1560,7 +1576,7 @@
         "published": "2026-12-22T21:32:12Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.736,
+        "score": 1.565,
         "summary_source": "feed",
         "related": []
       },
@@ -1576,7 +1592,7 @@
         "published": "2026-12-22T08:06:07Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.34,
+        "score": 1.209,
         "summary_source": "feed",
         "related": []
       },
@@ -1592,7 +1608,7 @@
         "published": "2026-12-21T18:54:10Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.039,
+        "score": 0.937,
         "summary_source": "feed",
         "related": []
       },
@@ -1608,23 +1624,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.266,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a6419ddfcf8a",
-        "title": "Reclaiming Control: We’ve Launched a Zine!",
-        "summary": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-18T16:46:21Z",
-        "first_seen": "2026-12-18T21:21:06Z",
-        "importance": null,
-        "score": 0.249,
+        "score": 0.24,
         "summary_source": "feed",
         "related": []
       }
@@ -1642,7 +1642,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.294,
+        "score": 2.068,
         "summary_source": "feed",
         "related": []
       },
@@ -1658,7 +1658,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.445,
+        "score": 1.303,
         "summary_source": "feed",
         "related": []
       },
@@ -1674,7 +1674,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 1.097,
+        "score": 0.989,
         "summary_source": "feed",
         "related": []
       },
@@ -1690,7 +1690,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.91,
+        "score": 0.821,
         "summary_source": "feed",
         "related": []
       },
@@ -1706,7 +1706,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.621,
+        "score": 0.56,
         "summary_source": "feed",
         "related": []
       },
@@ -1722,7 +1722,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.285,
+        "score": 0.257,
         "summary_source": "feed",
         "related": []
       },
@@ -1738,7 +1738,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.279,
+        "score": 0.251,
         "summary_source": "feed",
         "related": []
       },
@@ -1754,12 +1754,28 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.27,
+        "score": 0.243,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "3760f4d1e55d",
+        "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+        "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T21:00:00Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.904,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "31bcc0a14c38",
         "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
@@ -1772,7 +1788,7 @@
         "published": "2026-12-24T16:20:18Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.958,
+        "score": 3.569,
         "summary_source": "feed",
         "related": []
       },
@@ -1788,7 +1804,7 @@
         "published": "2026-12-24T12:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.64,
+        "score": 3.283,
         "summary_source": "feed",
         "related": []
       },
@@ -1804,7 +1820,7 @@
         "published": "2026-12-24T11:42:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.619,
+        "score": 3.264,
         "summary_source": "feed",
         "related": []
       },
@@ -1820,7 +1836,7 @@
         "published": "2026-12-24T11:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.571,
+        "score": 3.22,
         "summary_source": "feed",
         "related": []
       },
@@ -1836,7 +1852,7 @@
         "published": "2026-12-24T09:46:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.487,
+        "score": 3.145,
         "summary_source": "feed",
         "related": []
       },
@@ -1852,7 +1868,7 @@
         "published": "2026-12-24T07:19:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.327,
+        "score": 3.0,
         "summary_source": "feed",
         "related": []
       },
@@ -1868,24 +1884,8 @@
         "published": "2026-12-23T22:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.78,
+        "score": 2.507,
         "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8c5e2d4147d3",
-        "title": "“It builds” is not “it's trustworthy”",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
-        "source": "Stack Overflow Blog",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T21:59:06Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 2.779,
-        "summary_source": "none",
         "related": []
       }
     ],
@@ -1902,7 +1902,7 @@
         "published": "2026-12-24T12:05:06Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 4.032,
+        "score": 3.709,
         "summary_source": "feed",
         "related": [
           {
@@ -1911,6 +1911,86 @@
             "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
           }
         ]
+      },
+      {
+        "id": "34524c08c523",
+        "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+        "summary": "Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p24",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T20:30:01Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.48,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "0d3298260651",
+        "title": "Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US (Benjamin Oreskes/New York Times)",
+        "summary": "Benjamin Oreskes / New York Times : Gov.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p23",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T19:55:10Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.441,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "73f18c6a44f3",
+        "title": "The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via \"Cyber Effects as a Service\" (Dustin Volz/New York Times)",
+        "summary": "Dustin Volz / New York Times : The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via “Cyber Effects as a Service” — A new Pentagon strategy aims to more aggressively leverage digital weapons in war and…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p22",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T19:25:01Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.408,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "093091ddf900",
+        "title": "President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it \"can cause lots of problems\" (NBC News)",
+        "summary": "NBC News : President Trump says he will sign the chip export controls bill that Congress passed unanimously, despite his view that it “can cause lots of problems” — “I'm not going to do a veto,” the president told NBC News. — President Donald Trump on Thursday told NBC News that",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p21",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T18:30:01Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.348,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "74c702e9622a",
+        "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration (The Hacker News)",
+        "summary": "The Hacker News : Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its BoringSSL integration — Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p20",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T17:15:01Z",
+        "first_seen": "2026-12-24T22:15:43Z",
+        "importance": null,
+        "score": 3.269,
+        "summary_source": "feed",
+        "related": []
       },
       {
         "id": "2a83e2504231",
@@ -1924,7 +2004,7 @@
         "published": "2026-12-24T16:10:01Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.55,
+        "score": 3.201,
         "summary_source": "feed",
         "related": []
       },
@@ -1940,87 +2020,7 @@
         "published": "2026-12-24T14:30:02Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 3.438,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "266dcd5a7319",
-        "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
-        "summary": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p17",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T13:30:00Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 3.372,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "77fe79541c81",
-        "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
-        "summary": "OpenAI : OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 — Update on December 23, 2026: We are sharing an interim update to our November report.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p15",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T11:30:01Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 3.245,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2f3f5d4dc005",
-        "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
-        "summary": "Pangram : Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have “substantially different creative writing styles” — Pangram 4.2 is an AI detection model released by Pangram Labs.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p14",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T11:10:01Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 3.224,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "44fd8d7d162e",
-        "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
-        "summary": "Abigail Tobias / Financial Times : Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level — Chipmakers and hardware companies have replaced a decline in repurchases by Big…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p12",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T07:55:02Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 3.029,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "92744f9bb435",
-        "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
-        "summary": "Wall Street Journal : How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins — The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p11",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T07:40:01Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 3.014,
+        "score": 3.1,
         "summary_source": "feed",
         "related": []
       }
@@ -2037,28 +2037,6 @@
         "6bea954a8cc5"
       ],
       "score": 12.92
-    },
-    {
-      "term": "detection",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "cb94c1f3daa9",
-        "162f6af2fb02",
-        "5af52afdd26c"
-      ],
-      "score": 6.46
-    },
-    {
-      "term": "internal",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "813e3688a5e6",
-        "d0c074ea96e4",
-        "fe3010d47e6b"
-      ],
-      "score": 6.46
     },
     {
       "term": "action",
@@ -2083,15 +2061,15 @@
       "score": 6.18
     },
     {
-      "term": "smart",
+      "term": "built",
       "sources": 4,
-      "sectors": 3,
+      "sectors": 4,
       "ids": [
-        "7490b5a07b2a",
-        "50fece765319",
-        "70b1b7047b26"
+        "3e2b585a2bf6",
+        "0540bdf11045",
+        "3760f4d1e55d"
       ],
-      "score": 5.83
+      "score": 5.6
     },
     {
       "term": "needs",
@@ -2114,6 +2092,28 @@
         "05cdd4b825a1"
       ],
       "score": 5.6
+    },
+    {
+      "term": "work",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "813e3688a5e6",
+        "507bcbbac7cd",
+        "518a9b14fcf9"
+      ],
+      "score": 5.6
+    },
+    {
+      "term": "many",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "507bcbbac7cd",
+        "f7c53e43ecc2",
+        "3cedea6da74b"
+      ],
+      "score": 5.25
     }
   ],
   "stock_watch": [],
@@ -2126,7 +2126,7 @@
         "source": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
         "status": "ok",
-        "entries": 4,
+        "entries": 3,
         "error": null
       },
       {
@@ -2214,7 +2214,7 @@
         "source": "SpaceNews",
         "url": "https://spacenews.com/feed/",
         "status": "ok",
-        "entries": 3,
+        "entries": 2,
         "error": null
       },
       {
@@ -2238,7 +2238,7 @@
         "source": "Carbon Brief",
         "url": "https://www.carbonbrief.org/feed/",
         "status": "ok",
-        "entries": 3,
+        "entries": 2,
         "error": null
       },
       {
@@ -2381,9 +2381,9 @@
         "sector": "Breaking",
         "source": "Hacker News",
         "url": "https://hnrss.org/frontpage?points=150",
-        "status": "ok",
-        "entries": 6,
-        "error": null
+        "status": "error",
+        "entries": 0,
+        "error": "<urlopen error timed out>"
       }
     ],
     "ai": {
@@ -2393,7 +2393,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 30,
+      "new_items": 12,
       "summarised": 0
     }
   }
