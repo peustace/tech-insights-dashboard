@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-23T22:20:29Z",
-  "last_updated": "2026-12-23 22:20 UTC",
+  "generated_at": "2026-12-24T07:57:33Z",
+  "last_updated": "2026-12-24 07:57 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,88 +14,136 @@
   ],
   "top_stories": [
     {
-      "id": "70b1b7047b26",
-      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
-      "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck.",
+      "id": "50fece765319",
+      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+      "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+      "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/",
       "source": "InfoQ",
       "type": "news",
       "sector": "Developer Tools",
-      "published": "2026-12-23T22:00:00Z",
-      "first_seen": "2026-12-23T22:20:29Z",
+      "published": "2026-12-24T07:19:00Z",
+      "first_seen": "2026-12-24T07:57:33Z",
       "importance": null,
-      "score": 3.974,
+      "score": 3.951,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "1d87eab70e26",
-      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-      "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+      "id": "27d2ed4b5c49",
+      "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/",
-      "source": "InfoQ",
+      "link": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+      "source": "Energy-Storage.news",
       "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-23T21:00:00Z",
-      "first_seen": "2026-12-23T22:20:29Z",
+      "sector": "Energy",
+      "published": "2026-12-24T07:09:39Z",
+      "first_seen": "2026-12-24T07:57:33Z",
       "importance": null,
-      "score": 3.898,
+      "score": 3.939,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "5c46fc65a158",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
+      "id": "eeec5e952e0e",
+      "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+      "summary": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer",
+      "link": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+      "source": "Energy-Storage.news",
       "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-23T20:56:29Z",
-      "first_seen": "2026-12-23T22:20:29Z",
+      "sector": "Energy",
+      "published": "2026-12-24T06:58:15Z",
+      "first_seen": "2026-12-24T07:57:33Z",
       "importance": null,
-      "score": 3.894,
+      "score": 3.925,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "827ff5b21228",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
+      "id": "c8e3e3faf755",
+      "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+      "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk (credit: Kyle Field via CleanTechnica archive).",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer",
+      "link": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
+      "source": "CleanTechnica",
       "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-23T20:19:22Z",
-      "first_seen": "2026-12-23T22:20:29Z",
+      "sector": "Renewables",
+      "published": "2026-12-24T03:05:38Z",
+      "first_seen": "2026-12-24T07:57:33Z",
       "importance": null,
-      "score": 3.848,
+      "score": 3.642,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "41928da4cfe5",
-      "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
-      "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
+      "id": "b48da448f034",
+      "title": "US Solar Industry Cheers Passage of the Farm Bill",
+      "summary": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch.",
       "why_it_matters": "",
-      "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-      "source": "STAT",
+      "link": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
+      "source": "CleanTechnica",
       "type": "news",
-      "sector": "Biotech",
-      "published": "2026-12-23T19:00:00Z",
-      "first_seen": "2026-12-23T22:20:29Z",
+      "sector": "Renewables",
+      "published": "2026-12-24T02:27:25Z",
+      "first_seen": "2026-12-24T07:57:33Z",
       "importance": null,
-      "score": 3.751,
+      "score": 3.598,
       "summary_source": "feed",
       "related": []
     }
   ],
   "sectors": {
     "AI": [
+      {
+        "id": "813e3688a5e6",
+        "title": "(Why) Are AI Models Dishonest?",
+        "summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37768",
+        "source": "arXiv cs.AI",
+        "type": "paper",
+        "sector": "AI",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 2.267,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "507bcbbac7cd",
+        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+        "summary": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37838",
+        "source": "arXiv cs.AI",
+        "type": "paper",
+        "sector": "AI",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 2.267,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "79f2d07f763e",
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between…",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37840",
+        "source": "arXiv cs.AI",
+        "type": "paper",
+        "sector": "AI",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 2.267,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "d533a35829db",
         "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
@@ -108,7 +156,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.719,
+        "score": 1.428,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +172,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.719,
+        "score": 1.428,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +188,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.719,
+        "score": 1.428,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +204,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.466,
+        "score": 1.218,
         "summary_source": "none",
         "related": []
       },
@@ -172,60 +220,28 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.436,
+        "score": 1.194,
         "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "17e4a91277f2",
-        "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-        "summary": "Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.31364",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-22T05:00:00Z",
-        "first_seen": "2026-12-22T13:01:58Z",
-        "importance": null,
-        "score": 1.083,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4c2cdda95da6",
-        "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-        "summary": "Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.31382",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-22T05:00:00Z",
-        "first_seen": "2026-12-22T13:01:58Z",
-        "importance": null,
-        "score": 1.083,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ef1cc925f1b7",
-        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-        "summary": "Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.31455",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-22T05:00:00Z",
-        "first_seen": "2026-12-22T13:01:58Z",
-        "importance": null,
-        "score": 1.083,
-        "summary_source": "feed",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "d0c074ea96e4",
+        "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+        "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-23T23:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.366,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "5afb4bbf1be9",
         "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
@@ -238,7 +254,7 @@
         "published": "2026-12-23T16:04:32Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.545,
+        "score": 2.946,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +270,7 @@
         "published": "2026-12-23T15:13:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.488,
+        "score": 2.899,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +286,7 @@
         "published": "2026-12-23T13:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.342,
+        "score": 2.777,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +302,7 @@
         "published": "2026-12-23T08:01:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.037,
+        "score": 2.523,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +318,7 @@
         "published": "2026-12-23T08:01:46Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.037,
+        "score": 2.523,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +334,7 @@
         "published": "2026-12-23T08:01:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.036,
+        "score": 2.523,
         "summary_source": "feed",
         "related": []
       },
@@ -334,28 +350,60 @@
         "published": "2026-12-23T01:00:00Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.652,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3627efc3981a",
-        "title": "Vicfuse at electronica 2026: Powering the Future of Circuit Protection",
-        "summary": "Explore Vicfuse’s certified circuit protection solutions for reliable, low-power electronics at electronica 2026—partner with us today.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/vicfuse-at-electronica-2026-powering-the-future-of-circuit-protection/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-22T20:02:17Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 2.411,
+        "score": 2.204,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Quantum": [
+      {
+        "id": "162f6af2fb02",
+        "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+        "summary": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the expected rate. We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37764",
+        "source": "arXiv quant-ph",
+        "type": "paper",
+        "sector": "Quantum",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 2.267,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "3ab85e8a865e",
+        "title": "Mermin-Wagner constraints on local decoherence",
+        "summary": "Strong-to-weak spontaneous symmetry breaking (SWSSB) concerns whether two states that differ by a pair of distant opposite charges remain distinguishable after local decoherence, measured by their fidelity. We establish an analog of the Mermin-Wagner theorem for this problem.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37790",
+        "source": "arXiv quant-ph",
+        "type": "paper",
+        "sector": "Quantum",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 2.267,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "e7aed8ff7261",
+        "title": "Classical Versus Quantum Bitstring Selection for Sample-Based Krylov Diagonalization",
+        "summary": "Sample-based Krylov quantum diagonalization (SKQD) uses quantum real-time evolution to identify computational basis states, onto which the Hamiltonian is then projected and diagonalized classically.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37793",
+        "source": "arXiv quant-ph",
+        "type": "paper",
+        "sector": "Quantum",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 2.267,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "0e725ca46edf",
         "title": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution",
@@ -368,7 +416,7 @@
         "published": "2026-12-22T23:27:05Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 2.574,
+        "score": 2.139,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +432,7 @@
         "published": "2026-12-22T23:26:37Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 2.574,
+        "score": 2.139,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +448,7 @@
         "published": "2026-12-22T23:19:15Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 2.568,
+        "score": 2.134,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +464,7 @@
         "published": "2026-12-22T22:54:56Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.548,
+        "score": 2.117,
         "summary_source": "feed",
         "related": []
       },
@@ -432,55 +480,7 @@
         "published": "2026-12-22T22:47:57Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.542,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "339a9d3890b7",
-        "title": "QTREX Quantum Closes $16M GIS Acquisition, Launches Monolith Platform, and Expands U.S., Israeli, and Japanese Partnerships",
-        "summary": "QTREX Quantum completed a $16M acquisition of Global Inkjet Systems to internalize critical production controls and commercially launched its Quantum Monolith Platform for active cryogenic devices.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/qtrex-quantum-closes-16m-gis-acquisition-launches-monolith-platform-and-expands-u-s-israeli-and-japanese-partnerships/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-22T22:47:33Z",
-        "first_seen": "2026-12-23T01:50:01Z",
-        "importance": null,
-        "score": 2.542,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a79654786233",
-        "title": "Podcast with Nicholas Sergeant, Vice President – General Manager Quantum Technology Solutions at GlobalFoundries",
-        "summary": "Nicholas Sergeant explains what changes when quantum hardware moves from 4-, 6- and 8-inch lab lines into a 300-millimeter foundry.",
-        "why_it_matters": "",
-        "link": "https://quantumcomputingreport.com/podcast-with-nicholas-sergeant-vice-president-general-manager-quantum-technology-solutions-at-globalfoundries/",
-        "source": "Quantum Computing Report",
-        "type": "news",
-        "sector": "Quantum",
-        "published": "2026-12-22T22:10:20Z",
-        "first_seen": "2026-12-23T01:50:01Z",
-        "importance": null,
-        "score": 2.512,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "eebdaf126e0e",
-        "title": "When more trials require more information per trial",
-        "summary": "Experimental design usually asks how many trials an instrument needs. However, more trials can require more information per trial.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.35536",
-        "source": "arXiv quant-ph",
-        "type": "paper",
-        "sector": "Quantum",
-        "published": "2026-12-23T05:00:00Z",
-        "first_seen": "2026-12-23T07:57:27Z",
-        "importance": null,
-        "score": 1.719,
+        "score": 2.112,
         "summary_source": "feed",
         "related": []
       }
@@ -498,7 +498,7 @@
         "published": "2026-12-23T20:56:29Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.894,
+        "score": 3.235,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +514,7 @@
         "published": "2026-12-23T20:19:22Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.848,
+        "score": 3.197,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +530,7 @@
         "published": "2026-12-23T18:33:14Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.719,
+        "score": 3.09,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +546,7 @@
         "published": "2026-12-23T17:40:49Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.657,
+        "score": 3.039,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +562,7 @@
         "published": "2026-12-23T15:00:10Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.473,
+        "score": 2.886,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +578,7 @@
         "published": "2026-12-23T13:54:39Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.401,
+        "score": 2.826,
         "summary_source": "feed",
         "related": []
       },
@@ -594,7 +594,7 @@
         "published": "2026-12-23T12:01:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.279,
+        "score": 2.725,
         "summary_source": "feed",
         "related": []
       },
@@ -610,7 +610,7 @@
         "published": "2026-12-23T10:40:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.195,
+        "score": 2.655,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.291,
+        "score": 1.904,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.188,
+        "score": 1.818,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.232,
+        "score": 0.193,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.221,
+        "score": 0.184,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.221,
+        "score": 0.183,
         "summary_source": "feed",
         "related": []
       },
@@ -708,12 +708,60 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.148,
+        "score": 0.123,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "c8e3e3faf755",
+        "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+        "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk (credit: Kyle Field via CleanTechnica archive).",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-24T03:05:38Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.642,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b48da448f034",
+        "title": "US Solar Industry Cheers Passage of the Farm Bill",
+        "summary": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-24T02:27:25Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.598,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b0c03f3735f0",
+        "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+        "summary": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-24T01:36:08Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.539,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "9b8a1c77115d",
         "title": "Power Roll’s Lightweight, Flexible Film—Made in a Fully Roll-to-Roll Process Similar to Printing—Sets a Global Efficiency Record!",
@@ -726,7 +774,7 @@
         "published": "2026-12-23T18:46:58Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.735,
+        "score": 3.104,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +790,7 @@
         "published": "2026-12-23T18:30:31Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.715,
+        "score": 3.087,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +806,7 @@
         "published": "2026-12-23T18:20:55Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.704,
+        "score": 3.078,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +822,7 @@
         "published": "2026-12-23T17:32:44Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.647,
+        "score": 3.031,
         "summary_source": "feed",
         "related": []
       },
@@ -790,60 +838,60 @@
         "published": "2026-12-23T15:39:46Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.517,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4e709889b46f",
-        "title": "XPENG & BMW Factories Show Different Advanced Manufacturing Approaches",
-        "summary": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for global audiences.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-23T08:15:40Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 3.05,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d22ecb3ecdf6",
-        "title": "From 5 Cities to 15: How Waymo Scaled in 2026",
-        "summary": "In 2026, we brought fully autonomous transportation to millions more people in more places. We’re closing out the year celebrating that progress, what it means for our riders, and how it sets Waymo up to become an even better transportation option.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/22/from-5-cities-to-15-how-waymo-scaled-in-2026/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-23T04:57:42Z",
-        "first_seen": "2026-12-23T07:57:27Z",
-        "importance": null,
-        "score": 2.862,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b21a1d5e61e2",
-        "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
-        "summary": "Boston Dynamics’ humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group’s physical AI capabilities have a strong foundation Atlas discovers an unusual character in the robotaxi’s driver’s seat and waves…",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-23T02:38:51Z",
-        "first_seen": "2026-12-23T07:57:27Z",
-        "importance": null,
-        "score": 2.738,
+        "score": 2.923,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Energy": [
+      {
+        "id": "27d2ed4b5c49",
+        "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+        "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+        "why_it_matters": "",
+        "link": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+        "source": "Energy-Storage.news",
+        "type": "news",
+        "sector": "Energy",
+        "published": "2026-12-24T07:09:39Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.939,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "eeec5e952e0e",
+        "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+        "summary": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
+        "why_it_matters": "",
+        "link": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+        "source": "Energy-Storage.news",
+        "type": "news",
+        "sector": "Energy",
+        "published": "2026-12-24T06:58:15Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.925,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a69d769a7ae9",
+        "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+        "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia.",
+        "why_it_matters": "",
+        "link": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+        "source": "Energy-Storage.news",
+        "type": "news",
+        "sector": "Energy",
+        "published": "2026-12-24T06:07:40Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.861,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "3348cf030089",
         "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
@@ -856,7 +904,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.471,
+        "score": 2.885,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +920,7 @@
         "published": "2026-12-23T13:38:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.383,
+        "score": 2.811,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +936,7 @@
         "published": "2026-12-23T13:19:16Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.362,
+        "score": 2.794,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +952,7 @@
         "published": "2026-12-23T13:06:17Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.348,
+        "score": 2.782,
         "summary_source": "feed",
         "related": []
       },
@@ -920,55 +968,7 @@
         "published": "2026-12-22T15:05:21Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.191,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "90d7a0e8e02e",
-        "title": "A new day for the energy transition",
-        "summary": "Chris Nelder takes stock of current trends in the wake of the US midterm elections and a wave of electrification through renewables taking hold across the globe.",
-        "why_it_matters": "",
-        "link": "https://www.energy-storage.news/a-new-day-for-the-energy-transition/",
-        "source": "Energy-Storage.news",
-        "type": "news",
-        "sector": "Energy",
-        "published": "2026-12-22T14:53:49Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 2.183,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "bc767a58d80e",
-        "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
-        "summary": "The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel Energy to recover costs associated with six battery energy storage systems (BESS) in Texas, Oklahoma, and New Mexico.",
-        "why_it_matters": "",
-        "link": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
-        "source": "Energy-Storage.news",
-        "type": "news",
-        "sector": "Energy",
-        "published": "2026-12-22T14:07:16Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 2.151,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "af8d6d13f0f9",
-        "title": "Energy-Storage.news most-read news stories of 2026",
-        "summary": "Time for our yearly look back at the most-read news articles published here at Energy-Storage.news, with a mix of familiar names and some surprise inclusions.",
-        "why_it_matters": "",
-        "link": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
-        "source": "Energy-Storage.news",
-        "type": "news",
-        "sector": "Energy",
-        "published": "2026-12-22T11:57:28Z",
-        "first_seen": "2026-12-22T13:01:58Z",
-        "importance": null,
-        "score": 2.063,
+        "score": 1.821,
         "summary_source": "feed",
         "related": []
       }
@@ -986,7 +986,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.507,
+        "score": 2.914,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1002,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.432,
+        "score": 2.852,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1018,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.1,
+        "score": 2.576,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.253,
+        "score": 1.872,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.246,
+        "score": 1.867,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-12-22T10:34:17Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.009,
+        "score": 1.669,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1082,7 @@
         "published": "2026-12-21T20:31:10Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 1.533,
+        "score": 1.274,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-21T15:02:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.379,
+        "score": 1.146,
         "summary_source": "feed",
         "related": []
       }
@@ -1116,7 +1116,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.751,
+        "score": 3.117,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1132,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.751,
+        "score": 3.117,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1148,7 @@
         "published": "2026-12-23T15:28:21Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.504,
+        "score": 2.912,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1164,7 @@
         "published": "2026-12-23T14:43:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.455,
+        "score": 2.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1180,7 @@
         "published": "2026-12-23T14:38:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.449,
+        "score": 2.866,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1196,7 @@
         "published": "2026-12-23T14:27:50Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.437,
+        "score": 2.856,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1212,7 @@
         "published": "2026-12-22T17:36:36Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.3,
+        "score": 1.912,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,7 +1228,7 @@
         "published": "2026-12-22T17:01:52Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.275,
+        "score": 1.89,
         "summary_source": "feed",
         "related": []
       }
@@ -1246,7 +1246,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.439,
+        "score": 2.858,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1262,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.407,
+        "score": 2.831,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1278,39 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.695,
+        "score": 2.24,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "3de4d49471a7",
+        "title": "A Note on Characteristic Time Approximations for LRU Caching with Variable-Size Objects",
+        "summary": "The characteristic-time approximation is widely used to estimate cache hit probabilities for LRU cache models. We revisit a conceptual distinction that becomes essential when cached objects occupy a substantial fraction of the cache capacity $C$.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37871",
+        "source": "arXiv cs.NI",
+        "type": "paper",
+        "sector": "Telecommunications",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 1.889,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "05cdd4b825a1",
+        "title": "Payload Growth and Label-Depth Risk in IOAM-Instrumented SR-MPLS VPNs: A Deployment Model for Trace-Option Telemetry",
+        "summary": "In-situ Operations, Administration, and Maintenance (IOAM) trace-option mode embeds hop-by-hop telemetry directly into data packets traversing a Segment Routing over MPLS (SR-MPLS) VPN, offering per-customer path and latency visibility without separate probe traffic.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.38441",
+        "source": "arXiv cs.NI",
+        "type": "paper",
+        "sector": "Telecommunications",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 1.889,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1326,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.274,
+        "score": 1.889,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1342,7 @@
         "published": "2026-12-22T13:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 2.105,
+        "score": 1.749,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,39 +1358,7 @@
         "published": "2026-12-22T08:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.912,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "0176fada7c8f",
-        "title": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
-        "summary": "AT&T, T-Mobile and Verizon want an alternative to Starlink. Their D2D joint venture is starting with AST SpaceMobile, which has 13 satellites in orbit.",
-        "why_it_matters": "",
-        "link": "https://www.lightreading.com/satellite/at-t-t-mobile-verizon-jv-picks-ast-spacemobile-as-first-d2d-partner",
-        "source": "Light Reading",
-        "type": "news",
-        "sector": "Telecommunications",
-        "published": "2026-12-21T20:29:27Z",
-        "first_seen": "2026-12-22T02:55:47Z",
-        "importance": null,
-        "score": 1.532,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a468c85a6751",
-        "title": "Priority-Safe Control of Sparse LEO Satellite Networks with Federated Capacity Booking",
-        "summary": "Sparse low-Earth-orbit (LEO) constellations can serve remote regions, but their inter-satellite topology can disconnect, a few gateways become bottlenecks and capacity must be booked before mission traffic appears.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.36263",
-        "source": "arXiv cs.NI",
-        "type": "paper",
-        "sector": "Telecommunications",
-        "published": "2026-12-23T05:00:00Z",
-        "first_seen": "2026-12-23T07:57:27Z",
-        "importance": null,
-        "score": 1.432,
+        "score": 1.589,
         "summary_source": "feed",
         "related": []
       }
@@ -1376,7 +1376,39 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.473,
+        "score": 2.886,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "71be11bbbecb",
+        "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+        "summary": "Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37792",
+        "source": "arXiv cs.RO",
+        "type": "paper",
+        "sector": "Robotics",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 1.889,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "7886d8ee4080",
+        "title": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+        "summary": "We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty.",
+        "why_it_matters": "",
+        "link": "https://arxiv.org/abs/2612.37891",
+        "source": "arXiv cs.RO",
+        "type": "paper",
+        "sector": "Robotics",
+        "published": "2026-12-24T05:00:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 1.889,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1424,7 @@
         "published": "2026-12-21T17:32:40Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.447,
+        "score": 1.203,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1440,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.432,
+        "score": 1.19,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1456,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.432,
+        "score": 1.19,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1472,7 @@
         "published": "2026-12-22T05:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.902,
+        "score": 0.75,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,39 +1488,7 @@
         "published": "2026-12-22T05:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.902,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a4c4ee756221",
-        "title": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
-        "summary": "Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with end-to-end learned policies.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.29497",
-        "source": "arXiv cs.RO",
-        "type": "paper",
-        "sector": "Robotics",
-        "published": "2026-12-21T05:00:00Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 0.568,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "76ec8eab6242",
-        "title": "Hyper-Dynamic Robot Manipulation",
-        "summary": "Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these tasks requires a similar process.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.29536",
-        "source": "arXiv cs.RO",
-        "type": "paper",
-        "sector": "Robotics",
-        "published": "2026-12-21T05:00:00Z",
-        "first_seen": "2026-12-21T07:58:51Z",
-        "importance": null,
-        "score": 0.568,
+        "score": 0.75,
         "summary_source": "feed",
         "related": []
       }
@@ -1506,7 +1506,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.668,
+        "score": 3.048,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1522,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.554,
+        "score": 2.953,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1538,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.507,
+        "score": 2.083,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-12-22T21:32:12Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.481,
+        "score": 2.062,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1570,7 @@
         "published": "2026-12-22T08:06:07Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.916,
+        "score": 1.592,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1586,7 @@
         "published": "2026-12-21T18:54:10Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.486,
+        "score": 1.235,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1602,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.381,
+        "score": 0.316,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1618,7 @@
         "published": "2026-12-18T16:46:21Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.356,
+        "score": 0.296,
         "summary_source": "feed",
         "related": []
       }
@@ -1636,7 +1636,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.278,
+        "score": 2.724,
         "summary_source": "feed",
         "related": []
       },
@@ -1652,7 +1652,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 2.065,
+        "score": 1.716,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1668,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 1.567,
+        "score": 1.302,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1684,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.301,
+        "score": 1.081,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1700,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.888,
+        "score": 0.738,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1716,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.408,
+        "score": 0.339,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1732,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.398,
+        "score": 0.331,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,12 +1748,28 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.386,
+        "score": 0.321,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "50fece765319",
+        "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+        "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T07:19:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.951,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "70b1b7047b26",
         "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
@@ -1766,7 +1782,7 @@
         "published": "2026-12-23T22:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.974,
+        "score": 3.302,
         "summary_source": "feed",
         "related": []
       },
@@ -1782,7 +1798,7 @@
         "published": "2026-12-23T21:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.898,
+        "score": 3.239,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1814,7 @@
         "published": "2026-12-23T16:59:22Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.608,
+        "score": 2.998,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1830,7 @@
         "published": "2026-12-23T12:12:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.29,
+        "score": 2.734,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1846,7 @@
         "published": "2026-12-23T11:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.215,
+        "score": 2.672,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1862,7 @@
         "published": "2026-12-23T09:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.094,
+        "score": 2.571,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,28 +1878,108 @@
         "published": "2026-12-23T09:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 3.094,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c0414488bf5e",
-        "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
-        "summary": "Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence. It updates V8 to 15.6, enables new ECMAScript iterator features, upgrades OpenSSL to 4.1.0, and changes serialization formats and memory defaults.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/node-27-alpha/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T07:21:00Z",
-        "first_seen": "2026-12-23T07:57:27Z",
-        "importance": null,
-        "score": 2.997,
+        "score": 2.571,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "44fd8d7d162e",
+        "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
+        "summary": "Abigail Tobias / Financial Times : Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level — Chipmakers and hardware companies have replaced a decline in repurchases by Big…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p12",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T07:55:02Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.597,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "92744f9bb435",
+        "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
+        "summary": "Wall Street Journal : How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins — The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p11",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T07:40:01Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.58,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "62301d69c88d",
+        "title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
+        "summary": "Anthropic : A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale — A shared body of definitions, theorems, and proofs — Like many mathematicians, I've watched the recent…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p10",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T07:30:01Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.568,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "4b344b438a1c",
+        "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
+        "summary": "Microsoft Security Blog : Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks — By Microsoft Security Research and Microsoft Threat Intelligence — Inside the operations of an…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p9",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T07:25:03Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.563,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "ec7eb4eba80a",
+        "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+        "summary": "Symbolic Software : A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues “proved in Lean” labels mask major gaps — - 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA — 2.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p8",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T07:20:01Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.557,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "2db3d7aed4dc",
+        "title": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)",
+        "summary": "Cheng Leng / Financial Times : New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 — New US export controls on AI chips make the outlook for Jensen Huang's company even…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p7",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T07:05:00Z",
+        "first_seen": "2026-12-24T07:57:33Z",
+        "importance": null,
+        "score": 3.54,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "848eab73a8cf",
         "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
@@ -1896,7 +1992,7 @@
         "published": "2026-12-23T21:55:02Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.571,
+        "score": 2.967,
         "summary_source": "feed",
         "related": []
       },
@@ -1912,103 +2008,7 @@
         "published": "2026-12-23T21:30:01Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.542,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "0e95d5a0d84d",
-        "title": "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks (Sarah Perez/TechCrunch)",
-        "summary": "Sarah Perez / TechCrunch : Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks — Internet infrastructure provider Cloudflare says that calls to its cyberattack response…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p30",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T21:05:03Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 3.514,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b15087c25bbf",
-        "title": "Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M (Meir Orbach/CTech)",
-        "summary": "Meir Orbach / CTech : Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M — The cybersecurity giant confirmed its agreement to acquire the Israeli company, whose AI…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p29",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T19:25:01Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 3.403,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f21bd675d5f5",
-        "title": "Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks (Reuters)",
-        "summary": "Reuters : Sources: DAZN, valued at £16B in August, is exploring options including a sale, a merger, or an IPO; source: DAZN and Disney are in commercial partnership talks — The money-losing sports streaming platform DAZN, led by British-American billionaire Len Blavatnik",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p28",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T18:55:01Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 3.37,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5733f4dfe42d",
-        "title": "SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract (Reuters)",
-        "summary": "Reuters : SpaceX acknowledges it imposed an 80-mph limit on Starlink use in Ukraine in October, citing suspected drone use not authorized under its US Air Force contract — Elon Musk's SpaceX (SPCX.O) acknowledged for the first time on Wednesday that it had imposed speed limits…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p27",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T17:25:01Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 3.274,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3944a27ead7a",
-        "title": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
-        "summary": "Buck Shlegeris / Redwood Research : METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment — Today, METR released their reports on the state of alignment and control at…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p25",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T16:40:01Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 3.227,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c895f1169007",
-        "title": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
-        "summary": "Jeremy Kahn / Fortune : METR: Anthropic's AI agent “ensembles” use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect — Anthropic's AI models could possibly attempt to escape human control and the company's current…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p24",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T16:35:01Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 3.222,
+        "score": 2.943,
         "summary_source": "feed",
         "related": []
       }
@@ -2016,92 +2016,92 @@
   },
   "emerging": [
     {
-      "term": "increasingly",
+      "term": "still",
       "sources": 5,
       "sectors": 5,
       "ids": [
-        "ef1cc925f1b7",
-        "32131a8e349c",
-        "d08286371631"
-      ],
-      "score": 10.21
-    },
-    {
-      "term": "better",
-      "sources": 5,
-      "sectors": 4,
-      "ids": [
-        "4c2cdda95da6",
-        "d22ecb3ecdf6",
-        "3348cf030089"
-      ],
-      "score": 9.55
-    },
-    {
-      "term": "needs",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "eebdaf126e0e",
-        "3348cf030089",
-        "d36775b92d31"
-      ],
-      "score": 7.64
-    },
-    {
-      "term": "still",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
+        "507bcbbac7cd",
         "5afb4bbf1be9",
-        "a17389cb251a",
-        "24c172ff659b"
+        "a17389cb251a"
       ],
-      "score": 7.64
+      "score": 9.42
     },
     {
-      "term": "advanced",
+      "term": "evidence",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "79f2d07f763e",
+        "1c827898d9bc",
+        "a17389cb251a"
+      ],
+      "score": 5.83
+    },
+    {
+      "term": "intelligence",
       "sources": 4,
       "sectors": 4,
       "ids": [
         "d533a35829db",
-        "6ba51868b63d",
-        "b0078cd6f222"
+        "88ae1b93a18a",
+        "24c172ff659b"
       ],
-      "score": 7.0
+      "score": 5.6
     },
     {
-      "term": "decisions",
+      "term": "test",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "4c2cdda95da6",
-        "0e725ca46edf",
-        "afbdd853b6c2"
+        "d0c074ea96e4",
+        "0540bdf11045",
+        "ff7880c32dfa"
       ],
-      "score": 7.0
+      "score": 5.6
     },
     {
-      "term": "internet",
+      "term": "many",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "ff7880c32dfa",
-        "b37ad42e2781",
-        "3cedea6da74b"
+        "507bcbbac7cd",
+        "3cedea6da74b",
+        "62301d69c88d"
       ],
-      "score": 6.56
+      "score": 5.25
     },
     {
-      "term": "israeli",
+      "term": "real-world",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "339a9d3890b7",
-        "21a4a387fc6a",
-        "b15087c25bbf"
+        "507bcbbac7cd",
+        "0540bdf11045",
+        "7fc5276767ae"
       ],
-      "score": 6.56
+      "score": 5.25
+    },
+    {
+      "term": "breaking",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "7a57d9caaa16",
+        "3ab85e8a865e",
+        "da9945cc7023"
+      ],
+      "score": 4.94
+    },
+    {
+      "term": "faster",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "13d33f36ccb0",
+        "a3831bbe9002",
+        "529f4291a09a"
+      ],
+      "score": 4.94
     }
   ],
   "stock_watch": [],
@@ -2226,7 +2226,7 @@
         "source": "Carbon Brief",
         "url": "https://www.carbonbrief.org/feed/",
         "status": "ok",
-        "entries": 4,
+        "entries": 3,
         "error": null
       },
       {
@@ -2381,7 +2381,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 26,
+      "new_items": 30,
       "summarised": 0
     }
   }
