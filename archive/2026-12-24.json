@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-24T07:57:33Z",
-  "last_updated": "2026-12-24 07:57 UTC",
+  "generated_at": "2026-12-24T16:53:29Z",
+  "last_updated": "2026-12-24 16:53 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,88 @@
   ],
   "top_stories": [
     {
-      "id": "50fece765319",
-      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
-      "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder.",
+      "id": "5524920b9746",
+      "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
+      "summary": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of…",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/",
-      "source": "InfoQ",
+      "link": "https://www.techmeme.com/261224/p16",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-12-24T12:05:06Z",
+      "first_seen": "2026-12-24T16:53:29Z",
+      "importance": null,
+      "score": 4.032,
+      "summary_source": "feed",
+      "related": [
+        {
+          "source": "Hacker News",
+          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+        }
+      ]
+    },
+    {
+      "id": "6bea954a8cc5",
+      "title": "Germany’s CHP Reform Is a Warning for Its Hydrogen Plans",
+      "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller.",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2026-12-24T16:31:37Z",
+      "first_seen": "2026-12-24T16:53:29Z",
+      "importance": null,
+      "score": 3.972,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "31bcc0a14c38",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+      "why_it_matters": "",
+      "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "source": "Stack Overflow Blog",
       "type": "news",
       "sector": "Developer Tools",
-      "published": "2026-12-24T07:19:00Z",
-      "first_seen": "2026-12-24T07:57:33Z",
+      "published": "2026-12-24T16:20:18Z",
+      "first_seen": "2026-12-24T16:53:29Z",
       "importance": null,
-      "score": 3.951,
+      "score": 3.958,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "27d2ed4b5c49",
-      "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
-      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series.",
+      "id": "a194e6ab7b16",
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
       "why_it_matters": "",
-      "link": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
-      "source": "Energy-Storage.news",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
       "type": "news",
-      "sector": "Energy",
-      "published": "2026-12-24T07:09:39Z",
-      "first_seen": "2026-12-24T07:57:33Z",
+      "sector": "CyberSecurity",
+      "published": "2026-12-24T14:00:43Z",
+      "first_seen": "2026-12-24T16:53:29Z",
       "importance": null,
-      "score": 3.939,
+      "score": 3.784,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "eeec5e952e0e",
-      "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
-      "summary": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026.",
+      "id": "4e7661852ce3",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized.",
       "why_it_matters": "",
-      "link": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
-      "source": "Energy-Storage.news",
+      "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "source": "IEEE Spectrum Robotics",
       "type": "news",
-      "sector": "Energy",
-      "published": "2026-12-24T06:58:15Z",
-      "first_seen": "2026-12-24T07:57:33Z",
+      "sector": "Robotics",
+      "published": "2026-12-24T14:00:03Z",
+      "first_seen": "2026-12-24T16:53:29Z",
       "importance": null,
-      "score": 3.925,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "c8e3e3faf755",
-      "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
-      "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk (credit: Kyle Field via CleanTechnica archive).",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-24T03:05:38Z",
-      "first_seen": "2026-12-24T07:57:33Z",
-      "importance": null,
-      "score": 3.642,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "b48da448f034",
-      "title": "US Solar Industry Cheers Passage of the Farm Bill",
-      "summary": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-24T02:27:25Z",
-      "first_seen": "2026-12-24T07:57:33Z",
-      "importance": null,
-      "score": 3.598,
+      "score": 3.783,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +114,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.267,
+        "score": 1.909,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +130,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.267,
+        "score": 1.909,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +146,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.267,
+        "score": 1.909,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +162,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.428,
+        "score": 1.203,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +178,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.428,
+        "score": 1.203,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +194,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.428,
+        "score": 1.203,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +210,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.218,
+        "score": 1.026,
         "summary_source": "none",
         "related": []
       },
@@ -220,12 +226,44 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.194,
+        "score": 1.005,
         "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "9b2d9db67ed5",
+        "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+        "summary": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-24T12:05:53Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.647,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "e20c731d7ff6",
+        "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
+        "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-24T09:00:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.436,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "d0c074ea96e4",
         "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
@@ -238,7 +276,7 @@
         "published": "2026-12-23T23:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.366,
+        "score": 2.834,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +292,7 @@
         "published": "2026-12-23T16:04:32Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.946,
+        "score": 2.481,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +308,7 @@
         "published": "2026-12-23T15:13:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.899,
+        "score": 2.441,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +324,7 @@
         "published": "2026-12-23T13:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.777,
+        "score": 2.338,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +340,7 @@
         "published": "2026-12-23T08:01:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.523,
+        "score": 2.125,
         "summary_source": "feed",
         "related": []
       },
@@ -318,39 +356,7 @@
         "published": "2026-12-23T08:01:46Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.523,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "924c7c6fbfa8",
-        "title": "Blog Review: Dec. 23",
-        "summary": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/blog-review-dec-23-2/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-23T08:01:00Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.523,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8ebc166b5cf1",
-        "title": "Four Giants and a Wedding",
-        "summary": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-23T01:00:00Z",
-        "first_seen": "2026-12-23T01:50:01Z",
-        "importance": null,
-        "score": 2.204,
+        "score": 2.125,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +374,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.267,
+        "score": 1.909,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +390,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.267,
+        "score": 1.909,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +406,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.267,
+        "score": 1.909,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +422,7 @@
         "published": "2026-12-22T23:27:05Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 2.139,
+        "score": 1.801,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +438,7 @@
         "published": "2026-12-22T23:26:37Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 2.139,
+        "score": 1.801,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +454,7 @@
         "published": "2026-12-22T23:19:15Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 2.134,
+        "score": 1.797,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +470,7 @@
         "published": "2026-12-22T22:54:56Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.117,
+        "score": 1.783,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +486,92 @@
         "published": "2026-12-22T22:47:57Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.112,
+        "score": 1.779,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "a194e6ab7b16",
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-24T14:00:43Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.784,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "5703188a677c",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-24T13:02:50Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.715,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "378baae973f2",
+        "title": "Anthropic’s 222 Cryptography Research Results",
+        "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers.",
+        "why_it_matters": "",
+        "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+        "source": "Schneier on Security",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-24T12:07:46Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.65,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "442e88cdbf14",
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-24T10:50:25Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.56,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "679cfd0416a6",
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-24T09:49:51Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.492,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "5c46fc65a158",
         "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -498,7 +584,7 @@
         "published": "2026-12-23T20:56:29Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.235,
+        "score": 2.724,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +600,7 @@
         "published": "2026-12-23T20:19:22Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.197,
+        "score": 2.692,
         "summary_source": "feed",
         "related": []
       },
@@ -530,87 +616,7 @@
         "published": "2026-12-23T18:33:14Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.09,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f00c45fdb844",
-        "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-        "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T17:40:49Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 3.039,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "32131a8e349c",
-        "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-        "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T15:00:10Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.886,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "67deaad83d21",
-        "title": "Game marketplace itch.io discloses data breach affecting early users",
-        "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T13:54:39Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.826,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "60c3f848f414",
-        "title": "Anthropic’s Offer to Fund Biology Research",
-        "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology.",
-        "why_it_matters": "",
-        "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-        "source": "Schneier on Security",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T12:01:00Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.725,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f5b480ee401d",
-        "title": "Financial services giant Voya discloses data breach affecting advisors",
-        "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T10:40:05Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.655,
+        "score": 2.602,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +634,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.904,
+        "score": 1.603,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +650,7 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.818,
+        "score": 1.531,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +666,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.193,
+        "score": 0.163,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +682,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.184,
+        "score": 0.155,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +698,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.183,
+        "score": 0.154,
         "summary_source": "feed",
         "related": []
       },
@@ -708,12 +714,28 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.123,
+        "score": 0.103,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "6bea954a8cc5",
+        "title": "Germany’s CHP Reform Is a Warning for Its Hydrogen Plans",
+        "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-24T16:31:37Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.972,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "c8e3e3faf755",
         "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
@@ -726,7 +748,7 @@
         "published": "2026-12-24T03:05:38Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.642,
+        "score": 3.067,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +764,7 @@
         "published": "2026-12-24T02:27:25Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.598,
+        "score": 3.029,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +780,7 @@
         "published": "2026-12-24T01:36:08Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.539,
+        "score": 2.98,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +796,7 @@
         "published": "2026-12-23T18:46:58Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.104,
+        "score": 2.613,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +812,7 @@
         "published": "2026-12-23T18:30:31Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.087,
+        "score": 2.6,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +828,7 @@
         "published": "2026-12-23T18:20:55Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.078,
+        "score": 2.592,
         "summary_source": "feed",
         "related": []
       },
@@ -822,23 +844,7 @@
         "published": "2026-12-23T17:32:44Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.031,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1c827898d9bc",
-        "title": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up",
-        "summary": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-23T15:39:46Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.923,
+        "score": 2.552,
         "summary_source": "feed",
         "related": []
       }
@@ -856,7 +862,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.939,
+        "score": 3.317,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +878,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.925,
+        "score": 3.304,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +894,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.861,
+        "score": 3.251,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +910,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.885,
+        "score": 2.429,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +926,7 @@
         "published": "2026-12-23T13:38:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.811,
+        "score": 2.367,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +942,7 @@
         "published": "2026-12-23T13:19:16Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.794,
+        "score": 2.352,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +958,7 @@
         "published": "2026-12-23T13:06:17Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.782,
+        "score": 2.343,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +974,7 @@
         "published": "2026-12-22T15:05:21Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.821,
+        "score": 1.533,
         "summary_source": "feed",
         "related": []
       }
@@ -986,7 +992,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.914,
+        "score": 2.453,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1008,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.852,
+        "score": 2.401,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1024,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.576,
+        "score": 2.169,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1040,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.872,
+        "score": 1.576,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1056,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.867,
+        "score": 1.572,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1072,7 @@
         "published": "2026-12-22T10:34:17Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.669,
+        "score": 1.406,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1088,7 @@
         "published": "2026-12-21T20:31:10Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 1.274,
+        "score": 1.072,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,12 +1104,60 @@
         "published": "2026-12-21T15:02:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.146,
+        "score": 0.965,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Biotech": [
+      {
+        "id": "9a72d02c5e88",
+        "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+        "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-24T09:30:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.469,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "518a9b14fcf9",
+        "title": "Opinion: Women’s health needs more than recognition. It needs science",
+        "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-24T09:30:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.469,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "0ab3c0cff814",
+        "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+        "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
+        "why_it_matters": "",
+        "link": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/",
+        "source": "STAT",
+        "type": "news",
+        "sector": "Biotech",
+        "published": "2026-12-24T09:30:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.469,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "41928da4cfe5",
         "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
@@ -1116,7 +1170,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.117,
+        "score": 2.624,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1186,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.117,
+        "score": 2.624,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1202,7 @@
         "published": "2026-12-23T15:28:21Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.912,
+        "score": 2.452,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1218,7 @@
         "published": "2026-12-23T14:43:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.871,
+        "score": 2.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,55 +1234,7 @@
         "published": "2026-12-23T14:38:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.866,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "afbdd853b6c2",
-        "title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
-        "summary": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-23T14:27:50Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.856,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "095ac595ed5e",
-        "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
-        "summary": "U.S. Anesthesia Partners is required to terminate 'exclusive' contracts with 10 Texas hospitals and free clinicians to work elsewhere.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-22T17:36:36Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 1.912,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "951e8a70d82d",
-        "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
-        "summary": "Public health leaders warn funding cuts and mixed messages on vaccines could hamper the plan to regain measles elimination status.",
-        "why_it_matters": "",
-        "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/",
-        "source": "STAT",
-        "type": "news",
-        "sector": "Biotech",
-        "published": "2026-12-22T17:01:52Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 1.89,
+        "score": 2.413,
         "summary_source": "feed",
         "related": []
       }
@@ -1246,7 +1252,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.858,
+        "score": 2.406,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1268,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.831,
+        "score": 2.383,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1284,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.24,
+        "score": 1.886,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1300,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.889,
+        "score": 1.591,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1316,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.889,
+        "score": 1.591,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1332,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.889,
+        "score": 1.591,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1348,7 @@
         "published": "2026-12-22T13:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.749,
+        "score": 1.473,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,12 +1364,28 @@
         "published": "2026-12-22T08:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.589,
+        "score": 1.338,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Robotics": [
+      {
+        "id": "4e7661852ce3",
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized.",
+        "why_it_matters": "",
+        "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "source": "IEEE Spectrum Robotics",
+        "type": "news",
+        "sector": "Robotics",
+        "published": "2026-12-24T14:00:03Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.783,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "56bb58173c8a",
         "title": "The Top 5 Robotics Stories of 2026",
@@ -1376,7 +1398,7 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.886,
+        "score": 2.43,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1414,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.889,
+        "score": 1.591,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1430,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.889,
+        "score": 1.591,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1446,7 @@
         "published": "2026-12-21T17:32:40Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.203,
+        "score": 1.013,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1462,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.19,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1478,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.19,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,23 +1494,7 @@
         "published": "2026-12-22T05:00:00Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.75,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3814e056cef4",
-        "title": "AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies",
-        "summary": "Lower future-feature prediction error does not by itself establish better closed-loop robot decisions.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.31402",
-        "source": "arXiv cs.RO",
-        "type": "paper",
-        "sector": "Robotics",
-        "published": "2026-12-22T05:00:00Z",
-        "first_seen": "2026-12-22T13:01:58Z",
-        "importance": null,
-        "score": 0.75,
+        "score": 0.631,
         "summary_source": "feed",
         "related": []
       }
@@ -1506,7 +1512,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.048,
+        "score": 2.566,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1528,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.953,
+        "score": 2.487,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1544,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.083,
+        "score": 1.754,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1560,7 @@
         "published": "2026-12-22T21:32:12Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 2.062,
+        "score": 1.736,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1576,7 @@
         "published": "2026-12-22T08:06:07Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.592,
+        "score": 1.34,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1592,7 @@
         "published": "2026-12-21T18:54:10Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.235,
+        "score": 1.039,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1608,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.316,
+        "score": 0.266,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1624,7 @@
         "published": "2026-12-18T16:46:21Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.296,
+        "score": 0.249,
         "summary_source": "feed",
         "related": []
       }
@@ -1636,7 +1642,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 2.724,
+        "score": 2.294,
         "summary_source": "feed",
         "related": []
       },
@@ -1652,7 +1658,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.716,
+        "score": 1.445,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1674,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 1.302,
+        "score": 1.097,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1690,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 1.081,
+        "score": 0.91,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1706,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.738,
+        "score": 0.621,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1722,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.339,
+        "score": 0.285,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1738,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.331,
+        "score": 0.279,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,12 +1754,92 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.321,
+        "score": 0.27,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "31bcc0a14c38",
+        "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+        "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey",
+        "why_it_matters": "",
+        "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+        "source": "Stack Overflow Blog",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T16:20:18Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.958,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "5c89822a3849",
+        "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+        "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T12:00:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.64,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "22a55fbb4d3d",
+        "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+        "summary": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T11:42:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.619,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1f745b9f7179",
+        "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+        "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A).",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/articles/architecture-trends-2026/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T11:00:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.571,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b59eb917ee3f",
+        "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+        "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-24T09:46:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.487,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "50fece765319",
         "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
@@ -1766,7 +1852,7 @@
         "published": "2026-12-24T07:19:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.951,
+        "score": 3.327,
         "summary_source": "feed",
         "related": []
       },
@@ -1782,108 +1868,130 @@
         "published": "2026-12-23T22:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 3.302,
+        "score": 2.78,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "1d87eab70e26",
-        "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
-        "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone",
+        "id": "8c5e2d4147d3",
+        "title": "“It builds” is not “it's trustworthy”",
+        "summary": "",
         "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T21:00:00Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 3.239,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "72e0deef5187",
-        "title": "Mind the gap: Closing the AI trust gap for developers",
-        "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.",
-        "why_it_matters": "",
-        "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+        "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
         "source": "Stack Overflow Blog",
         "type": "news",
         "sector": "Developer Tools",
-        "published": "2026-12-23T16:59:22Z",
-        "first_seen": "2026-12-23T22:20:29Z",
+        "published": "2026-12-23T21:59:06Z",
+        "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.998,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3ad9c0675e4d",
-        "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
-        "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T12:12:00Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.734,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "bc674e6b7940",
-        "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
-        "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T11:00:00Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.672,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "604bcdf59c9c",
-        "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-        "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T09:00:00Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.571,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "dfb75bff3d2c",
-        "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-        "summary": "Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute Terraform, Vault, Packer and Consul.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-23T09:00:00Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 2.571,
-        "summary_source": "feed",
+        "score": 2.779,
+        "summary_source": "none",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "5524920b9746",
+        "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
+        "summary": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p16",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T12:05:06Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 4.032,
+        "summary_source": "feed",
+        "related": [
+          {
+            "source": "Hacker News",
+            "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+            "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
+          }
+        ]
+      },
+      {
+        "id": "2a83e2504231",
+        "title": "OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist (Times of India)",
+        "summary": "Times of India : OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist — First photos of the AI wedding: OpenAI's agents tie the knot at a virtual lake — OpenAI has shared…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p19",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T16:10:01Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.55,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "0ef042df9413",
+        "title": "US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths (Ari Hawkins/Politico)",
+        "summary": "Ari Hawkins / Politico : US lawmakers are preparing bipartisan chip bills for 2027 despite Trump's warnings they could cause a trade war and China's threats to cut off rare earths — Lawmakers in both parties say they are already lining up even tougher chips bills for next year —…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p18",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T14:30:02Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.438,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "266dcd5a7319",
+        "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed (The Information)",
+        "summary": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p17",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T13:30:00Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.372,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "77fe79541c81",
+        "title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
+        "summary": "OpenAI : OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 — Update on December 23, 2026: We are sharing an interim update to our November report.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p15",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T11:30:01Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.245,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "2f3f5d4dc005",
+        "title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+        "summary": "Pangram : Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have “substantially different creative writing styles” — Pangram 4.2 is an AI detection model released by Pangram Labs.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261224/p14",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-24T11:10:01Z",
+        "first_seen": "2026-12-24T16:53:29Z",
+        "importance": null,
+        "score": 3.224,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "44fd8d7d162e",
         "title": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
@@ -1896,7 +2004,7 @@
         "published": "2026-12-24T07:55:02Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.597,
+        "score": 3.029,
         "summary_source": "feed",
         "related": []
       },
@@ -1912,103 +2020,7 @@
         "published": "2026-12-24T07:40:01Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 3.58,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "62301d69c88d",
-        "title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
-        "summary": "Anthropic : A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale — A shared body of definitions, theorems, and proofs — Like many mathematicians, I've watched the recent…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p10",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T07:30:01Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 3.568,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4b344b438a1c",
-        "title": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
-        "summary": "Microsoft Security Blog : Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks — By Microsoft Security Research and Microsoft Threat Intelligence — Inside the operations of an…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p9",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T07:25:03Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 3.563,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ec7eb4eba80a",
-        "title": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
-        "summary": "Symbolic Software : A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues “proved in Lean” labels mask major gaps — - 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA — 2.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p8",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T07:20:01Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 3.557,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2db3d7aed4dc",
-        "title": "New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 (Cheng Leng/Financial Times)",
-        "summary": "Cheng Leng / Financial Times : New US export controls further dim Nvidia's China outlook; China and HK sales fell to 8% of revenue in the first three quarters of FY2026, from 19.2% in FY2025 — New US export controls on AI chips make the outlook for Jensen Huang's company even…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p7",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T07:05:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 3.54,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "848eab73a8cf",
-        "title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information)",
-        "summary": "The Information : Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash — When OpenAI earlier this year laid out an ambitious plan to spend $750 billion through 2030 on…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p32",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T21:55:02Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 2.967,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6c301f19d5ab",
-        "title": "Sam Altman outlines principles for a federal AI agency, including focusing on a \"handful of companies\" and limiting \"how smart AI can be relative to people\" (Sam Altman/@sama)",
-        "summary": "Sam Altman / @sama : Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people” — This is an urgent moment for AI.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261223/p31",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-23T21:30:01Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 2.943,
+        "score": 3.014,
         "summary_source": "feed",
         "related": []
       }
@@ -2017,91 +2029,91 @@
   "emerging": [
     {
       "term": "still",
-      "sources": 5,
-      "sectors": 5,
+      "sources": 6,
+      "sectors": 6,
       "ids": [
         "507bcbbac7cd",
         "5afb4bbf1be9",
-        "a17389cb251a"
+        "6bea954a8cc5"
       ],
-      "score": 9.42
+      "score": 12.92
     },
     {
-      "term": "evidence",
-      "sources": 3,
+      "term": "detection",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "cb94c1f3daa9",
+        "162f6af2fb02",
+        "5af52afdd26c"
+      ],
+      "score": 6.46
+    },
+    {
+      "term": "internal",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "813e3688a5e6",
+        "d0c074ea96e4",
+        "fe3010d47e6b"
+      ],
+      "score": 6.46
+    },
+    {
+      "term": "action",
+      "sources": 5,
+      "sectors": 4,
+      "ids": [
+        "d533a35829db",
+        "ea38d0d166ac",
+        "bef3bd880b58"
+      ],
+      "score": 6.18
+    },
+    {
+      "term": "much",
+      "sources": 5,
+      "sectors": 4,
+      "ids": [
+        "6bea954a8cc5",
+        "0ab3c0cff814",
+        "3b32665faf4f"
+      ],
+      "score": 6.18
+    },
+    {
+      "term": "smart",
+      "sources": 4,
       "sectors": 3,
       "ids": [
-        "79f2d07f763e",
-        "1c827898d9bc",
-        "a17389cb251a"
+        "7490b5a07b2a",
+        "50fece765319",
+        "70b1b7047b26"
       ],
       "score": 5.83
     },
     {
-      "term": "intelligence",
+      "term": "needs",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "d533a35829db",
-        "88ae1b93a18a",
-        "24c172ff659b"
+        "3348cf030089",
+        "d36775b92d31",
+        "518a9b14fcf9"
       ],
       "score": 5.6
     },
     {
-      "term": "test",
+      "term": "risk",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "d0c074ea96e4",
-        "0540bdf11045",
-        "ff7880c32dfa"
+        "17c7ea43d151",
+        "c27c24bd2099",
+        "05cdd4b825a1"
       ],
       "score": 5.6
-    },
-    {
-      "term": "many",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "507bcbbac7cd",
-        "3cedea6da74b",
-        "62301d69c88d"
-      ],
-      "score": 5.25
-    },
-    {
-      "term": "real-world",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "507bcbbac7cd",
-        "0540bdf11045",
-        "7fc5276767ae"
-      ],
-      "score": 5.25
-    },
-    {
-      "term": "breaking",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "7a57d9caaa16",
-        "3ab85e8a865e",
-        "da9945cc7023"
-      ],
-      "score": 4.94
-    },
-    {
-      "term": "faster",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "13d33f36ccb0",
-        "a3831bbe9002",
-        "529f4291a09a"
-      ],
-      "score": 4.94
     }
   ],
   "stock_watch": [],
@@ -2202,7 +2214,7 @@
         "source": "SpaceNews",
         "url": "https://spacenews.com/feed/",
         "status": "ok",
-        "entries": 4,
+        "entries": 3,
         "error": null
       },
       {
@@ -2290,7 +2302,7 @@
         "source": "IEEE Spectrum Robotics",
         "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
         "status": "ok",
-        "entries": 2,
+        "entries": 3,
         "error": null
       },
       {
