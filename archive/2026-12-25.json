@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-25T08:14:21Z",
-  "last_updated": "2026-12-25 08:14 UTC",
+  "generated_at": "2026-12-25T16:54:39Z",
+  "last_updated": "2026-12-25 16:54 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -10,9 +10,73 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "5 feed(s) returned no items; see Feed status at the bottom of the page."
+    "6 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
+    {
+      "id": "69e76e1214cc",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-12-25T15:21:32Z",
+      "first_seen": "2026-12-25T16:54:39Z",
+      "importance": null,
+      "score": 3.882,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "47efb4b394fe",
+      "title": "Presentation: All Tech Debt is NOT Created Equal",
+      "summary": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection.",
+      "why_it_matters": "",
+      "link": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/",
+      "source": "InfoQ",
+      "type": "news",
+      "sector": "Developer Tools",
+      "published": "2026-12-25T11:00:00Z",
+      "first_seen": "2026-12-25T16:54:39Z",
+      "importance": null,
+      "score": 3.57,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "f4ca9938cf9e",
+      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "summary": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon…",
+      "why_it_matters": "",
+      "link": "https://www.techmeme.com/261225/p10",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-12-25T15:35:01Z",
+      "first_seen": "2026-12-25T16:54:39Z",
+      "importance": null,
+      "score": 3.509,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "141938ff046c",
+      "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+      "summary": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals — Cointelegraph is committed to independent, transparent journalism.",
+      "why_it_matters": "",
+      "link": "https://www.techmeme.com/261225/p9",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-12-25T14:35:00Z",
+      "first_seen": "2026-12-25T16:54:39Z",
+      "importance": null,
+      "score": 3.442,
+      "summary_source": "feed",
+      "related": []
+    },
     {
       "id": "c6e2dcd76b59",
       "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
@@ -25,71 +89,7 @@
       "published": "2026-12-25T07:09:00Z",
       "first_seen": "2026-12-25T08:14:21Z",
       "importance": null,
-      "score": 3.917,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "b913e7c8576f",
-      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression.",
-      "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/",
-      "source": "InfoQ",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-25T06:06:00Z",
-      "first_seen": "2026-12-25T08:14:21Z",
-      "importance": null,
-      "score": 3.839,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "34617c35246d",
-      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
-      "summary": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-25T04:34:09Z",
-      "first_seen": "2026-12-25T08:14:21Z",
-      "importance": null,
-      "score": 3.727,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "590addcf59ab",
-      "title": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)",
-      "summary": "Dwayne Cubbins / Digital Trends : X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon — X's long-form tool is now free to use, with a new editor on iPhone and Android up…",
-      "why_it_matters": "",
-      "link": "https://www.techmeme.com/261225/p2",
-      "source": "Techmeme",
-      "type": "community",
-      "sector": "Breaking",
-      "published": "2026-12-25T07:15:01Z",
-      "first_seen": "2026-12-25T08:14:21Z",
-      "importance": null,
-      "score": 3.532,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "0a00f79930d5",
-      "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
-      "summary": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-25T01:08:23Z",
-      "first_seen": "2026-12-25T08:14:21Z",
-      "importance": null,
-      "score": 3.489,
+      "score": 3.315,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.255,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.255,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.255,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.202,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.202,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.202,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.895,
+        "score": 0.757,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.895,
+        "score": 0.757,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-12-24T17:16:22Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 2.999,
+        "score": 2.537,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-12-24T12:05:53Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.714,
+        "score": 2.297,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-24T09:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.557,
+        "score": 2.164,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-23T23:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.109,
+        "score": 1.785,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-23T16:04:32Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.846,
+        "score": 1.562,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-23T15:13:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.816,
+        "score": 1.537,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-23T13:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.74,
+        "score": 1.472,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-12-23T08:01:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.581,
+        "score": 1.338,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.255,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.255,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.255,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.202,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.202,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.202,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-12-22T23:27:05Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.34,
+        "score": 1.134,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,28 @@
         "published": "2026-12-22T23:26:37Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 1.34,
+        "score": 1.134,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "69e76e1214cc",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-25T15:21:32Z",
+        "first_seen": "2026-12-25T16:54:39Z",
+        "importance": null,
+        "score": 3.882,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "f93b755fc130",
         "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -498,7 +514,7 @@
         "published": "2026-12-24T20:35:45Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 3.197,
+        "score": 2.705,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +530,7 @@
         "published": "2026-12-24T14:00:43Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.816,
+        "score": 2.383,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +546,7 @@
         "published": "2026-12-24T13:02:50Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.764,
+        "score": 2.339,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +562,7 @@
         "published": "2026-12-24T12:07:46Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.716,
+        "score": 2.298,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +578,7 @@
         "published": "2026-12-24T10:50:25Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.649,
+        "score": 2.242,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +594,7 @@
         "published": "2026-12-24T09:49:51Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.598,
+        "score": 2.199,
         "summary_source": "feed",
         "related": []
       },
@@ -594,23 +610,7 @@
         "published": "2026-12-23T20:56:29Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 2.027,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "827ff5b21228",
-        "title": "Australian agencies pause online services over holidays to thwart hackers",
-        "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-23T20:19:22Z",
-        "first_seen": "2026-12-23T22:20:29Z",
-        "importance": null,
-        "score": 2.003,
+        "score": 1.715,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.193,
+        "score": 1.01,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.139,
+        "score": 0.964,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.121,
+        "score": 0.102,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.115,
+        "score": 0.097,
         "summary_source": "feed",
         "related": []
       },
@@ -692,7 +692,7 @@
         "published": "2026-12-17T15:52:56Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.115,
+        "score": 0.097,
         "summary_source": "feed",
         "related": []
       },
@@ -708,7 +708,7 @@
         "published": "2026-12-16T19:02:39Z",
         "first_seen": "2026-12-16T19:41:56Z",
         "importance": null,
-        "score": 0.077,
+        "score": 0.065,
         "summary_source": "feed",
         "related": []
       }
@@ -726,7 +726,7 @@
         "published": "2026-12-25T04:34:09Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 3.727,
+        "score": 3.154,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +742,7 @@
         "published": "2026-12-25T01:08:23Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 3.489,
+        "score": 2.952,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +758,7 @@
         "published": "2026-12-24T18:20:19Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 3.061,
+        "score": 2.59,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +774,7 @@
         "published": "2026-12-24T17:50:18Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 3.031,
+        "score": 2.565,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +790,7 @@
         "published": "2026-12-24T16:31:37Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.956,
+        "score": 2.501,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +806,7 @@
         "published": "2026-12-24T03:05:38Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.282,
+        "score": 1.931,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +822,7 @@
         "published": "2026-12-24T02:27:25Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.254,
+        "score": 1.908,
         "summary_source": "feed",
         "related": []
       },
@@ -838,7 +838,7 @@
         "published": "2026-12-24T01:36:08Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.218,
+        "score": 1.877,
         "summary_source": "feed",
         "related": []
       }
@@ -856,7 +856,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.468,
+        "score": 2.089,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +872,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.459,
+        "score": 2.081,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +888,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 2.419,
+        "score": 2.047,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.807,
+        "score": 1.529,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +920,7 @@
         "published": "2026-12-23T13:38:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.761,
+        "score": 1.49,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +936,7 @@
         "published": "2026-12-23T13:19:16Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.751,
+        "score": 1.481,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +952,7 @@
         "published": "2026-12-23T13:06:17Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.743,
+        "score": 1.475,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +968,7 @@
         "published": "2026-12-22T15:05:21Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.141,
+        "score": 0.966,
         "summary_source": "feed",
         "related": []
       }
@@ -986,7 +986,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.826,
+        "score": 1.545,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1002,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.787,
+        "score": 1.512,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +1018,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.614,
+        "score": 1.366,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1034,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.173,
+        "score": 0.993,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1050,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.17,
+        "score": 0.99,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1066,7 @@
         "published": "2026-12-22T10:34:17Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.046,
+        "score": 0.885,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,7 +1082,7 @@
         "published": "2026-12-21T20:31:10Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.798,
+        "score": 0.675,
         "summary_source": "feed",
         "related": []
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-21T15:02:00Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.718,
+        "score": 0.608,
         "summary_source": "feed",
         "related": []
       }
@@ -1116,7 +1116,7 @@
         "published": "2026-12-24T19:00:00Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 3.1,
+        "score": 2.623,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1132,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.582,
+        "score": 2.185,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1148,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.582,
+        "score": 2.185,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1164,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.582,
+        "score": 2.185,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1180,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.953,
+        "score": 1.653,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1196,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.953,
+        "score": 1.653,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1212,7 @@
         "published": "2026-12-23T15:28:21Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.825,
+        "score": 1.544,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,7 +1228,7 @@
         "published": "2026-12-23T14:43:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.799,
+        "score": 1.522,
         "summary_source": "feed",
         "related": []
       }
@@ -1246,7 +1246,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.879,
+        "score": 1.59,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1262,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.879,
+        "score": 1.59,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1278,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.791,
+        "score": 1.515,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1294,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.774,
+        "score": 1.501,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1310,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.403,
+        "score": 1.187,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1326,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.184,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1342,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.184,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1358,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 1.184,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       }
@@ -1376,7 +1376,7 @@
         "published": "2026-12-24T14:00:03Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.815,
+        "score": 2.383,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1392,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.879,
+        "score": 1.59,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1408,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.879,
+        "score": 1.59,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1424,7 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.808,
+        "score": 1.53,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1440,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.184,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1456,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.184,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1472,7 @@
         "published": "2026-12-21T17:32:40Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.754,
+        "score": 0.638,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,7 +1488,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.746,
+        "score": 0.631,
         "summary_source": "feed",
         "related": []
       }
@@ -1506,7 +1506,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 2.998,
+        "score": 2.537,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1522,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.91,
+        "score": 1.616,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1538,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.85,
+        "score": 1.566,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1554,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.305,
+        "score": 1.105,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1570,7 @@
         "published": "2026-12-22T21:32:12Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 1.292,
+        "score": 1.093,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1586,7 @@
         "published": "2026-12-22T08:06:07Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.997,
+        "score": 0.844,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,7 +1602,7 @@
         "published": "2026-12-21T18:54:10Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.774,
+        "score": 0.655,
         "summary_source": "feed",
         "related": []
       },
@@ -1618,7 +1618,7 @@
         "published": "2026-12-18T20:11:08Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.198,
+        "score": 0.168,
         "summary_source": "feed",
         "related": []
       }
@@ -1636,7 +1636,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.707,
+        "score": 1.444,
         "summary_source": "feed",
         "related": []
       },
@@ -1652,7 +1652,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 1.075,
+        "score": 0.91,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1668,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.816,
+        "score": 0.691,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1684,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.677,
+        "score": 0.573,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1700,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.462,
+        "score": 0.391,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1716,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.212,
+        "score": 0.18,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1732,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.207,
+        "score": 0.175,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,12 +1748,28 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.201,
+        "score": 0.17,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "47efb4b394fe",
+        "title": "Presentation: All Tech Debt is NOT Created Equal",
+        "summary": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-25T11:00:00Z",
+        "first_seen": "2026-12-25T16:54:39Z",
+        "importance": null,
+        "score": 3.57,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "c6e2dcd76b59",
         "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
@@ -1766,7 +1782,7 @@
         "published": "2026-12-25T07:09:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 3.917,
+        "score": 3.315,
         "summary_source": "feed",
         "related": []
       },
@@ -1782,7 +1798,7 @@
         "published": "2026-12-25T06:06:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 3.839,
+        "score": 3.248,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1814,7 @@
         "published": "2026-12-25T05:40:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 3.807,
+        "score": 3.221,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1830,7 @@
         "published": "2026-12-24T21:00:00Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 3.222,
+        "score": 2.726,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1846,7 @@
         "published": "2026-12-24T16:20:18Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.945,
+        "score": 2.492,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1862,7 @@
         "published": "2026-12-24T12:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.709,
+        "score": 2.292,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,184 +1878,151 @@
         "published": "2026-12-24T11:42:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 2.693,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1f745b9f7179",
-        "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
-        "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A).",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/articles/architecture-trends-2026/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-24T11:00:00Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 2.657,
+        "score": 2.279,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
       {
-        "id": "590addcf59ab",
-        "title": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)",
-        "summary": "Dwayne Cubbins / Digital Trends : X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon — X's long-form tool is now free to use, with a new editor on iPhone and Android up…",
+        "id": "f4ca9938cf9e",
+        "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+        "summary": "Rafe Rosner-Uddin / Financial Times : Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261225/p2",
+        "link": "https://www.techmeme.com/261225/p10",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-25T07:15:01Z",
-        "first_seen": "2026-12-25T08:14:21Z",
+        "published": "2026-12-25T15:35:01Z",
+        "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 3.532,
+        "score": 3.509,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "06ee7612a01b",
-        "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
-        "summary": "New York Times : How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling — For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. — Jensen Huang founded…",
+        "id": "141938ff046c",
+        "title": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+        "summary": "Helen Partz / Cointelegraph : Coinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals — Cointelegraph is committed to independent, transparent journalism.",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261225/p1",
+        "link": "https://www.techmeme.com/261225/p9",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-25T05:00:15Z",
-        "first_seen": "2026-12-25T08:14:21Z",
+        "published": "2026-12-25T14:35:00Z",
+        "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 3.383,
+        "score": 3.442,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "550a91402ad2",
-        "title": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
-        "summary": "Bloomberg : Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule — Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp.…",
+        "id": "062d3dd106ff",
+        "title": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
+        "summary": "Reuters : China threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship” — US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p27",
+        "link": "https://www.techmeme.com/261225/p8",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-25T03:50:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
+        "published": "2026-12-25T14:20:01Z",
+        "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 3.307,
+        "score": 3.426,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "5524920b9746",
-        "title": "A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines (Toby Sterling/Reuters)",
-        "summary": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of…",
+        "id": "ae31c1d15f5c",
+        "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+        "summary": "The Information : Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI…",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p16",
+        "link": "https://www.techmeme.com/261225/p7",
         "source": "Techmeme",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-24T12:05:06Z",
-        "first_seen": "2026-12-24T16:53:29Z",
+        "published": "2026-12-25T13:05:01Z",
+        "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 3.192,
-        "summary_source": "feed",
-        "related": [
-          {
-            "source": "Hacker News",
-            "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-            "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
-          }
-        ]
-      },
-      {
-        "id": "c1cb6172a583",
-        "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-        "summary": "Dominic Preston / The Verge : Filing: Meta staff discussed how AI answers could hurt sites used for training; one said “we're benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew the risk…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p26",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-25T01:20:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 3.152,
+        "score": 3.344,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "b26f2b7c628e",
-        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "id": "9881f7ac825c",
+        "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+        "summary": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261225/p6",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-25T11:50:00Z",
+        "first_seen": "2026-12-25T16:54:39Z",
+        "importance": null,
+        "score": 3.265,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "7086d706aa0a",
+        "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
+        "summary": "Reuters : Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261225/p5",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-25T11:20:03Z",
+        "first_seen": "2026-12-25T16:54:39Z",
+        "importance": null,
+        "score": 3.233,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "89dfa96e5bf1",
+        "title": "Found a backdoor on my NixOS laptop",
         "summary": "",
         "why_it_matters": "",
-        "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
         "source": "Hacker News",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-25T05:34:38Z",
-        "first_seen": "2026-12-25T08:14:21Z",
+        "published": "2026-12-25T14:59:10Z",
+        "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 3.04,
+        "score": 3.084,
         "summary_source": "none",
         "related": []
       },
       {
-        "id": "80893921fb4b",
-        "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
-        "summary": "Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings.",
+        "id": "c60cddbfb3be",
+        "title": "The Grug Brained Developer (2022)",
+        "summary": "",
         "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p25",
-        "source": "Techmeme",
+        "link": "https://grugbrain.dev/",
+        "source": "Hacker News",
         "type": "community",
         "sector": "Breaking",
-        "published": "2026-12-24T22:35:01Z",
-        "first_seen": "2026-12-25T08:14:21Z",
+        "published": "2026-12-25T13:35:44Z",
+        "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 2.989,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "34524c08c523",
-        "title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
-        "summary": "Greg Otto / CyberScoop : SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261224/p24",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-24T20:30:01Z",
-        "first_seen": "2026-12-24T22:15:43Z",
-        "importance": null,
-        "score": 2.872,
-        "summary_source": "feed",
+        "score": 3.002,
+        "summary_source": "none",
         "related": []
       }
     ]
   },
   "emerging": [
     {
-      "term": "training",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "813e3688a5e6",
-        "79f2d07f763e",
-        "4a5b91eb8fb2"
-      ],
-      "score": 6.46
-    },
-    {
-      "term": "alignment",
+      "term": "independent",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "cea318ade247",
-        "ac55af807de2",
-        "80893921fb4b"
+        "59666f353aef",
+        "c6e2dcd76b59",
+        "141938ff046c"
       ],
       "score": 5.83
     },
@@ -2088,17 +2071,6 @@
       "score": 4.77
     },
     {
-      "term": "engineering",
-      "sources": 4,
-      "sectors": 3,
-      "ids": [
-        "507bcbbac7cd",
-        "522d54fcb2be",
-        "31bcc0a14c38"
-      ],
-      "score": 4.67
-    },
-    {
       "term": "artificial intelligence",
       "sources": 3,
       "sectors": 3,
@@ -2106,6 +2078,27 @@
         "d533a35829db",
         "88ae1b93a18a",
         "2d187fcace9b"
+      ],
+      "score": 4.38
+    },
+    {
+      "term": "exposing",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "a194e6ab7b16",
+        "c4501f960f34",
+        "7086d706aa0a"
+      ],
+      "score": 4.38
+    },
+    {
+      "term": "exposing personal",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "a194e6ab7b16",
+        "7086d706aa0a"
       ],
       "score": 4.38
     }
@@ -2127,9 +2120,9 @@
         "sector": "AI",
         "source": "Import AI",
         "url": "https://importai.substack.com/feed",
-        "status": "error",
+        "status": "empty",
         "entries": 0,
-        "error": "HTTP 403"
+        "error": null
       },
       {
         "sector": "AI",
@@ -2224,15 +2217,15 @@
         "source": "Volts",
         "url": "https://www.volts.wtf/feed",
         "status": "ok",
-        "entries": 2,
+        "entries": 1,
         "error": null
       },
       {
         "sector": "Energy",
         "source": "Carbon Brief",
         "url": "https://www.carbonbrief.org/feed/",
-        "status": "ok",
-        "entries": 1,
+        "status": "empty",
+        "entries": 0,
         "error": null
       },
       {
@@ -2344,7 +2337,7 @@
         "source": "GitHub Blog",
         "url": "https://github.blog/feed/",
         "status": "ok",
-        "entries": 4,
+        "entries": 3,
         "error": null
       },
       {
@@ -2387,7 +2380,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 26,
+      "new_items": 13,
       "summarised": 0
     }
   },
