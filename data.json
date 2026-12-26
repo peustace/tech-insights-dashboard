@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-26T07:53:16Z",
-  "last_updated": "2026-12-26 07:53 UTC",
+  "generated_at": "2026-12-26T15:56:56Z",
+  "last_updated": "2026-12-26 15:56 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -10,86 +10,86 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "11 feed(s) returned no items; see Feed status at the bottom of the page."
+    "10 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
     {
-      "id": "f7df10335bf0",
-      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-      "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%.",
+      "id": "6bd219647fef",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
-      "source": "InfoQ",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer",
       "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-26T07:07:00Z",
-      "first_seen": "2026-12-26T07:53:16Z",
+      "sector": "CyberSecurity",
+      "published": "2026-12-26T15:32:34Z",
+      "first_seen": "2026-12-26T15:56:56Z",
       "importance": null,
-      "score": 3.941,
+      "score": 3.969,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "bb358803dc1e",
-      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
-      "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes.",
+      "id": "40c79719b8ba",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/",
-      "source": "InfoQ",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "source": "BleepingComputer",
       "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-26T05:09:00Z",
-      "first_seen": "2026-12-26T07:53:16Z",
+      "sector": "CyberSecurity",
+      "published": "2026-12-26T14:31:40Z",
+      "first_seen": "2026-12-26T15:56:56Z",
       "importance": null,
-      "score": 3.795,
+      "score": 3.892,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "98b58a07ca03",
-      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
-      "summary": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to…",
+      "id": "4457a035f6a4",
+      "title": "Meeting the Moment: Reclaiming Control of Your Data",
+      "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own.",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
-      "source": "CleanTechnica",
+      "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+      "source": "EFF Deeplinks",
       "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-26T03:46:00Z",
-      "first_seen": "2026-12-26T07:53:16Z",
+      "sector": "Policy",
+      "published": "2026-12-26T13:46:05Z",
+      "first_seen": "2026-12-26T15:56:56Z",
       "importance": null,
-      "score": 3.695,
+      "score": 3.836,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "f11ce93e6501",
-      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
-      "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to…",
+      "id": "d1fcb3f2bd12",
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but…",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-26T02:13:17Z",
-      "first_seen": "2026-12-26T07:53:16Z",
-      "importance": null,
-      "score": 3.587,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "a9742d5e037f",
-      "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
-      "summary": "Wall Street Journal : A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is…",
-      "why_it_matters": "",
-      "link": "https://www.techmeme.com/261226/p5",
+      "link": "https://www.techmeme.com/261226/p7",
       "source": "Techmeme",
       "type": "community",
       "sector": "Breaking",
-      "published": "2026-12-26T07:30:13Z",
-      "first_seen": "2026-12-26T07:53:16Z",
+      "published": "2026-12-26T15:55:00Z",
+      "first_seen": "2026-12-26T15:56:56Z",
       "importance": null,
-      "score": 3.573,
+      "score": 3.598,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "bb41a2178fa6",
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency.",
+      "why_it_matters": "",
+      "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+      "source": "InfoQ",
+      "type": "news",
+      "sector": "Developer Tools",
+      "published": "2026-12-26T10:00:00Z",
+      "first_seen": "2026-12-26T15:56:56Z",
+      "importance": null,
+      "score": 3.567,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.43,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.43,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.43,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.771,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.771,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.771,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.568,
+        "score": 0.486,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.568,
+        "score": 0.486,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-12-24T17:16:22Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.902,
+        "score": 1.628,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-12-24T12:05:53Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.721,
+        "score": 1.474,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-24T09:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.622,
+        "score": 1.389,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-23T23:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.338,
+        "score": 1.145,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-23T16:04:32Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.171,
+        "score": 1.002,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-23T15:13:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.152,
+        "score": 0.986,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-23T13:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.103,
+        "score": 0.945,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-12-23T08:01:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.003,
+        "score": 0.859,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.43,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.43,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.43,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.771,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.771,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.771,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-12-22T23:27:05Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.85,
+        "score": 0.728,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,44 @@
         "published": "2026-12-22T23:26:37Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.85,
+        "score": 0.728,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "6bd219647fef",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-26T15:32:34Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.969,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "40c79719b8ba",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-26T14:31:40Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.892,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "ebf5e87d84d9",
         "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
@@ -498,7 +530,7 @@
         "published": "2026-12-25T22:01:41Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 3.308,
+        "score": 2.833,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +546,7 @@
         "published": "2026-12-25T15:21:32Z",
         "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 2.91,
+        "score": 2.491,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +562,7 @@
         "published": "2026-12-24T20:35:45Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 2.027,
+        "score": 1.736,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +578,7 @@
         "published": "2026-12-24T14:00:43Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.786,
+        "score": 1.529,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +594,7 @@
         "published": "2026-12-24T13:02:50Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.753,
+        "score": 1.501,
         "summary_source": "feed",
         "related": []
       },
@@ -578,39 +610,7 @@
         "published": "2026-12-24T12:07:46Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.722,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "442e88cdbf14",
-        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-        "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-24T10:50:25Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 1.68,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "679cfd0416a6",
-        "title": "MongoDB warns of critical flaw enabling admin password resets",
-        "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-24T09:49:51Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 1.648,
+        "score": 1.475,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.757,
+        "score": 0.648,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.722,
+        "score": 0.619,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.077,
+        "score": 0.066,
         "summary_source": "feed",
         "related": []
       },
@@ -676,39 +676,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.073,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c77050bcc2e9",
-        "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
-        "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s",
-        "why_it_matters": "",
-        "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
-        "source": "SpaceNews",
-        "type": "news",
-        "sector": "Space",
-        "published": "2026-12-17T15:52:56Z",
-        "first_seen": "2026-12-17T16:07:57Z",
-        "importance": null,
-        "score": 0.073,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ead94f1280fe",
-        "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-        "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a",
-        "why_it_matters": "",
-        "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
-        "source": "SpaceNews",
-        "type": "news",
-        "sector": "Space",
-        "published": "2026-12-16T19:02:39Z",
-        "first_seen": "2026-12-16T19:41:56Z",
-        "importance": null,
-        "score": 0.049,
+        "score": 0.063,
         "summary_source": "feed",
         "related": []
       }
@@ -726,7 +694,7 @@
         "published": "2026-12-26T03:46:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.695,
+        "score": 3.164,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +710,7 @@
         "published": "2026-12-26T02:13:17Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.587,
+        "score": 3.071,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +726,7 @@
         "published": "2026-12-25T04:34:09Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.364,
+        "score": 2.024,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +742,7 @@
         "published": "2026-12-25T01:08:23Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.213,
+        "score": 1.895,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +758,7 @@
         "published": "2026-12-24T18:20:19Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.941,
+        "score": 1.662,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +774,7 @@
         "published": "2026-12-24T17:50:18Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.923,
+        "score": 1.646,
         "summary_source": "feed",
         "related": []
       },
@@ -822,7 +790,7 @@
         "published": "2026-12-24T16:31:37Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.875,
+        "score": 1.605,
         "summary_source": "feed",
         "related": []
       },
@@ -838,7 +806,7 @@
         "published": "2026-12-24T03:05:38Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.447,
+        "score": 1.239,
         "summary_source": "feed",
         "related": []
       }
@@ -856,7 +824,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.565,
+        "score": 1.34,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +840,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.56,
+        "score": 1.335,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +856,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 1.535,
+        "score": 1.314,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +872,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.146,
+        "score": 0.982,
         "summary_source": "feed",
         "related": []
       },
@@ -920,7 +888,7 @@
         "published": "2026-12-23T13:38:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.117,
+        "score": 0.956,
         "summary_source": "feed",
         "related": []
       },
@@ -936,7 +904,7 @@
         "published": "2026-12-23T13:19:16Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.11,
+        "score": 0.951,
         "summary_source": "feed",
         "related": []
       },
@@ -952,7 +920,7 @@
         "published": "2026-12-23T13:06:17Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.106,
+        "score": 0.947,
         "summary_source": "feed",
         "related": []
       },
@@ -968,7 +936,7 @@
         "published": "2026-12-22T15:05:21Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.724,
+        "score": 0.62,
         "summary_source": "feed",
         "related": []
       }
@@ -986,7 +954,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.158,
+        "score": 0.991,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +970,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.133,
+        "score": 0.97,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,7 +986,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.024,
+        "score": 0.877,
         "summary_source": "feed",
         "related": []
       },
@@ -1034,7 +1002,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.744,
+        "score": 0.637,
         "summary_source": "feed",
         "related": []
       },
@@ -1050,7 +1018,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.742,
+        "score": 0.635,
         "summary_source": "feed",
         "related": []
       },
@@ -1066,7 +1034,7 @@
         "published": "2026-12-22T10:34:17Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.663,
+        "score": 0.568,
         "summary_source": "feed",
         "related": []
       },
@@ -1082,23 +1050,7 @@
         "published": "2026-12-21T20:31:10Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.506,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f0dea9a0044e",
-        "title": "Senate passes healthcare package in Congress’ final hours",
-        "summary": "The package, which includes a grab bag of price transparency, pharmacy benefit manager, Medicare Advantage, doctor pay and biosimilar reforms, heads to President Donald Trump’s desk for his signature.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/senate-passes-healthcare-package-in-congress-final-hours/886416/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-21T15:02:00Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 0.455,
+        "score": 0.433,
         "summary_source": "feed",
         "related": []
       }
@@ -1116,7 +1068,7 @@
         "published": "2026-12-24T19:00:00Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.966,
+        "score": 1.683,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1084,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.637,
+        "score": 1.402,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1100,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.637,
+        "score": 1.402,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1116,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.637,
+        "score": 1.402,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1132,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.239,
+        "score": 1.061,
         "summary_source": "feed",
         "related": []
       },
@@ -1196,7 +1148,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.239,
+        "score": 1.061,
         "summary_source": "feed",
         "related": []
       },
@@ -1212,7 +1164,7 @@
         "published": "2026-12-23T15:28:21Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.157,
+        "score": 0.991,
         "summary_source": "feed",
         "related": []
       },
@@ -1228,7 +1180,7 @@
         "published": "2026-12-23T14:43:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.141,
+        "score": 0.977,
         "summary_source": "feed",
         "related": []
       }
@@ -1246,7 +1198,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.02,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1214,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.02,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1230,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.136,
+        "score": 0.972,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1246,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.125,
+        "score": 0.963,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1262,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.89,
+        "score": 0.762,
         "summary_source": "feed",
         "related": []
       },
@@ -1326,7 +1278,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       },
@@ -1342,7 +1294,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       },
@@ -1358,7 +1310,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       }
@@ -1376,7 +1328,7 @@
         "published": "2026-12-25T17:00:02Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 3.003,
+        "score": 2.571,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1344,7 @@
         "published": "2026-12-24T14:00:03Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.786,
+        "score": 1.529,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1360,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.02,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1376,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.02,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,7 +1392,7 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.147,
+        "score": 0.982,
         "summary_source": "feed",
         "related": []
       },
@@ -1456,7 +1408,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       },
@@ -1472,7 +1424,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.643,
         "summary_source": "feed",
         "related": []
       },
@@ -1488,12 +1440,28 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.473,
+        "score": 0.405,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Policy": [
+      {
+        "id": "4457a035f6a4",
+        "title": "Meeting the Moment: Reclaiming Control of Your Data",
+        "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own.",
+        "why_it_matters": "",
+        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+        "source": "EFF Deeplinks",
+        "type": "news",
+        "sector": "Policy",
+        "published": "2026-12-26T13:46:05Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.836,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "202bfc0d4fd9",
         "title": "Meeting the Moment: A Global Fight for a Free Internet",
@@ -1506,7 +1474,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 3.005,
+        "score": 2.573,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1490,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.902,
+        "score": 1.628,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1506,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 1.211,
+        "score": 1.037,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,7 +1522,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.174,
+        "score": 1.005,
         "summary_source": "feed",
         "related": []
       },
@@ -1570,7 +1538,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.828,
+        "score": 0.709,
         "summary_source": "feed",
         "related": []
       },
@@ -1586,7 +1554,7 @@
         "published": "2026-12-22T21:32:12Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.819,
+        "score": 0.702,
         "summary_source": "feed",
         "related": []
       },
@@ -1602,23 +1570,7 @@
         "published": "2026-12-22T08:06:07Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.633,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "40434c451b22",
-        "title": "Victory! New York Governor Vetoes Threat to the Open Web",
-        "summary": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-21T18:54:10Z",
-        "first_seen": "2026-12-21T19:34:49Z",
-        "importance": null,
-        "score": 0.491,
+        "score": 0.542,
         "summary_source": "feed",
         "related": []
       }
@@ -1636,7 +1588,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 1.083,
+        "score": 0.927,
         "summary_source": "feed",
         "related": []
       },
@@ -1652,7 +1604,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.682,
+        "score": 0.584,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1620,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.518,
+        "score": 0.443,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1636,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.43,
+        "score": 0.368,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,7 +1652,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.293,
+        "score": 0.251,
         "summary_source": "feed",
         "related": []
       },
@@ -1716,7 +1668,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.135,
+        "score": 0.115,
         "summary_source": "feed",
         "related": []
       },
@@ -1732,7 +1684,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.131,
+        "score": 0.113,
         "summary_source": "feed",
         "related": []
       },
@@ -1748,12 +1700,28 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.127,
+        "score": 0.109,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "bb41a2178fa6",
+        "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+        "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-26T10:00:00Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.567,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "f7df10335bf0",
         "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
@@ -1766,7 +1734,7 @@
         "published": "2026-12-26T07:07:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.941,
+        "score": 3.374,
         "summary_source": "feed",
         "related": []
       },
@@ -1782,7 +1750,7 @@
         "published": "2026-12-26T05:09:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.795,
+        "score": 3.249,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1766,7 @@
         "published": "2026-12-25T15:00:00Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 2.89,
+        "score": 2.474,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,7 +1782,7 @@
         "published": "2026-12-25T11:00:00Z",
         "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 2.675,
+        "score": 2.291,
         "summary_source": "feed",
         "related": []
       },
@@ -1830,7 +1798,7 @@
         "published": "2026-12-25T07:09:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.484,
+        "score": 2.127,
         "summary_source": "feed",
         "related": []
       },
@@ -1846,7 +1814,7 @@
         "published": "2026-12-25T06:06:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.435,
+        "score": 2.085,
         "summary_source": "feed",
         "related": []
       },
@@ -1862,28 +1830,44 @@
         "published": "2026-12-25T05:40:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 2.414,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3760f4d1e55d",
-        "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
-        "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-24T21:00:00Z",
-        "first_seen": "2026-12-24T22:15:43Z",
-        "importance": null,
-        "score": 2.043,
+        "score": 2.067,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "d1fcb3f2bd12",
+        "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+        "summary": "Ian Sample / The Guardian : Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261226/p7",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-26T15:55:00Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.598,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "3eb908ebad4a",
+        "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+        "summary": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261226/p6",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-26T12:30:16Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.369,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "a9742d5e037f",
         "title": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
@@ -1896,8 +1880,40 @@
         "published": "2026-12-26T07:30:13Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.573,
+        "score": 3.06,
         "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "6e3d366207ed",
+        "title": "Simpler, Faster, Alternative to Nix",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://namios.dev/",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-26T13:08:10Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.031,
+        "summary_source": "none",
+        "related": []
+      },
+      {
+        "id": "2c322e611d3d",
+        "title": "Lost our home in Georgia to eminent domain for a data center",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-26T13:05:59Z",
+        "first_seen": "2026-12-26T15:56:56Z",
+        "importance": null,
+        "score": 3.029,
+        "summary_source": "none",
         "related": []
       },
       {
@@ -1912,7 +1928,7 @@
         "published": "2026-12-26T06:55:01Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.533,
+        "score": 3.025,
         "summary_source": "feed",
         "related": []
       },
@@ -1928,7 +1944,7 @@
         "published": "2026-12-26T06:40:01Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.516,
+        "score": 3.011,
         "summary_source": "feed",
         "related": []
       },
@@ -1944,71 +1960,7 @@
         "published": "2026-12-26T06:05:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 3.477,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "766b60aa775c",
-        "title": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
-        "summary": "Rafe Rosner-Uddin / Financial Times : Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites — Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261226/p1",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-26T05:55:01Z",
-        "first_seen": "2026-12-26T07:53:16Z",
-        "importance": null,
-        "score": 3.466,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "0c2ae16b2f8a",
-        "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
-        "summary": "Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261225/p16",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-26T02:50:01Z",
-        "first_seen": "2026-12-26T07:53:16Z",
-        "importance": null,
-        "score": 3.266,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "560b4f273b97",
-        "title": "New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion (Noah Smith/Noahpinion)",
-        "summary": "Noah Smith / Noahpinion : New US chip export controls could delay Xi Jinping's strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion — You rarely see Congress pass anything unanimously.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261225/p13",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-25T21:05:01Z",
-        "first_seen": "2026-12-25T22:14:33Z",
-        "importance": null,
-        "score": 2.924,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d0fbdffdb22c",
-        "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 (Lawrence Abrams/BleepingComputer)",
-        "summary": "Lawrence Abrams / BleepingComputer : Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 — Google security researchers discovered a backdoor planted a year ago in Debian's…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261225/p12",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-25T19:10:01Z",
-        "first_seen": "2026-12-25T22:14:33Z",
-        "importance": null,
-        "score": 2.818,
+        "score": 2.977,
         "summary_source": "feed",
         "related": []
       }
@@ -2027,26 +1979,15 @@
       "score": 6.0
     },
     {
-      "term": "local",
-      "sources": 4,
-      "sectors": 4,
+      "term": "initial",
+      "sources": 3,
+      "sectors": 3,
       "ids": [
-        "09ed2026ca37",
-        "3ab85e8a865e",
-        "b913e7c8576f"
+        "485e733fe812",
+        "3e2b585a2bf6",
+        "d1fcb3f2bd12"
       ],
-      "score": 5.25
-    },
-    {
-      "term": "training",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "813e3688a5e6",
-        "79f2d07f763e",
-        "4a5b91eb8fb2"
-      ],
-      "score": 4.94
+      "score": 4.38
     },
     {
       "term": "japan",
@@ -2060,24 +2001,13 @@
       "score": 4.38
     },
     {
-      "term": "finds",
+      "term": "humans",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "69e76e1214cc",
-        "ac37e59dfe07",
-        "d0fbdffdb22c"
-      ],
-      "score": 4.04
-    },
-    {
-      "term": "linux",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "09ed2026ca37",
-        "69e76e1214cc",
-        "d0fbdffdb22c"
+        "4e7661852ce3",
+        "f7df10335bf0",
+        "3eb908ebad4a"
       ],
       "score": 4.04
     },
@@ -2102,6 +2032,27 @@
         "50a4e10cd455"
       ],
       "score": 4.04
+    },
+    {
+      "term": "medical advice",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "c4501f960f34",
+        "d1fcb3f2bd12"
+      ],
+      "score": 3.89
+    },
+    {
+      "term": "artificial intelligence",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "d533a35829db",
+        "88ae1b93a18a",
+        "2d187fcace9b"
+      ],
+      "score": 3.86
     }
   ],
   "stock_watch": [],
@@ -2369,9 +2320,9 @@
         "sector": "Breaking",
         "source": "Hacker News",
         "url": "https://hnrss.org/frontpage?points=150",
-        "status": "error",
-        "entries": 0,
-        "error": "<urlopen error timed out>"
+        "status": "ok",
+        "entries": 6,
+        "error": null
       }
     ],
     "ai": {
@@ -2381,7 +2332,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 10,
+      "new_items": 12,
       "summarised": 0
     }
   }
