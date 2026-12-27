@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-27T07:53:39Z",
-  "last_updated": "2026-12-27 07:53 UTC",
+  "generated_at": "2026-12-27T16:42:09Z",
+  "last_updated": "2026-12-27 16:42 UTC",
   "is_sunday_edition": true,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,82 @@
   ],
   "top_stories": [
     {
-      "id": "59d2b38398ea",
-      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
-      "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work.",
+      "id": "94aa502e0941",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/claude-local-machine/",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-12-27T16:40:59Z",
+      "first_seen": "2026-12-27T16:42:09Z",
+      "importance": null,
+      "score": 3.998,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "81e66a74fda2",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-12-27T15:37:46Z",
+      "first_seen": "2026-12-27T16:42:09Z",
+      "importance": null,
+      "score": 3.918,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "2ca3aa3b3b3d",
+      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data.",
+      "why_it_matters": "",
+      "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "source": "EFF Deeplinks",
+      "type": "news",
+      "sector": "Policy",
+      "published": "2026-12-27T11:48:05Z",
+      "first_seen": "2026-12-27T16:42:09Z",
+      "importance": null,
+      "score": 3.64,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "7e189d3bb5b5",
+      "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup.",
+      "why_it_matters": "",
+      "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/",
       "source": "InfoQ",
       "type": "news",
       "sector": "Developer Tools",
-      "published": "2026-12-27T06:06:00Z",
-      "first_seen": "2026-12-27T07:53:39Z",
+      "published": "2026-12-27T11:18:00Z",
+      "first_seen": "2026-12-27T16:42:09Z",
       "importance": null,
-      "score": 3.864,
+      "score": 3.605,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "d53fbef0ef4b",
-      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
-      "summary": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters.",
+      "id": "a0ed165deb8d",
+      "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+      "summary": "Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy — Preventing the use of Gemini for breaking widely used cryptographic schemes — Modern cryptography…",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-27T04:48:11Z",
-      "first_seen": "2026-12-27T07:53:39Z",
-      "importance": null,
-      "score": 3.769,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "4107854af63a",
-      "title": "XPENG YoYo Offers Business Class Robotaxi Service",
-      "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2026-12-27T04:11:45Z",
-      "first_seen": "2026-12-27T07:53:39Z",
-      "importance": null,
-      "score": 3.725,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "d4d4f1ad411e",
-      "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
-      "summary": "Dylan Freedman / New York Times : A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release — Puzzle games created by A.I. researcher François Chollet, collectively called…",
-      "why_it_matters": "",
-      "link": "https://www.techmeme.com/261227/p6",
+      "link": "https://www.techmeme.com/261227/p9",
       "source": "Techmeme",
       "type": "community",
       "sector": "Breaking",
-      "published": "2026-12-27T07:01:41Z",
-      "first_seen": "2026-12-27T07:53:39Z",
+      "published": "2026-12-27T16:15:01Z",
+      "first_seen": "2026-12-27T16:42:09Z",
       "importance": null,
-      "score": 3.54,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "7f58cd21b624",
-      "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
-      "summary": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training.",
-      "why_it_matters": "",
-      "link": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
-      "source": "Quantum Computing Report",
-      "type": "news",
-      "sector": "Quantum",
-      "published": "2026-12-27T01:16:24Z",
-      "first_seen": "2026-12-27T07:53:39Z",
-      "importance": null,
-      "score": 3.521,
+      "score": 3.569,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.567,
+        "score": 0.479,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.567,
+        "score": 0.479,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.567,
+        "score": 0.479,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.357,
+        "score": 0.302,
         "summary_source": "feed",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.357,
+        "score": 0.302,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2026-12-24T17:16:22Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.198,
+        "score": 1.011,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2026-12-24T12:05:53Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.084,
+        "score": 0.915,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-24T09:00:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.022,
+        "score": 0.862,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-23T23:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.843,
+        "score": 0.711,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-23T16:04:32Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.737,
+        "score": 0.622,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-23T15:13:55Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.726,
+        "score": 0.612,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-23T13:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.695,
+        "score": 0.587,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-12-23T08:01:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.632,
+        "score": 0.533,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-27T01:16:24Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.521,
+        "score": 2.972,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-27T01:03:31Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.507,
+        "score": 2.96,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-27T00:16:22Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 3.454,
+        "score": 2.915,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-26T23:53:06Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 3.428,
+        "score": 2.894,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.901,
+        "score": 0.76,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,44 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.567,
+        "score": 0.479,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "94aa502e0941",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-27T16:40:59Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.998,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "81e66a74fda2",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-27T15:37:46Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.918,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "87da4f05af5f",
         "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -498,7 +530,7 @@
         "published": "2026-12-26T16:49:38Z",
         "first_seen": "2026-12-26T21:07:47Z",
         "importance": null,
-        "score": 2.993,
+        "score": 2.526,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +546,7 @@
         "published": "2026-12-26T15:32:34Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 2.92,
+        "score": 2.464,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +562,7 @@
         "published": "2026-12-26T14:31:40Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 2.863,
+        "score": 2.417,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +578,7 @@
         "published": "2026-12-25T22:01:41Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 2.084,
+        "score": 1.759,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +594,7 @@
         "published": "2026-12-25T15:21:32Z",
         "first_seen": "2026-12-25T16:54:39Z",
         "importance": null,
-        "score": 1.833,
+        "score": 1.547,
         "summary_source": "feed",
         "related": []
       },
@@ -578,39 +610,7 @@
         "published": "2026-12-24T20:35:45Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.277,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "a194e6ab7b16",
-        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-24T14:00:43Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 1.125,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5703188a677c",
-        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-24T13:02:50Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 1.104,
+        "score": 1.078,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.477,
+        "score": 0.402,
         "summary_source": "feed",
         "related": []
       },
@@ -644,7 +644,7 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.455,
+        "score": 0.384,
         "summary_source": "feed",
         "related": []
       },
@@ -660,7 +660,7 @@
         "published": "2026-12-17T18:31:12Z",
         "first_seen": "2026-12-17T21:33:35Z",
         "importance": null,
-        "score": 0.048,
+        "score": 0.041,
         "summary_source": "feed",
         "related": []
       },
@@ -676,7 +676,7 @@
         "published": "2026-12-17T16:00:00Z",
         "first_seen": "2026-12-17T16:07:57Z",
         "importance": null,
-        "score": 0.046,
+        "score": 0.039,
         "summary_source": "feed",
         "related": []
       }
@@ -694,7 +694,7 @@
         "published": "2026-12-27T04:48:11Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.769,
+        "score": 3.181,
         "summary_source": "feed",
         "related": []
       },
@@ -710,7 +710,7 @@
         "published": "2026-12-27T04:11:45Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.725,
+        "score": 3.144,
         "summary_source": "feed",
         "related": []
       },
@@ -726,7 +726,7 @@
         "published": "2026-12-27T04:10:46Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.724,
+        "score": 3.143,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +742,7 @@
         "published": "2026-12-27T03:24:14Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.669,
+        "score": 3.096,
         "summary_source": "feed",
         "related": []
       },
@@ -758,7 +758,7 @@
         "published": "2026-12-26T22:39:09Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 3.348,
+        "score": 2.826,
         "summary_source": "feed",
         "related": []
       },
@@ -774,7 +774,7 @@
         "published": "2026-12-26T19:20:01Z",
         "first_seen": "2026-12-26T21:07:47Z",
         "importance": null,
-        "score": 3.141,
+        "score": 2.651,
         "summary_source": "feed",
         "related": []
       },
@@ -790,7 +790,7 @@
         "published": "2026-12-26T17:32:28Z",
         "first_seen": "2026-12-26T21:07:47Z",
         "importance": null,
-        "score": 3.034,
+        "score": 2.561,
         "summary_source": "feed",
         "related": []
       },
@@ -806,7 +806,7 @@
         "published": "2026-12-26T03:46:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 2.327,
+        "score": 1.964,
         "summary_source": "feed",
         "related": []
       }
@@ -824,7 +824,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.986,
+        "score": 0.832,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +840,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.982,
+        "score": 0.829,
         "summary_source": "feed",
         "related": []
       },
@@ -856,7 +856,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.967,
+        "score": 0.816,
         "summary_source": "feed",
         "related": []
       },
@@ -872,7 +872,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.722,
+        "score": 0.609,
         "summary_source": "feed",
         "related": []
       },
@@ -888,7 +888,7 @@
         "published": "2026-12-23T13:38:05Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.704,
+        "score": 0.594,
         "summary_source": "feed",
         "related": []
       },
@@ -904,7 +904,7 @@
         "published": "2026-12-23T13:19:16Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.699,
+        "score": 0.59,
         "summary_source": "feed",
         "related": []
       },
@@ -920,23 +920,23 @@
         "published": "2026-12-23T13:06:17Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.696,
+        "score": 0.588,
         "summary_source": "feed",
         "related": []
       },
       {
-        "id": "75defb96eefe",
-        "title": "Global BESS deployments: down 5% in November, but up 41% year-to-date",
-        "summary": "Just over 19GWh of grid-scale BESS came online globally in November, 5% lower than the same period last year, but the figure for January-November is up 41%.",
+        "id": "dd4c949eeb22",
+        "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+        "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The",
         "why_it_matters": "",
-        "link": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
-        "source": "Energy-Storage.news",
+        "link": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+        "source": "Carbon Brief",
         "type": "news",
         "sector": "Energy",
-        "published": "2026-12-22T15:05:21Z",
-        "first_seen": "2026-12-22T20:03:52Z",
+        "published": "2026-12-18T12:10:52Z",
+        "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.456,
+        "score": 0.057,
         "summary_source": "feed",
         "related": []
       }
@@ -954,7 +954,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.729,
+        "score": 0.616,
         "summary_source": "feed",
         "related": []
       },
@@ -970,7 +970,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.714,
+        "score": 0.602,
         "summary_source": "feed",
         "related": []
       },
@@ -986,7 +986,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.645,
+        "score": 0.544,
         "summary_source": "feed",
         "related": []
       },
@@ -1002,7 +1002,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.469,
+        "score": 0.395,
         "summary_source": "feed",
         "related": []
       },
@@ -1018,39 +1018,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.467,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7f17b9a8dea6",
-        "title": "Boston Scientific wins conditional EU approval for Penumbra buy",
-        "summary": "The European Commission approved the $14.5 billion takeover on the condition that Boston Scientific divest its entire global peripheral vascular embolization coil business.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/boston-scientific-wins-conditional-eu-approval-for-penumbra-buy/886539/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-22T10:34:17Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 0.418,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f0f3576ace1a",
-        "title": "Insulet crowns new medical chief as competitors close in",
-        "summary": "Dr. David Kendall joined the company on Monday, following the departure of longtime chief medical officer Dr.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/insulet-crowns-new-medical-chief-as-competitors-close-in/886504/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-21T20:31:10Z",
-        "first_seen": "2026-12-22T02:55:47Z",
-        "importance": null,
-        "score": 0.319,
+        "score": 0.394,
         "summary_source": "feed",
         "related": []
       }
@@ -1068,7 +1036,7 @@
         "published": "2026-12-24T19:00:00Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.238,
+        "score": 1.045,
         "summary_source": "feed",
         "related": []
       },
@@ -1084,7 +1052,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.031,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1100,7 +1068,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.031,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1116,7 +1084,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.031,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1132,7 +1100,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.78,
+        "score": 0.658,
         "summary_source": "feed",
         "related": []
       },
@@ -1148,7 +1116,7 @@
         "published": "2026-12-23T19:00:00Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.78,
+        "score": 0.658,
         "summary_source": "feed",
         "related": []
       },
@@ -1164,7 +1132,7 @@
         "published": "2026-12-23T15:28:21Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.729,
+        "score": 0.615,
         "summary_source": "feed",
         "related": []
       },
@@ -1180,7 +1148,7 @@
         "published": "2026-12-23T14:43:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.719,
+        "score": 0.606,
         "summary_source": "feed",
         "related": []
       }
@@ -1198,7 +1166,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1214,7 +1182,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1230,7 +1198,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.715,
+        "score": 0.604,
         "summary_source": "feed",
         "related": []
       },
@@ -1246,7 +1214,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.709,
+        "score": 0.598,
         "summary_source": "feed",
         "related": []
       },
@@ -1262,7 +1230,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.561,
+        "score": 0.473,
         "summary_source": "feed",
         "related": []
       },
@@ -1278,7 +1246,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.473,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1294,7 +1262,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.473,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1310,7 +1278,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.473,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       }
@@ -1328,7 +1296,7 @@
         "published": "2026-12-25T17:00:02Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.597,
         "summary_source": "feed",
         "related": []
       },
@@ -1344,7 +1312,7 @@
         "published": "2026-12-24T14:00:03Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 1.125,
+        "score": 0.949,
         "summary_source": "feed",
         "related": []
       },
@@ -1360,7 +1328,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1376,7 +1344,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.751,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1392,7 +1360,7 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.722,
+        "score": 0.61,
         "summary_source": "feed",
         "related": []
       },
@@ -1408,7 +1376,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.473,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1424,7 +1392,7 @@
         "published": "2026-12-24T05:00:00Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.473,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1440,12 +1408,28 @@
         "published": "2026-12-23T05:00:00Z",
         "first_seen": "2026-12-23T07:57:27Z",
         "importance": null,
-        "score": 0.298,
+        "score": 0.251,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Policy": [
+      {
+        "id": "2ca3aa3b3b3d",
+        "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+        "summary": "We live in a world where corporations and the government are constantly collecting information about us and developing new ways to extract even more of our data.",
+        "why_it_matters": "",
+        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+        "source": "EFF Deeplinks",
+        "type": "news",
+        "sector": "Policy",
+        "published": "2026-12-27T11:48:05Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.64,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "4457a035f6a4",
         "title": "Meeting the Moment: Reclaiming Control of Your Data",
@@ -1458,7 +1442,7 @@
         "published": "2026-12-26T13:46:05Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 2.822,
+        "score": 2.381,
         "summary_source": "feed",
         "related": []
       },
@@ -1474,7 +1458,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 1.893,
+        "score": 1.598,
         "summary_source": "feed",
         "related": []
       },
@@ -1490,7 +1474,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 1.198,
+        "score": 1.011,
         "summary_source": "feed",
         "related": []
       },
@@ -1506,7 +1490,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.763,
+        "score": 0.644,
         "summary_source": "feed",
         "related": []
       },
@@ -1522,7 +1506,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.739,
+        "score": 0.624,
         "summary_source": "feed",
         "related": []
       },
@@ -1538,7 +1522,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.521,
+        "score": 0.44,
         "summary_source": "feed",
         "related": []
       },
@@ -1554,23 +1538,7 @@
         "published": "2026-12-22T21:32:12Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.516,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ad7b0dd601e7",
-        "title": "In This Challenge, We All Win",
-        "summary": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-22T08:06:07Z",
-        "first_seen": "2026-12-22T13:01:58Z",
-        "importance": null,
-        "score": 0.398,
+        "score": 0.436,
         "summary_source": "feed",
         "related": []
       }
@@ -1588,7 +1556,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.682,
+        "score": 0.576,
         "summary_source": "feed",
         "related": []
       },
@@ -1604,7 +1572,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.43,
+        "score": 0.363,
         "summary_source": "feed",
         "related": []
       },
@@ -1620,7 +1588,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.326,
+        "score": 0.275,
         "summary_source": "feed",
         "related": []
       },
@@ -1636,7 +1604,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.271,
+        "score": 0.228,
         "summary_source": "feed",
         "related": []
       },
@@ -1652,7 +1620,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.185,
+        "score": 0.156,
         "summary_source": "feed",
         "related": []
       },
@@ -1668,7 +1636,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.085,
+        "score": 0.072,
         "summary_source": "feed",
         "related": []
       },
@@ -1684,7 +1652,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.083,
+        "score": 0.07,
         "summary_source": "feed",
         "related": []
       },
@@ -1700,12 +1668,28 @@
         "published": "2026-12-18T20:53:14Z",
         "first_seen": "2026-12-18T21:21:06Z",
         "importance": null,
-        "score": 0.08,
+        "score": 0.068,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "7e189d3bb5b5",
+        "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+        "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-27T11:18:00Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.605,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "59d2b38398ea",
         "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
@@ -1718,7 +1702,7 @@
         "published": "2026-12-27T06:06:00Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.864,
+        "score": 3.261,
         "summary_source": "feed",
         "related": []
       },
@@ -1734,7 +1718,7 @@
         "published": "2026-12-27T00:40:00Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 3.48,
+        "score": 2.937,
         "summary_source": "feed",
         "related": []
       },
@@ -1750,7 +1734,7 @@
         "published": "2026-12-26T20:19:00Z",
         "first_seen": "2026-12-26T21:07:47Z",
         "importance": null,
-        "score": 3.201,
+        "score": 2.701,
         "summary_source": "feed",
         "related": []
       },
@@ -1766,7 +1750,7 @@
         "published": "2026-12-26T10:00:00Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 2.624,
+        "score": 2.215,
         "summary_source": "feed",
         "related": []
       },
@@ -1782,7 +1766,7 @@
         "published": "2026-12-26T07:07:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 2.482,
+        "score": 2.095,
         "summary_source": "feed",
         "related": []
       },
@@ -1798,7 +1782,7 @@
         "published": "2026-12-26T05:09:00Z",
         "first_seen": "2026-12-26T07:53:16Z",
         "importance": null,
-        "score": 2.39,
+        "score": 2.017,
         "summary_source": "feed",
         "related": []
       },
@@ -1814,28 +1798,60 @@
         "published": "2026-12-25T15:00:00Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 1.82,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "47efb4b394fe",
-        "title": "Presentation: All Tech Debt is NOT Created Equal",
-        "summary": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-25T11:00:00Z",
-        "first_seen": "2026-12-25T16:54:39Z",
-        "importance": null,
-        "score": 1.685,
+        "score": 1.536,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "a0ed165deb8d",
+        "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind)",
+        "summary": "Google DeepMind : Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy — Preventing the use of Gemini for breaking widely used cryptographic schemes — Modern cryptography…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261227/p9",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-27T16:15:01Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.569,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "45312bc8089b",
+        "title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times)",
+        "summary": "Humza Jilani / New York Times : Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions — The war is forcing the United Arab Emirates and others to defend their emerging A.I.…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261227/p8",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-27T13:00:13Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.353,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "bfcbc0c1b3fe",
+        "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times)",
+        "summary": "Tabby Kinder / Financial Times : Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX — Financial institutions are under particularly intense fire amid soaring corporate…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261227/p7",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-27T10:01:03Z",
+        "first_seen": "2026-12-27T16:42:09Z",
+        "importance": null,
+        "score": 3.165,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "d4d4f1ad411e",
         "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times)",
@@ -1848,7 +1864,7 @@
         "published": "2026-12-27T07:01:41Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.54,
+        "score": 2.988,
         "summary_source": "feed",
         "related": []
       },
@@ -1864,7 +1880,7 @@
         "published": "2026-12-27T06:30:45Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.505,
+        "score": 2.959,
         "summary_source": "feed",
         "related": []
       },
@@ -1880,7 +1896,7 @@
         "published": "2026-12-27T06:25:00Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.499,
+        "score": 2.953,
         "summary_source": "feed",
         "related": []
       },
@@ -1896,7 +1912,7 @@
         "published": "2026-12-27T06:20:01Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.493,
+        "score": 2.948,
         "summary_source": "feed",
         "related": []
       },
@@ -1912,55 +1928,7 @@
         "published": "2026-12-27T06:15:44Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 3.489,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "742e51045bc3",
-        "title": "SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies (Bloomberg)",
-        "summary": "Bloomberg : SK Hynix says it has started mass-producing an eight-layer, 32GB version of HBM4E, its next-gen HBM, ahead of schedule, as competition with Samsung intensifies — SK Hynix Inc. has started mass-producing its next generation of high-bandwidth memory ahead of schedule…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261227/p1",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-27T05:50:01Z",
-        "first_seen": "2026-12-27T07:53:39Z",
-        "importance": null,
-        "score": 3.46,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "23eae5a97a85",
-        "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
-        "summary": "Steven Troughton-Smith / High Caffeine Content : AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally over the holiday season I tend to take some time out…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261226/p9",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-26T20:10:03Z",
-        "first_seen": "2026-12-26T21:07:47Z",
-        "importance": null,
-        "score": 2.872,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7db61241bfd2",
-        "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
-        "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261226/p8",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-26T18:01:17Z",
-        "first_seen": "2026-12-26T21:07:47Z",
-        "importance": null,
-        "score": 2.756,
+        "score": 2.944,
         "summary_source": "feed",
         "related": []
       }
@@ -1968,13 +1936,13 @@
   },
   "emerging": [
     {
-      "term": "take",
+      "term": "live",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "87da4f05af5f",
-        "4107854af63a",
-        "4e7661852ce3"
+        "507bcbbac7cd",
+        "af9a902f3784",
+        "7f32a9c44527"
       ],
       "score": 4.94
     },
@@ -1990,13 +1958,13 @@
       "score": 4.67
     },
     {
-      "term": "generation",
+      "term": "communications",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "162f6af2fb02",
-        "d53fbef0ef4b",
-        "742e51045bc3"
+        "81e66a74fda2",
+        "af9a902f3784",
+        "24c172ff659b"
       ],
       "score": 4.38
     },
@@ -2023,17 +1991,6 @@
       "score": 4.04
     },
     {
-      "term": "japan",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "a194e6ab7b16",
-        "98b58a07ca03",
-        "a69d769a7ae9"
-      ],
-      "score": 3.75
-    },
-    {
       "term": "rate",
       "sources": 3,
       "sectors": 3,
@@ -2045,13 +2002,24 @@
       "score": 3.75
     },
     {
-      "term": "ahead",
+      "term": "widely",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "9b2d9db67ed5",
-        "4107854af63a",
-        "742e51045bc3"
+        "3de4d49471a7",
+        "4a5b91eb8fb2",
+        "a0ed165deb8d"
+      ],
+      "score": 3.75
+    },
+    {
+      "term": "finds",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "69e76e1214cc",
+        "ac37e59dfe07",
+        "fa431cfbaedc"
       ],
       "score": 3.5
     }
@@ -2274,7 +2242,7 @@
         "source": "TechCrunch Venture",
         "url": "https://techcrunch.com/category/venture/feed/",
         "status": "ok",
-        "entries": 2,
+        "entries": 1,
         "error": null
       },
       {
@@ -2333,7 +2301,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 17,
+      "new_items": 12,
       "summarised": 0
     }
   }
