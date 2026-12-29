@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-28T20:25:34Z",
-  "last_updated": "2026-12-28 20:25 UTC",
+  "generated_at": "2026-12-29T04:02:58Z",
+  "last_updated": "2026-12-29 04:02 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -10,86 +10,86 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "11 feed(s) returned no items; see Feed status at the bottom of the page."
+    "14 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
     {
-      "id": "f9f63769da23",
-      "title": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
-      "summary": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million).",
+      "id": "4fc2b6331aac",
+      "title": "BYD Wants To Enter The USA",
+      "summary": "60 Minutes did an episode on BYD the other day, and as I was looking at the short video preview the other day, I thought, “But why is 60 Minutes doing an episode on BYD, a company that can’t sell its electric cars in the USA?” That was what I ... [continued]",
       "why_it_matters": "",
-      "link": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
-      "source": "Quantum Computing Report",
+      "link": "https://cleantechnica.com/2026/12/28/byd-wants-to-enter-the-usa/",
+      "source": "CleanTechnica",
       "type": "news",
-      "sector": "Quantum",
-      "published": "2026-12-28T20:18:38Z",
-      "first_seen": "2026-12-28T20:25:34Z",
+      "sector": "Renewables",
+      "published": "2026-12-29T03:00:35Z",
+      "first_seen": "2026-12-29T04:02:58Z",
       "importance": null,
-      "score": 3.991,
+      "score": 3.921,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "5fdb0741b345",
-      "title": "10 most popular robotics stories of 2026",
-      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.",
+      "id": "8be00ffdb5da",
+      "title": "EVs Already Save Money And TCO Is Just For Starters",
+      "summary": "EVs already beat conventional cars on a Total Cost of Ownership basis. The question now is how fast, and how soon, they can reach parity on up-front costs, too.",
       "why_it_matters": "",
-      "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
-      "source": "The Robot Report",
+      "link": "https://cleantechnica.com/2026/12/28/affordable-evs-tco-lexus-porsche-bmw-mini-mercedes-benz-gmc-chevrolet/",
+      "source": "CleanTechnica",
       "type": "news",
-      "sector": "Robotics",
-      "published": "2026-12-28T20:03:10Z",
-      "first_seen": "2026-12-28T20:25:34Z",
+      "sector": "Renewables",
+      "published": "2026-12-29T02:39:27Z",
+      "first_seen": "2026-12-29T04:02:58Z",
       "importance": null,
-      "score": 3.971,
+      "score": 3.894,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "5bfcece2c6c1",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.",
+      "id": "3e3ebe285567",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "source": "BleepingComputer",
       "type": "news",
       "sector": "CyberSecurity",
-      "published": "2026-12-28T19:59:35Z",
-      "first_seen": "2026-12-28T20:25:34Z",
+      "published": "2026-12-28T22:51:08Z",
+      "first_seen": "2026-12-29T04:02:58Z",
       "importance": null,
-      "score": 3.967,
+      "score": 3.619,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "e90403037ee2",
-      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of…",
+      "id": "5e22b997bcec",
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
-      "source": "InfoQ",
+      "link": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "source": "SemiEngineering",
       "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-28T19:00:00Z",
-      "first_seen": "2026-12-28T20:25:34Z",
+      "sector": "Semiconductors",
+      "published": "2026-12-28T22:41:38Z",
+      "first_seen": "2026-12-29T04:02:58Z",
       "importance": null,
-      "score": 3.892,
+      "score": 3.608,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "816cdda155af",
-      "title": "Podcast with Sanket Deshpande & Aishwarya Das, Cofounders of Dirac Labs",
-      "summary": "Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensors, why they chose nitrogen-vacancy diamond sensors, which are less sensitive today, because a commercial foundry can make…",
+      "id": "b9421bb747f9",
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis.",
       "why_it_matters": "",
-      "link": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/",
-      "source": "Quantum Computing Report",
+      "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+      "source": "SemiEngineering",
       "type": "news",
-      "sector": "Quantum",
-      "published": "2026-12-28T18:56:58Z",
-      "first_seen": "2026-12-28T20:25:34Z",
+      "sector": "Semiconductors",
+      "published": "2026-12-28T22:32:18Z",
+      "first_seen": "2026-12-29T04:02:58Z",
       "importance": null,
-      "score": 3.888,
+      "score": 3.597,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.446,
+        "score": 0.385,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.446,
+        "score": 0.385,
         "summary_source": "feed",
         "related": []
       },
@@ -140,55 +140,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.446,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "813e3688a5e6",
-        "title": "(Why) Are AI Models Dishonest?",
-        "summary": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.37768",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-24T05:00:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 0.281,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "507bcbbac7cd",
-        "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-        "summary": "AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.37838",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-24T05:00:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 0.281,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "79f2d07f763e",
-        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-        "summary": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between…",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.37840",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-24T05:00:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 0.281,
+        "score": 0.385,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +156,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.151,
+        "score": 0.13,
         "summary_source": "none",
         "related": []
       },
@@ -220,12 +172,76 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.148,
+        "score": 0.128,
         "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "5e22b997bcec",
+        "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+        "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al.",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-28T22:41:38Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.608,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b9421bb747f9",
+        "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+        "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis.",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-28T22:32:18Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.597,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "66399c016fff",
+        "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+        "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research.",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-28T22:22:59Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.587,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "dd5ce421d7c7",
+        "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+        "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA).",
+        "why_it_matters": "",
+        "link": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+        "source": "SemiEngineering",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-28T22:16:42Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.579,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "8563ea4cc7a9",
         "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
@@ -238,7 +254,7 @@
         "published": "2026-12-28T16:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.673,
+        "score": 3.172,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +270,7 @@
         "published": "2026-12-28T09:15:42Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.226,
+        "score": 2.786,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +286,7 @@
         "published": "2026-12-24T17:16:22Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 0.593,
+        "score": 0.512,
         "summary_source": "feed",
         "related": []
       },
@@ -286,71 +302,7 @@
         "published": "2026-12-24T12:05:53Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 0.537,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e20c731d7ff6",
-        "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-        "summary": "Microchip Technology Inc.’s PIC32CM PL10 microcontroller (MCU) recently received two product awards at the 2026 EE Awards Asia, winning “Best MCU/Driver IC of the Year” in both the Taiwan and Asia categories",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-24T09:00:00Z",
-        "first_seen": "2026-12-24T16:53:29Z",
-        "importance": null,
-        "score": 0.506,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d0c074ea96e4",
-        "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-        "summary": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verification products.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-23T23:00:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 0.417,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5afb4bbf1be9",
-        "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
-        "summary": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-23T16:04:32Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 0.365,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6ba51868b63d",
-        "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
-        "summary": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-23T08:01:51Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 0.313,
+        "score": 0.463,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +320,7 @@
         "published": "2026-12-28T20:18:38Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.991,
+        "score": 3.446,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +336,7 @@
         "published": "2026-12-28T18:56:58Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.888,
+        "score": 3.357,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +352,7 @@
         "published": "2026-12-27T01:16:24Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 1.743,
+        "score": 1.505,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +368,7 @@
         "published": "2026-12-27T01:03:31Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 1.735,
+        "score": 1.499,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +384,7 @@
         "published": "2026-12-27T00:16:22Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 1.709,
+        "score": 1.476,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +400,7 @@
         "published": "2026-12-26T23:53:06Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 1.697,
+        "score": 1.465,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +416,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.446,
+        "score": 0.385,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +432,44 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.446,
+        "score": 0.385,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "3e3ebe285567",
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-28T22:51:08Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.619,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "08b02ee86b3f",
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-28T21:37:41Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.535,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "5bfcece2c6c1",
         "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -498,7 +482,7 @@
         "published": "2026-12-28T19:59:35Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.967,
+        "score": 3.425,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +498,7 @@
         "published": "2026-12-28T15:45:22Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.656,
+        "score": 3.157,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +514,7 @@
         "published": "2026-12-28T15:23:54Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.631,
+        "score": 3.135,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +530,7 @@
         "published": "2026-12-28T14:39:18Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.579,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +546,7 @@
         "published": "2026-12-28T12:03:41Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.405,
+        "score": 2.94,
         "summary_source": "feed",
         "related": []
       },
@@ -578,39 +562,7 @@
         "published": "2026-12-27T16:40:59Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 2.345,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "81e66a74fda2",
-        "title": "Rogers warns of data breach impacting internet and TV customers",
-        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-27T15:37:46Z",
-        "first_seen": "2026-12-27T16:42:09Z",
-        "importance": null,
-        "score": 2.298,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "87da4f05af5f",
-        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-26T16:49:38Z",
-        "first_seen": "2026-12-26T21:07:47Z",
-        "importance": null,
-        "score": 1.481,
+        "score": 2.025,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +580,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.236,
+        "score": 0.204,
         "summary_source": "feed",
         "related": []
       },
@@ -644,12 +596,76 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.225,
+        "score": 0.194,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "4fc2b6331aac",
+        "title": "BYD Wants To Enter The USA",
+        "summary": "60 Minutes did an episode on BYD the other day, and as I was looking at the short video preview the other day, I thought, “But why is 60 Minutes doing an episode on BYD, a company that can’t sell its electric cars in the USA?” That was what I ... [continued]",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/28/byd-wants-to-enter-the-usa/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T03:00:35Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.921,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "8be00ffdb5da",
+        "title": "EVs Already Save Money And TCO Is Just For Starters",
+        "summary": "EVs already beat conventional cars on a Total Cost of Ownership basis. The question now is how fast, and how soon, they can reach parity on up-front costs, too.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/28/affordable-evs-tco-lexus-porsche-bmw-mini-mercedes-benz-gmc-chevrolet/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T02:39:27Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.894,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "6eca4b41d942",
+        "title": "“Empowering a 15-Minute Electric Micromobility City with Rooftop Photovoltaics”",
+        "summary": "The 15-minute city framework promotes local accessibility but struggles when residents travel further for a better choice of amenities. We propose a 15-minute electric micromobility city model powered by rooftop photovoltaics.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/28/empowering-a-15-minute-electric-micromobility-city-with-rooftop-photovoltaics/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T01:24:23Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.802,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "b2ac2db12ba8",
+        "title": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye",
+        "summary": "ISTANBUL, Turkiye — Envision Energy, a global leader in green technology, has announced a strategic partnership with DHL to strengthen its local operations and maintenance (O&M) supply chain for wind farms in Türkiye.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T00:00:47Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.701,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "cf40632dc357",
         "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
@@ -662,7 +678,7 @@
         "published": "2026-12-28T15:07:05Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.611,
+        "score": 3.118,
         "summary_source": "feed",
         "related": []
       },
@@ -678,7 +694,7 @@
         "published": "2026-12-28T14:46:24Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.587,
+        "score": 3.098,
         "summary_source": "feed",
         "related": []
       },
@@ -694,7 +710,7 @@
         "published": "2026-12-28T04:02:38Z",
         "first_seen": "2026-12-28T08:55:21Z",
         "importance": null,
-        "score": 2.918,
+        "score": 2.52,
         "summary_source": "feed",
         "related": []
       },
@@ -710,71 +726,7 @@
         "published": "2026-12-28T03:58:12Z",
         "first_seen": "2026-12-28T08:55:21Z",
         "importance": null,
-        "score": 2.914,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "fb63ee057d11",
-        "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
-        "summary": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-27T20:43:00Z",
-        "first_seen": "2026-12-27T21:37:34Z",
-        "importance": null,
-        "score": 2.534,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "eb67ca6dabbe",
-        "title": "It’s Game On For Big Power Vs. Little Power",
-        "summary": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in the US.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-27T20:25:37Z",
-        "first_seen": "2026-12-27T21:37:34Z",
-        "importance": null,
-        "score": 2.52,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d53fbef0ef4b",
-        "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
-        "summary": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-27T04:48:11Z",
-        "first_seen": "2026-12-27T07:53:39Z",
-        "importance": null,
-        "score": 1.865,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4107854af63a",
-        "title": "XPENG YoYo Offers Business Class Robotaxi Service",
-        "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-27T04:11:45Z",
-        "first_seen": "2026-12-27T07:53:39Z",
-        "importance": null,
-        "score": 1.844,
+        "score": 2.516,
         "summary_source": "feed",
         "related": []
       }
@@ -792,7 +744,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.488,
+        "score": 0.421,
         "summary_source": "feed",
         "related": []
       },
@@ -808,7 +760,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.486,
+        "score": 0.42,
         "summary_source": "feed",
         "related": []
       },
@@ -824,7 +776,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.478,
+        "score": 0.413,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +792,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.357,
+        "score": 0.309,
         "summary_source": "feed",
         "related": []
       },
@@ -856,23 +808,7 @@
         "published": "2026-12-18T12:10:52Z",
         "first_seen": "2026-12-18T15:58:05Z",
         "importance": null,
-        "score": 0.034,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "13c3127b01e9",
-        "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
-        "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data",
-        "why_it_matters": "",
-        "link": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
-        "source": "Carbon Brief",
-        "type": "news",
-        "sector": "Energy",
-        "published": "2026-12-18T07:00:00Z",
-        "first_seen": "2026-12-18T07:25:18Z",
-        "importance": null,
-        "score": 0.03,
+        "score": 0.029,
         "summary_source": "feed",
         "related": []
       }
@@ -890,7 +826,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.361,
+        "score": 0.312,
         "summary_source": "feed",
         "related": []
       },
@@ -906,7 +842,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.353,
+        "score": 0.305,
         "summary_source": "feed",
         "related": []
       },
@@ -922,7 +858,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.319,
+        "score": 0.276,
         "summary_source": "feed",
         "related": []
       },
@@ -938,7 +874,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.232,
+        "score": 0.2,
         "summary_source": "feed",
         "related": []
       },
@@ -954,7 +890,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.231,
+        "score": 0.2,
         "summary_source": "feed",
         "related": []
       }
@@ -972,7 +908,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.241,
+        "score": 2.799,
         "summary_source": "feed",
         "related": []
       },
@@ -988,7 +924,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.241,
+        "score": 2.799,
         "summary_source": "feed",
         "related": []
       },
@@ -1004,7 +940,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.241,
+        "score": 2.799,
         "summary_source": "feed",
         "related": []
       },
@@ -1020,7 +956,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.241,
+        "score": 2.799,
         "summary_source": "feed",
         "related": []
       },
@@ -1036,7 +972,7 @@
         "published": "2026-12-24T19:00:00Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 0.613,
+        "score": 0.529,
         "summary_source": "feed",
         "related": []
       },
@@ -1052,7 +988,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 0.51,
+        "score": 0.441,
         "summary_source": "feed",
         "related": []
       },
@@ -1068,7 +1004,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 0.51,
+        "score": 0.441,
         "summary_source": "feed",
         "related": []
       },
@@ -1084,7 +1020,7 @@
         "published": "2026-12-24T09:30:00Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 0.51,
+        "score": 0.441,
         "summary_source": "feed",
         "related": []
       }
@@ -1102,7 +1038,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.372,
+        "score": 0.321,
         "summary_source": "feed",
         "related": []
       },
@@ -1118,7 +1054,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.372,
+        "score": 0.321,
         "summary_source": "feed",
         "related": []
       },
@@ -1134,7 +1070,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.354,
+        "score": 0.306,
         "summary_source": "feed",
         "related": []
       },
@@ -1150,7 +1086,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.351,
+        "score": 0.303,
         "summary_source": "feed",
         "related": []
       },
@@ -1166,39 +1102,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.277,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3de4d49471a7",
-        "title": "A Note on Characteristic Time Approximations for LRU Caching with Variable-Size Objects",
-        "summary": "The characteristic-time approximation is widely used to estimate cache hit probabilities for LRU cache models. We revisit a conceptual distinction that becomes essential when cached objects occupy a substantial fraction of the cache capacity $C$.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.37871",
-        "source": "arXiv cs.NI",
-        "type": "paper",
-        "sector": "Telecommunications",
-        "published": "2026-12-24T05:00:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 0.234,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "05cdd4b825a1",
-        "title": "Payload Growth and Label-Depth Risk in IOAM-Instrumented SR-MPLS VPNs: A Deployment Model for Trace-Option Telemetry",
-        "summary": "In-situ Operations, Administration, and Maintenance (IOAM) trace-option mode embeds hop-by-hop telemetry directly into data packets traversing a Segment Routing over MPLS (SR-MPLS) VPN, offering per-customer path and latency visibility without separate probe traffic.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.38441",
-        "source": "arXiv cs.NI",
-        "type": "paper",
-        "sector": "Telecommunications",
-        "published": "2026-12-24T05:00:00Z",
-        "first_seen": "2026-12-24T07:57:33Z",
-        "importance": null,
-        "score": 0.234,
+        "score": 0.24,
         "summary_source": "feed",
         "related": []
       },
@@ -1214,7 +1118,7 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.234,
+        "score": 0.202,
         "summary_source": "feed",
         "related": []
       }
@@ -1232,7 +1136,7 @@
         "published": "2026-12-28T20:03:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.971,
+        "score": 3.429,
         "summary_source": "feed",
         "related": []
       },
@@ -1248,7 +1152,7 @@
         "published": "2026-12-28T17:04:21Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.75,
+        "score": 3.238,
         "summary_source": "feed",
         "related": []
       },
@@ -1264,7 +1168,7 @@
         "published": "2026-12-25T17:00:02Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.936,
+        "score": 0.808,
         "summary_source": "feed",
         "related": []
       },
@@ -1280,7 +1184,7 @@
         "published": "2026-12-24T14:00:03Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 0.557,
+        "score": 0.481,
         "summary_source": "feed",
         "related": []
       },
@@ -1296,7 +1200,7 @@
         "published": "2026-12-23T20:26:49Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.397,
+        "score": 0.343,
         "summary_source": "feed",
         "related": []
       },
@@ -1312,7 +1216,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.372,
+        "score": 0.321,
         "summary_source": "feed",
         "related": []
       },
@@ -1328,7 +1232,7 @@
         "published": "2026-12-25T05:00:00Z",
         "first_seen": "2026-12-25T08:14:21Z",
         "importance": null,
-        "score": 0.372,
+        "score": 0.321,
         "summary_source": "feed",
         "related": []
       },
@@ -1344,7 +1248,7 @@
         "published": "2026-12-23T15:00:02Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.357,
+        "score": 0.309,
         "summary_source": "feed",
         "related": []
       }
@@ -1362,7 +1266,7 @@
         "published": "2026-12-28T17:31:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.782,
+        "score": 3.266,
         "summary_source": "feed",
         "related": []
       },
@@ -1378,7 +1282,7 @@
         "published": "2026-12-27T11:48:05Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 2.134,
+        "score": 1.843,
         "summary_source": "feed",
         "related": []
       },
@@ -1394,7 +1298,7 @@
         "published": "2026-12-26T13:46:05Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 1.396,
+        "score": 1.206,
         "summary_source": "feed",
         "related": []
       },
@@ -1410,7 +1314,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.937,
+        "score": 0.809,
         "summary_source": "feed",
         "related": []
       },
@@ -1426,7 +1330,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 0.593,
+        "score": 0.512,
         "summary_source": "feed",
         "related": []
       },
@@ -1442,7 +1346,7 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.378,
+        "score": 0.326,
         "summary_source": "feed",
         "related": []
       },
@@ -1458,7 +1362,7 @@
         "published": "2026-12-23T16:12:15Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.366,
+        "score": 0.316,
         "summary_source": "feed",
         "related": []
       },
@@ -1474,7 +1378,7 @@
         "published": "2026-12-22T22:04:26Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.258,
+        "score": 0.223,
         "summary_source": "feed",
         "related": []
       }
@@ -1492,7 +1396,7 @@
         "published": "2026-12-28T12:00:34Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.402,
+        "score": 2.937,
         "summary_source": "feed",
         "related": []
       },
@@ -1508,7 +1412,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.337,
+        "score": 0.291,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,7 +1428,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.213,
+        "score": 0.184,
         "summary_source": "feed",
         "related": []
       },
@@ -1540,7 +1444,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.161,
+        "score": 0.139,
         "summary_source": "feed",
         "related": []
       },
@@ -1556,7 +1460,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.134,
+        "score": 0.116,
         "summary_source": "feed",
         "related": []
       },
@@ -1572,7 +1476,7 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.091,
+        "score": 0.079,
         "summary_source": "feed",
         "related": []
       },
@@ -1588,7 +1492,7 @@
         "published": "2026-12-18T23:43:27Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.042,
+        "score": 0.036,
         "summary_source": "feed",
         "related": []
       },
@@ -1604,7 +1508,7 @@
         "published": "2026-12-18T22:30:13Z",
         "first_seen": "2026-12-19T00:56:08Z",
         "importance": null,
-        "score": 0.041,
+        "score": 0.035,
         "summary_source": "feed",
         "related": []
       }
@@ -1622,7 +1526,7 @@
         "published": "2026-12-28T19:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.892,
+        "score": 3.36,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,7 +1542,7 @@
         "published": "2026-12-28T16:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.673,
+        "score": 3.172,
         "summary_source": "feed",
         "related": []
       },
@@ -1654,7 +1558,7 @@
         "published": "2026-12-28T15:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.603,
+        "score": 3.111,
         "summary_source": "feed",
         "related": []
       },
@@ -1670,7 +1574,7 @@
         "published": "2026-12-28T14:08:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.544,
+        "score": 3.06,
         "summary_source": "feed",
         "related": []
       },
@@ -1686,7 +1590,7 @@
         "published": "2026-12-28T12:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.401,
+        "score": 2.937,
         "summary_source": "feed",
         "related": []
       },
@@ -1702,7 +1606,7 @@
         "published": "2026-12-28T11:39:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.378,
+        "score": 2.917,
         "summary_source": "feed",
         "related": []
       },
@@ -1718,7 +1622,7 @@
         "published": "2026-12-28T06:06:00Z",
         "first_seen": "2026-12-28T08:55:21Z",
         "importance": null,
-        "score": 3.036,
+        "score": 2.621,
         "summary_source": "feed",
         "related": []
       },
@@ -1734,12 +1638,76 @@
         "published": "2026-12-27T19:00:00Z",
         "first_seen": "2026-12-27T21:37:34Z",
         "importance": null,
-        "score": 2.452,
+        "score": 2.117,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "6f2938373cb2",
+        "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+        "summary": "Kane Wu / Reuters : Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A — Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million)…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261228/p24",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T03:45:01Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.579,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "9d847e951a0e",
+        "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+        "summary": "Claude Support : Anthropic removes a Claude Desktop “fraud prevention” test that profiled devices on — We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261228/p23",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T01:41:52Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.441,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "d33ae77bc452",
+        "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+        "summary": "Financial Times : Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes — Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261228/p22",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T00:50:32Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.384,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "e30d212a6e86",
+        "title": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+        "summary": "Lava : An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates — Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261228/p21",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-28T20:35:23Z",
+        "first_seen": "2026-12-29T04:02:58Z",
+        "importance": null,
+        "score": 3.118,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "e59e4f5fab27",
         "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
@@ -1752,7 +1720,7 @@
         "published": "2026-12-28T19:05:20Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.508,
+        "score": 3.03,
         "summary_source": "feed",
         "related": []
       },
@@ -1768,7 +1736,7 @@
         "published": "2026-12-28T17:45:01Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.419,
+        "score": 2.952,
         "summary_source": "feed",
         "related": []
       },
@@ -1784,7 +1752,7 @@
         "published": "2026-12-28T16:40:01Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.349,
+        "score": 2.891,
         "summary_source": "feed",
         "related": []
       },
@@ -1800,87 +1768,22 @@
         "published": "2026-12-28T15:40:01Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 3.285,
+        "score": 2.836,
         "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d87e5d827958",
-        "title": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
-        "summary": "Brian Spegele / Wall Street Journal : China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics — The country is harnessing its expertise as it experiments with robots across a…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261228/p16",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-28T14:50:14Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 3.233,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d2f13d38e250",
-        "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
-        "summary": "Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261228/p15",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-28T13:55:00Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 3.176,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e8684b486140",
-        "title": "Major breach of Ansible's official registry",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://lava.security/blog/ansible-galaxy-compromise",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-28T17:00:54Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.997,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "3a02cb67f660",
-        "title": "Claymation with Three.js",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://github.com/fournarin/claymation",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-28T16:52:49Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.989,
-        "summary_source": "none",
         "related": []
       }
     ]
   },
   "emerging": [
     {
-      "term": "protect",
-      "sources": 4,
-      "sectors": 3,
+      "term": "anthropic removes",
+      "sources": 2,
+      "sectors": 2,
       "ids": [
-        "13c3127b01e9",
-        "4457a035f6a4",
-        "2b73948ce42d"
+        "30710cca0f99",
+        "9d847e951a0e"
       ],
-      "score": 7.0
+      "score": 4.38
     },
     {
       "term": "india",
@@ -1891,40 +1794,60 @@
         "e06a5b5f7366",
         "4f81933ea528"
       ],
-      "score": 5.25
+      "score": 4.38
     },
     {
-      "term": "offers",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "cb48ec03d6aa",
-        "4107854af63a",
-        "59666f353aef"
-      ],
-      "score": 4.77
-    },
-    {
-      "term": "intuitive",
-      "sources": 3,
+      "term": "unauthorized access",
+      "sources": 2,
       "sectors": 2,
       "ids": [
-        "40995b0daf19",
-        "59666f353aef",
-        "7a3bae828557"
+        "3e3ebe285567",
+        "2b73948ce42d"
       ],
-      "score": 4.2
+      "score": 4.38
     },
     {
-      "term": "privacy",
+      "term": "digital",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "30710cca0f99",
-        "c1add8af98ad",
-        "4457a035f6a4"
+        "5e22b997bcec",
+        "3e3ebe285567",
+        "202bfc0d4fd9"
       ],
       "score": 4.04
+    },
+    {
+      "term": "innovation",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "5e22b997bcec",
+        "d9c6a406f7a7",
+        "841d339407b1"
+      ],
+      "score": 4.04
+    },
+    {
+      "term": "claude desktop",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "30710cca0f99",
+        "9d847e951a0e"
+      ],
+      "score": 3.89
+    },
+    {
+      "term": "question",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "b0211ae3f5dc",
+        "8be00ffdb5da",
+        "c26bedaa4961"
+      ],
+      "score": 3.75
     },
     {
       "term": "coverage",
@@ -1935,28 +1858,7 @@
         "12221708c193",
         "f841378f6650"
       ],
-      "score": 3.75
-    },
-    {
-      "term": "alignment",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "cea318ade247",
-        "ac55af807de2",
-        "d2f13d38e250"
-      ],
-      "score": 3.5
-    },
-    {
-      "term": "intuitive interface",
-      "sources": 2,
-      "sectors": 2,
-      "ids": [
-        "59666f353aef",
-        "7a3bae828557"
-      ],
-      "score": 3.5
+      "score": 3.28
     }
   ],
   "stock_watch": [],
@@ -2024,8 +1926,8 @@
         "sector": "CyberSecurity",
         "source": "Krebs on Security",
         "url": "https://krebsonsecurity.com/feed/",
-        "status": "ok",
-        "entries": 1,
+        "status": "empty",
+        "entries": 0,
         "error": null
       },
       {
@@ -2176,8 +2078,8 @@
         "sector": "Funding & M&A",
         "source": "TechCrunch Venture",
         "url": "https://techcrunch.com/category/venture/feed/",
-        "status": "ok",
-        "entries": 1,
+        "status": "empty",
+        "entries": 0,
         "error": null
       },
       {
@@ -2224,9 +2126,9 @@
         "sector": "Breaking",
         "source": "Hacker News",
         "url": "https://hnrss.org/frontpage?points=150",
-        "status": "ok",
-        "entries": 6,
-        "error": null
+        "status": "error",
+        "entries": 0,
+        "error": "<urlopen error timed out>"
       }
     ],
     "ai": {
@@ -2236,7 +2138,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 39,
+      "new_items": 14,
       "summarised": 0
     }
   }
