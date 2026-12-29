@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-29T14:03:20Z",
-  "last_updated": "2026-12-29 14:03 UTC",
+  "generated_at": "2026-12-29T22:53:59Z",
+  "last_updated": "2026-12-29 22:53 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,88 @@
   ],
   "top_stories": [
     {
-      "id": "e761b4699899",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend.",
+      "id": "dafda56354d7",
+      "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+      "summary": "glib*hit : Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password — For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
       "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-29T12:28:42Z",
-      "first_seen": "2026-12-29T14:03:20Z",
+      "link": "https://www.techmeme.com/261229/p19",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2026-12-29T21:50:00Z",
+      "first_seen": "2026-12-29T22:53:59Z",
       "importance": null,
-      "score": 3.88,
+      "score": 4.277,
+      "summary_source": "feed",
+      "related": [
+        {
+          "source": "Hacker News",
+          "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "title": "A 26-year-old glibc bug that gives you root without a password"
+        }
+      ]
+    },
+    {
+      "id": "44c0ae070729",
+      "title": "10 robotics funding deals worth more than $1B in 2026",
+      "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion.",
+      "why_it_matters": "",
+      "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+      "source": "The Robot Report",
+      "type": "news",
+      "sector": "Robotics",
+      "published": "2026-12-29T22:19:22Z",
+      "first_seen": "2026-12-29T22:53:59Z",
+      "importance": null,
+      "score": 3.956,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "c2f2edd132e0",
-      "title": "On the AI Cryptography “Crisis”",
-      "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse.",
+      "id": "9b22aa50d2fc",
+      "title": "Stella Li Just Called Washington’s Bluff on Building Cars in America",
+      "summary": "Two weeks ago, the House of Representatives passed a bill to lock Chinese vehicles and connected software out of the United States until 2042. Lawmakers argued that Beijing posed a national security threat to American highways.",
       "why_it_matters": "",
-      "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
-      "source": "Schneier on Security",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-29T12:04:28Z",
-      "first_seen": "2026-12-29T14:03:20Z",
-      "importance": null,
-      "score": 3.85,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "a38519ee98e6",
-      "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
-      "summary": "Less than 3% of all U.S. startup investment this year has gone to companies headquartered in the Southeast, per Crunchbase data. That’s the lowest level on record, following several years of declining share.",
-      "why_it_matters": "",
-      "link": "https://news.crunchbase.com/regional/southeast-us-startup-funding-share-florida-georgia-virginia-carolinas/",
-      "source": "Crunchbase News",
-      "type": "news",
-      "sector": "Funding & M&A",
-      "published": "2026-12-29T12:00:23Z",
-      "first_seen": "2026-12-29T14:03:20Z",
-      "importance": null,
-      "score": 3.845,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "bef16bce0f62",
-      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
-      "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation.",
-      "why_it_matters": "",
-      "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/",
-      "source": "InfoQ",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-29T11:00:00Z",
-      "first_seen": "2026-12-29T14:03:20Z",
-      "importance": null,
-      "score": 3.771,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "4a1ccf63a46b",
-      "title": "The World’s Craziest EV Is Back (Exclusive CleanTechnica Interview, Part 2)",
-      "summary": "The craziest-looking EV in the world is a one-of-a-kind all-electric float making its debut at the Rose Parade in Pasadena, California on New Year's Day.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/29/electric-float-rose-bowl-parade-evs-lcftra/",
+      "link": "https://cleantechnica.com/2026/12/29/stella-li-just-called-washingtons-bluff-on-building-cars-in-america/",
       "source": "CleanTechnica",
       "type": "news",
       "sector": "Renewables",
-      "published": "2026-12-29T10:00:52Z",
-      "first_seen": "2026-12-29T14:03:20Z",
+      "published": "2026-12-29T21:51:40Z",
+      "first_seen": "2026-12-29T22:53:59Z",
       "importance": null,
-      "score": 3.701,
+      "score": 3.921,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "ace2e08ee0b0",
+      "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
+      "summary": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions.",
+      "why_it_matters": "",
+      "link": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee/",
+      "source": "EE Times",
+      "type": "news",
+      "sector": "Semiconductors",
+      "published": "2026-12-29T20:37:53Z",
+      "first_seen": "2026-12-29T22:53:59Z",
+      "importance": null,
+      "score": 3.829,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "859b2866eff4",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2026-12-29T20:36:45Z",
+      "first_seen": "2026-12-29T22:53:59Z",
+      "importance": null,
+      "score": 3.828,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +114,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.016,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +130,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.016,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -140,55 +146,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.016,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "be17669528c8",
-        "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-        "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.39780",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-25T05:00:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 0.317,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "cea318ade247",
-        "title": "Safe Automated Research",
-        "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.39815",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-25T05:00:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 0.317,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b0211ae3f5dc",
-        "title": "Design and Analysis of Nano Medical Foundation Models",
-        "summary": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA).",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.39824",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-25T05:00:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 0.317,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +162,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.107,
+        "score": 0.091,
         "summary_source": "none",
         "related": []
       },
@@ -220,12 +178,60 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.105,
+        "score": 0.089,
         "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "ace2e08ee0b0",
+        "title": "Taming the Transients: How to Protect High-Power USB-C Designs from ESD and Surge Damagee",
+        "summary": "Available Now On Demand This on-demand webinar discusses how designs must contend with real-world transient conditions, not just ideal lab conditions.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/taming-the-transients-how-to-protect-high-power-usb-c-designs-from-esd-and-surge-damagee/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-29T20:37:53Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.829,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "83d1c648e89b",
+        "title": "Enabling Next-Generation Industrial Robotics",
+        "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-29T20:15:18Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.801,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "af087f82a75c",
+        "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
+        "summary": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-29T16:00:00Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.502,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "df37b060d4fe",
         "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
@@ -238,7 +244,7 @@
         "published": "2026-12-29T09:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.629,
+        "score": 3.061,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +260,7 @@
         "published": "2026-12-29T08:01:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.561,
+        "score": 3.003,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +276,7 @@
         "published": "2026-12-28T22:41:38Z",
         "first_seen": "2026-12-29T04:02:58Z",
         "importance": null,
-        "score": 2.976,
+        "score": 2.51,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +292,7 @@
         "published": "2026-12-28T22:32:18Z",
         "first_seen": "2026-12-29T04:02:58Z",
         "importance": null,
-        "score": 2.967,
+        "score": 2.502,
         "summary_source": "feed",
         "related": []
       },
@@ -302,55 +308,7 @@
         "published": "2026-12-28T22:22:59Z",
         "first_seen": "2026-12-29T04:02:58Z",
         "importance": null,
-        "score": 2.958,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "dd5ce421d7c7",
-        "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
-        "summary": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at University of California, Los Angeles (UCLA).",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-28T22:16:42Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 2.952,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8563ea4cc7a9",
-        "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
-        "summary": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-28T16:00:00Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.616,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "cb48ec03d6aa",
-        "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
-        "summary": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital productivity in AI infrastructure.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-28T09:15:42Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.298,
+        "score": 2.495,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +326,7 @@
         "published": "2026-12-28T20:18:38Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.842,
+        "score": 2.397,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +342,7 @@
         "published": "2026-12-28T18:56:58Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.769,
+        "score": 2.335,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +358,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.016,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +374,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.016,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +390,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.016,
+        "score": 1.7,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +406,7 @@
         "published": "2026-12-27T01:16:24Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 1.241,
+        "score": 1.047,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +422,7 @@
         "published": "2026-12-27T01:03:31Z",
         "first_seen": "2026-12-27T07:53:39Z",
         "importance": null,
-        "score": 1.236,
+        "score": 1.042,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +438,76 @@
         "published": "2026-12-27T00:16:22Z",
         "first_seen": "2026-12-27T01:04:22Z",
         "importance": null,
-        "score": 1.217,
+        "score": 1.027,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "859b2866eff4",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-29T20:36:45Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.828,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "abd14075d5fa",
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-29T19:17:32Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.732,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a7d9a8f0120b",
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-29T16:32:43Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.539,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "6d981af77be4",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-29T15:00:16Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.436,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "e761b4699899",
         "title": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -498,7 +520,7 @@
         "published": "2026-12-29T12:28:42Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.88,
+        "score": 3.273,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +536,7 @@
         "published": "2026-12-29T12:04:28Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.85,
+        "score": 3.247,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +552,7 @@
         "published": "2026-12-29T10:56:50Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.768,
+        "score": 3.178,
         "summary_source": "feed",
         "related": []
       },
@@ -546,71 +568,7 @@
         "published": "2026-12-29T09:16:32Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.648,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d4d5bdcfa62e",
-        "title": "Citrix discloses breach, urges customers to rotate credentials",
-        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-29T08:14:58Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 3.577,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3e3ebe285567",
-        "title": "Japan suspends some online services after My Number Portal breach",
-        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-28T22:51:08Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 2.985,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "08b02ee86b3f",
-        "title": "Blackboard confirms security breach behind global LMS outage",
-        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-28T21:37:41Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 2.915,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5bfcece2c6c1",
-        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-28T19:59:35Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.825,
+        "score": 3.077,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +586,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.168,
+        "score": 0.142,
         "summary_source": "feed",
         "related": []
       },
@@ -644,12 +602,60 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.16,
+        "score": 0.135,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "9b22aa50d2fc",
+        "title": "Stella Li Just Called Washington’s Bluff on Building Cars in America",
+        "summary": "Two weeks ago, the House of Representatives passed a bill to lock Chinese vehicles and connected software out of the United States until 2042. Lawmakers argued that Beijing posed a national security threat to American highways.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/29/stella-li-just-called-washingtons-bluff-on-building-cars-in-america/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T21:51:40Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.921,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "d5f90efd3258",
+        "title": "Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!?",
+        "summary": "Ford is pitching the new Fathom electric truck as a \"lifestyle truck\" in a nod to the American penchant for using pickup trucks as display.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/29/fords-fathom-electric-pickup-lifestyle-truck/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T19:37:48Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.756,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1fca212c307f",
+        "title": "The Order Book Behind Canada’s Factory-Built Housing",
+        "summary": "Canada can manufacture apartment buildings. Hälsa, Assembly and a proposed Ontario portfolio show why housing factories need binding orders and reliable payments.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/29/order-book-canada-factory-built-housing/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-29T16:21:14Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.526,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "4a1ccf63a46b",
         "title": "The World’s Craziest EV Is Back (Exclusive CleanTechnica Interview, Part 2)",
@@ -662,7 +668,7 @@
         "published": "2026-12-29T10:00:52Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.701,
+        "score": 3.121,
         "summary_source": "feed",
         "related": []
       },
@@ -678,7 +684,7 @@
         "published": "2026-12-29T07:05:20Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.498,
+        "score": 2.95,
         "summary_source": "feed",
         "related": []
       },
@@ -694,7 +700,7 @@
         "published": "2026-12-29T04:55:52Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.356,
+        "score": 2.83,
         "summary_source": "feed",
         "related": []
       },
@@ -710,7 +716,7 @@
         "published": "2026-12-29T04:53:58Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.353,
+        "score": 2.828,
         "summary_source": "feed",
         "related": []
       },
@@ -726,55 +732,7 @@
         "published": "2026-12-29T03:00:35Z",
         "first_seen": "2026-12-29T04:02:58Z",
         "importance": null,
-        "score": 3.234,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "8be00ffdb5da",
-        "title": "EVs Already Save Money And TCO Is Just For Starters",
-        "summary": "EVs already beat conventional cars on a Total Cost of Ownership basis. The question now is how fast, and how soon, they can reach parity on up-front costs, too.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/28/affordable-evs-tco-lexus-porsche-bmw-mini-mercedes-benz-gmc-chevrolet/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-29T02:39:27Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 3.212,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6eca4b41d942",
-        "title": "“Empowering a 15-Minute Electric Micromobility City with Rooftop Photovoltaics”",
-        "summary": "The 15-minute city framework promotes local accessibility but struggles when residents travel further for a better choice of amenities. We propose a 15-minute electric micromobility city model powered by rooftop photovoltaics.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/28/empowering-a-15-minute-electric-micromobility-city-with-rooftop-photovoltaics/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-29T01:24:23Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 3.135,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b2ac2db12ba8",
-        "title": "Envision Energy Partners with DHL to Strengthen Wind O&M Supply Chain Capabilities in Türkiye",
-        "summary": "ISTANBUL, Turkiye — Envision Energy, a global leader in green technology, has announced a strategic partnership with DHL to strengthen its local operations and maintenance (O&M) supply chain for wind farms in Türkiye.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/28/envision-energy-partners-with-dhl-to-strengthen-wind-om-supply-chain-capabilities-in-turkiye/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-29T00:00:47Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 3.052,
+        "score": 2.727,
         "summary_source": "feed",
         "related": []
       }
@@ -792,7 +750,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.348,
+        "score": 0.293,
         "summary_source": "feed",
         "related": []
       },
@@ -808,7 +766,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.346,
+        "score": 0.292,
         "summary_source": "feed",
         "related": []
       },
@@ -824,7 +782,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.341,
+        "score": 0.287,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +798,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.254,
+        "score": 0.215,
         "summary_source": "feed",
         "related": []
       }
@@ -858,7 +816,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.257,
+        "score": 0.217,
         "summary_source": "feed",
         "related": []
       },
@@ -874,7 +832,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.252,
+        "score": 0.212,
         "summary_source": "feed",
         "related": []
       },
@@ -890,7 +848,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.227,
+        "score": 0.192,
         "summary_source": "feed",
         "related": []
       },
@@ -906,7 +864,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.165,
+        "score": 0.139,
         "summary_source": "feed",
         "related": []
       },
@@ -922,7 +880,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.165,
+        "score": 0.139,
         "summary_source": "feed",
         "related": []
       }
@@ -940,7 +898,7 @@
         "published": "2026-12-29T09:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.664,
+        "score": 3.09,
         "summary_source": "feed",
         "related": []
       },
@@ -956,7 +914,7 @@
         "published": "2026-12-29T09:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.664,
+        "score": 3.09,
         "summary_source": "feed",
         "related": []
       },
@@ -972,7 +930,7 @@
         "published": "2026-12-29T09:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.664,
+        "score": 3.09,
         "summary_source": "feed",
         "related": []
       },
@@ -988,7 +946,7 @@
         "published": "2026-12-29T05:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.392,
+        "score": 2.861,
         "summary_source": "feed",
         "related": []
       },
@@ -1004,7 +962,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.308,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1020,7 +978,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.308,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1036,7 +994,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.308,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1052,7 +1010,7 @@
         "published": "2026-12-28T09:30:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.308,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       }
@@ -1070,7 +1028,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.68,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1086,39 +1044,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.68,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2d187fcace9b",
-        "title": "In-Orbit Computing-Empowered Internet of Embodied AI Agents",
-        "summary": "Embodied artificial intelligence (AI) agents can extend unmanned operations to remote, disaster-affected, marine, and low-altitude areas, where terrestrial communication and computing infrastructure is often limited or unavailable, while in-orbit capabilities provide a promising…",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.39840",
-        "source": "arXiv cs.NI",
-        "type": "paper",
-        "sector": "Telecommunications",
-        "published": "2026-12-25T05:00:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 0.265,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "ac55af807de2",
-        "title": "Beyond Acyclic Dependencies: Forest Phase Alignment for Wide-Area 3-Queue Cyclic Queuing and Forwarding",
-        "summary": "Wide-area deterministic networks must bound delay despite long links and limited clock precision. In these networks, 3-queue cyclic queuing and forwarding (CQF) gives a deterministic per-hop delay with only frequency synchronization, as its third queue absorbs long link delays.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.40188",
-        "source": "arXiv cs.NI",
-        "type": "paper",
-        "sector": "Telecommunications",
-        "published": "2026-12-25T05:00:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 0.265,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1134,7 +1060,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.252,
+        "score": 0.213,
         "summary_source": "feed",
         "related": []
       },
@@ -1150,7 +1076,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.25,
+        "score": 0.211,
         "summary_source": "feed",
         "related": []
       },
@@ -1166,7 +1092,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.198,
+        "score": 0.167,
         "summary_source": "feed",
         "related": []
       },
@@ -1182,12 +1108,28 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.167,
+        "score": 0.141,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Robotics": [
+      {
+        "id": "44c0ae070729",
+        "title": "10 robotics funding deals worth more than $1B in 2026",
+        "summary": "From Waymo and Zipline to Physical Intelligence and NEURA Robotics, 10 of the year's largest robotics funding deals each exceeded $1 billion.",
+        "why_it_matters": "",
+        "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+        "source": "The Robot Report",
+        "type": "news",
+        "sector": "Robotics",
+        "published": "2026-12-29T22:19:22Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.956,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "5fdb0741b345",
         "title": "10 most popular robotics stories of 2026",
@@ -1200,7 +1142,7 @@
         "published": "2026-12-28T20:03:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.828,
+        "score": 2.385,
         "summary_source": "feed",
         "related": []
       },
@@ -1216,7 +1158,7 @@
         "published": "2026-12-28T17:04:21Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.671,
+        "score": 2.252,
         "summary_source": "feed",
         "related": []
       },
@@ -1232,7 +1174,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.68,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1248,7 +1190,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.68,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1264,7 +1206,7 @@
         "published": "2026-12-25T17:00:02Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.667,
+        "score": 0.562,
         "summary_source": "feed",
         "related": []
       },
@@ -1280,7 +1222,7 @@
         "published": "2026-12-24T14:00:03Z",
         "first_seen": "2026-12-24T16:53:29Z",
         "importance": null,
-        "score": 0.396,
+        "score": 0.334,
         "summary_source": "feed",
         "related": []
       },
@@ -1296,28 +1238,44 @@
         "published": "2026-12-23T20:26:49Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.283,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "59666f353aef",
-        "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
-        "summary": "Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across…",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.39819",
-        "source": "arXiv cs.RO",
-        "type": "paper",
-        "sector": "Robotics",
-        "published": "2026-12-25T05:00:00Z",
-        "first_seen": "2026-12-25T08:14:21Z",
-        "importance": null,
-        "score": 0.265,
+        "score": 0.238,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Policy": [
+      {
+        "id": "7888e10130aa",
+        "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
+        "summary": "This year, an unprecedented wave of proposals threatened to make the internet smaller, more surveilled, and less free. EFF fought back.",
+        "why_it_matters": "",
+        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
+        "source": "EFF Deeplinks",
+        "type": "news",
+        "sector": "Policy",
+        "published": "2026-12-29T17:27:16Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.602,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "22f54c4ca017",
+        "title": "Meeting the Moment: How EFF Defended The Right To Speak Out Online",
+        "summary": "This year, we saw unprecedented attacks on our rights to speak out.",
+        "why_it_matters": "",
+        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
+        "source": "EFF Deeplinks",
+        "type": "news",
+        "sector": "Policy",
+        "published": "2026-12-29T17:26:53Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.601,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "c26bedaa4961",
         "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
@@ -1330,7 +1288,7 @@
         "published": "2026-12-28T17:31:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.694,
+        "score": 2.272,
         "summary_source": "feed",
         "related": []
       },
@@ -1346,7 +1304,7 @@
         "published": "2026-12-27T11:48:05Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 1.52,
+        "score": 1.282,
         "summary_source": "feed",
         "related": []
       },
@@ -1362,7 +1320,7 @@
         "published": "2026-12-26T13:46:05Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 0.994,
+        "score": 0.839,
         "summary_source": "feed",
         "related": []
       },
@@ -1378,7 +1336,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.667,
+        "score": 0.563,
         "summary_source": "feed",
         "related": []
       },
@@ -1394,7 +1352,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 0.422,
+        "score": 0.356,
         "summary_source": "feed",
         "related": []
       },
@@ -1410,44 +1368,28 @@
         "published": "2026-12-23T17:50:27Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.269,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7c09b0cdcce7",
-        "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
-        "summary": "Do you ever feel like you're no longer in control of your search bar? These days, when you submit a web search using Google or Bing, you're first shown an AI summary, whether you want one or not.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-23T16:12:15Z",
-        "first_seen": "2026-12-23T16:55:07Z",
-        "importance": null,
-        "score": 0.261,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3cedea6da74b",
-        "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
-        "summary": "In a world where access to abortion is under attack, the internet has become one of the last places many people can turn for safe, accurate information about reproductive healthcare.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-22T22:04:26Z",
-        "first_seen": "2026-12-23T01:50:01Z",
-        "importance": null,
-        "score": 0.184,
+        "score": 0.227,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Funding & M&A": [
+      {
+        "id": "bb977681964b",
+        "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+        "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX.",
+        "why_it_matters": "",
+        "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+        "source": "TechCrunch Venture",
+        "type": "news",
+        "sector": "Funding & M&A",
+        "published": "2026-12-29T19:44:30Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.764,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "a38519ee98e6",
         "title": "The Southeast’s Share Of US Venture Funding Has Shrunk To A Pittance",
@@ -1460,7 +1402,7 @@
         "published": "2026-12-29T12:00:23Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.845,
+        "score": 3.243,
         "summary_source": "feed",
         "related": []
       },
@@ -1476,7 +1418,7 @@
         "published": "2026-12-28T12:00:34Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.422,
+        "score": 2.043,
         "summary_source": "feed",
         "related": []
       },
@@ -1492,7 +1434,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.24,
+        "score": 0.203,
         "summary_source": "feed",
         "related": []
       },
@@ -1508,7 +1450,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.151,
+        "score": 0.128,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,7 +1466,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.115,
+        "score": 0.097,
         "summary_source": "feed",
         "related": []
       },
@@ -1540,7 +1482,7 @@
         "published": "2026-12-21T12:00:37Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.095,
+        "score": 0.08,
         "summary_source": "feed",
         "related": []
       },
@@ -1556,28 +1498,60 @@
         "published": "2026-12-20T16:10:00Z",
         "first_seen": "2026-12-20T20:49:21Z",
         "importance": null,
-        "score": 0.065,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f79666ccf16d",
-        "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-        "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-        "why_it_matters": "",
-        "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-        "source": "TechCrunch Venture",
-        "type": "news",
-        "sector": "Funding & M&A",
-        "published": "2026-12-18T23:43:27Z",
-        "first_seen": "2026-12-19T00:56:08Z",
-        "importance": null,
-        "score": 0.03,
+        "score": 0.055,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "2104d7acd35b",
+        "title": "QCon AI New York 2026: The Future of the Engineering Org",
+        "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/future-engineering-org/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-29T18:06:00Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.647,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "c45aa2dfbb14",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+        "why_it_matters": "",
+        "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "source": "GitHub Blog",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-29T16:00:00Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.502,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "e3e2bd81524a",
+        "title": "The results of the 2026 Developer Survey are here!",
+        "summary": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more.",
+        "why_it_matters": "",
+        "link": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+        "source": "Stack Overflow Blog",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-29T15:00:00Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.436,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "bef16bce0f62",
         "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
@@ -1590,7 +1564,7 @@
         "published": "2026-12-29T11:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.771,
+        "score": 3.181,
         "summary_source": "feed",
         "related": []
       },
@@ -1606,7 +1580,7 @@
         "published": "2026-12-29T06:03:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.429,
+        "score": 2.892,
         "summary_source": "feed",
         "related": []
       },
@@ -1622,7 +1596,7 @@
         "published": "2026-12-29T05:40:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.403,
+        "score": 2.87,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,7 +1612,7 @@
         "published": "2026-12-28T19:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.772,
+        "score": 2.338,
         "summary_source": "feed",
         "related": []
       },
@@ -1654,60 +1628,114 @@
         "published": "2026-12-28T16:00:00Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 2.616,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "2b73948ce42d",
-        "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
-        "summary": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.",
-        "why_it_matters": "",
-        "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
-        "source": "Stack Overflow Blog",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-28T15:00:00Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.566,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "233f2bd7ec21",
-        "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
-        "summary": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-28T14:08:00Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.524,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1abb2c0a38b7",
-        "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-        "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-28T12:00:00Z",
-        "first_seen": "2026-12-28T20:25:34Z",
-        "importance": null,
-        "score": 2.422,
+        "score": 2.206,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "dafda56354d7",
+        "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+        "summary": "glib*hit : Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password — For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261229/p19",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T21:50:00Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 4.277,
+        "summary_source": "feed",
+        "related": [
+          {
+            "source": "Hacker News",
+            "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+            "title": "A 26-year-old glibc bug that gives you root without a password"
+          }
+        ]
+      },
+      {
+        "id": "3beedf47a4c7",
+        "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+        "summary": "Financial Times : Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be “hard” to recreate from the stolen copies — A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261229/p22",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T22:25:02Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.567,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "939b17b01bf1",
+        "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+        "summary": "Jeffrey Kampman / Tom's Hardware : China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability — Moore Threads throws down with the most VRAM of any consumer GPU. … Chinese GPU…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261229/p21",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T22:10:01Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.55,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "ee3a89e6914d",
+        "title": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
+        "summary": "Douglas Gillison / Reuters : A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures — A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261229/p20",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T22:00:46Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.539,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "74a09382c609",
+        "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
+        "summary": "Cade Metz / New York Times : At an event this summer, Alexandr Wang said AI will create “incredible abundance”, build better businesses than humans, show “capitalism is a false aim”, more — In unsparing and at times offensive terms, the 29-year-old executive told a gathering of…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261229/p18",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T21:15:04Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.488,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "05ac7bfddc83",
+        "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+        "summary": "New York Times : Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang — Jensen Huang was stirring risotto inside a giant wheel of cheese. — It was the holiday season of 2023…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261229/p17",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-29T20:50:00Z",
+        "first_seen": "2026-12-29T22:53:59Z",
+        "importance": null,
+        "score": 3.46,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "6cdf1e58f5c9",
         "title": "Liberty Global agrees to sell 56.8% of Belgian broadband JV Wyre to French PE group Ardian for €711M; sources: the deal values Wyre at ~€4B including debt (Kieran Smith/Financial Times)",
@@ -1720,7 +1748,7 @@
         "published": "2026-12-29T13:40:02Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.573,
+        "score": 3.014,
         "summary_source": "feed",
         "related": []
       },
@@ -1736,103 +1764,7 @@
         "published": "2026-12-29T12:45:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 3.511,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b39c6ead0feb",
-        "title": "Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content (Bloomberg)",
-        "summary": "Bloomberg : Sources: Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling its valuation to $1B+; Apple removed the app in October over sexual content — Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261229/p3",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T10:45:02Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 3.378,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f5097ec8bef4",
-        "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
-        "summary": "Yuval Goel / Notebookcheck : Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS — More than 34 years after its launch, Microsoft's original Windows 3.1 source code has…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261229/p2",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T09:40:01Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 3.308,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "74d2dc9f9ac4",
-        "title": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
-        "summary": "Douglas Belkin / Wall Street Journal : A look at Ohio State's bet on an “AI first” curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more — Universities say they need to embrace artificial intelligence to stay…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261229/p1",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T07:10:01Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 3.153,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "dda63f8c38d7",
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T11:37:46Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 3.054,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "d4a94af0da6b",
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T11:12:53Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 3.03,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "6f2938373cb2",
-        "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
-        "summary": "Kane Wu / Reuters : Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A — Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million)…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261228/p24",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T03:45:01Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 2.952,
+        "score": 2.961,
         "summary_source": "feed",
         "related": []
       }
@@ -1841,35 +1773,57 @@
   "emerging": [
     {
       "term": "here",
-      "sources": 3,
-      "sectors": 3,
+      "sources": 4,
+      "sectors": 4,
       "ids": [
         "f22915a9e6f1",
         "a90fe748e9f0",
         "5fdb0741b345"
       ],
-      "score": 4.38
+      "score": 7.0
     },
     {
-      "term": "unauthorized access",
-      "sources": 2,
-      "sectors": 2,
-      "ids": [
-        "3e3ebe285567",
-        "2b73948ce42d"
-      ],
-      "score": 4.38
-    },
-    {
-      "term": "digital",
+      "term": "life",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "5e22b997bcec",
-        "3e3ebe285567",
-        "202bfc0d4fd9"
+        "e33317e5eee7",
+        "c1add8af98ad",
+        "e3e2bd81524a"
       ],
-      "score": 4.04
+      "score": 6.56
+    },
+    {
+      "term": "investors",
+      "sources": 3,
+      "sectors": 2,
+      "ids": [
+        "e33317e5eee7",
+        "bb977681964b",
+        "d0b82b37fe7f"
+      ],
+      "score": 5.25
+    },
+    {
+      "term": "stole code",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "6d981af77be4",
+        "3beedf47a4c7"
+      ],
+      "score": 5.0
+    },
+    {
+      "term": "going",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "c2f2edd132e0",
+        "3e2b585a2bf6",
+        "c1add8af98ad"
+      ],
+      "score": 4.94
     },
     {
       "term": "innovation",
@@ -1883,48 +1837,24 @@
       "score": 4.04
     },
     {
-      "term": "california",
-      "sources": 3,
-      "sectors": 3,
+      "term": "26-year-old glibc",
+      "sources": 2,
+      "sectors": 1,
       "ids": [
-        "b9421bb747f9",
-        "dd5ce421d7c7",
-        "4a1ccf63a46b"
+        "dafda56354d7"
       ],
       "score": 3.75
     },
     {
-      "term": "question",
+      "term": "against",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "b0211ae3f5dc",
-        "8be00ffdb5da",
-        "c26bedaa4961"
+        "859b2866eff4",
+        "c1add8af98ad",
+        "6775de8d5577"
       ],
       "score": 3.75
-    },
-    {
-      "term": "core",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "e33317e5eee7",
-        "ff7880c32dfa",
-        "74d2dc9f9ac4"
-      ],
-      "score": 3.5
-    },
-    {
-      "term": "coverage",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "a3831bbe9002",
-        "12221708c193",
-        "f841378f6650"
-      ],
-      "score": 3.28
     }
   ],
   "stock_watch": [],
@@ -1944,9 +1874,9 @@
         "sector": "AI",
         "source": "Import AI",
         "url": "https://importai.substack.com/feed",
-        "status": "error",
+        "status": "empty",
         "entries": 0,
-        "error": "HTTP 403"
+        "error": null
       },
       {
         "sector": "AI",
@@ -2024,8 +1954,8 @@
         "sector": "Space",
         "source": "SpaceNews",
         "url": "https://spacenews.com/feed/",
-        "status": "ok",
-        "entries": 2,
+        "status": "empty",
+        "entries": 0,
         "error": null
       },
       {
@@ -2065,7 +1995,7 @@
         "source": "MedTech Dive",
         "url": "https://www.medtechdive.com/feeds/news/",
         "status": "ok",
-        "entries": 4,
+        "entries": 2,
         "error": null
       },
       {
@@ -2089,7 +2019,7 @@
         "source": "Light Reading",
         "url": "https://www.lightreading.com/rss.xml",
         "status": "ok",
-        "entries": 4,
+        "entries": 3,
         "error": null
       },
       {
@@ -2144,8 +2074,8 @@
         "sector": "Funding & M&A",
         "source": "TechCrunch Venture",
         "url": "https://techcrunch.com/category/venture/feed/",
-        "status": "empty",
-        "entries": 0,
+        "status": "ok",
+        "entries": 1,
         "error": null
       },
       {
@@ -2204,7 +2134,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 40,
+      "new_items": 29,
       "summarised": 0
     }
   }
