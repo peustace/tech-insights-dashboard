@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-30T17:21:32Z",
-  "last_updated": "2026-12-30 17:21 UTC",
+  "generated_at": "2026-12-30T23:00:23Z",
+  "last_updated": "2026-12-30 23:00 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,82 @@
   ],
   "top_stories": [
     {
-      "id": "0c2e1a7decc8",
-      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
-      "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process.",
+      "id": "758d79d3431c",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/",
-      "source": "InfoQ",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-30T17:00:00Z",
-      "first_seen": "2026-12-30T17:21:32Z",
-      "importance": null,
-      "score": 3.972,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "45c3bd3d54ea",
-      "title": "Meeting the Moment and Building the Future in 2027",
-      "summary": "It’s been six months since I became EFF's new Executive Director , and we have hit the ground running in this consequential technological moment.",
-      "why_it_matters": "",
-      "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
-      "source": "EFF Deeplinks",
-      "type": "news",
-      "sector": "Policy",
-      "published": "2026-12-30T16:52:49Z",
-      "first_seen": "2026-12-30T17:21:32Z",
-      "importance": null,
-      "score": 3.963,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "ca4f137746e7",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
-      "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "source": "BleepingComputer",
       "type": "news",
       "sector": "CyberSecurity",
-      "published": "2026-12-30T16:31:42Z",
-      "first_seen": "2026-12-30T17:21:32Z",
+      "published": "2026-12-30T22:47:28Z",
+      "first_seen": "2026-12-30T23:00:23Z",
       "importance": null,
-      "score": 3.937,
+      "score": 3.983,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "1e055dd23831",
-      "title": "“Red E” Is Ready To Close The EV Gender Gap",
-      "summary": "Public EV charging is getting loads easier, with GM and Red E among the stakeholders offering new plug-and-go services that should help narrow the EV sales gender gap.",
+      "id": "75b3e4b82eef",
+      "title": "XPENG’S 100,000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway’s First G9L",
+      "summary": "XPENG marked its 100,000th overseas vehicle delivery of 2026 in Norway, the company’s first overseas market and the starting point of its international expansion.",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female/",
+      "link": "https://cleantechnica.com/2026/12/30/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
       "source": "CleanTechnica",
       "type": "news",
       "sector": "Renewables",
-      "published": "2026-12-30T16:16:48Z",
-      "first_seen": "2026-12-30T17:21:32Z",
+      "published": "2026-12-30T22:01:56Z",
+      "first_seen": "2026-12-30T23:00:23Z",
       "importance": null,
-      "score": 3.918,
+      "score": 3.926,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "d8a7ba2bb93c",
-      "title": "Why Dutch Geothermal Heat Is Growing So Slowly",
-      "summary": "At Koppert Cress in the Netherlands, heat from 2.3 kilometers underground now enters the greenhouse heating system through an ordinary heat exchanger.",
+      "id": "8da1cdcbe43b",
+      "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor.",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly/",
+      "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+      "source": "The Robot Report",
+      "type": "news",
+      "sector": "Robotics",
+      "published": "2026-12-30T21:19:04Z",
+      "first_seen": "2026-12-30T23:00:23Z",
+      "importance": null,
+      "score": 3.872,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "4423fe74b597",
+      "title": "Tech Development at Toyota: Robotics & Factory Automation",
+      "summary": "When you think of Japan, robots often come to mind because the country has been at the forefront of developing humanoid robots that were highly publicized around the world.",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation/",
       "source": "CleanTechnica",
       "type": "news",
       "sector": "Renewables",
-      "published": "2026-12-30T16:05:12Z",
-      "first_seen": "2026-12-30T17:21:32Z",
+      "published": "2026-12-30T20:51:41Z",
+      "first_seen": "2026-12-30T23:00:23Z",
       "importance": null,
-      "score": 3.903,
+      "score": 3.838,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "52e4c13e53d3",
+      "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+      "summary": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture.",
+      "why_it_matters": "",
+      "link": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
+      "source": "EE Times",
+      "type": "news",
+      "sector": "Semiconductors",
+      "published": "2026-12-30T18:00:00Z",
+      "first_seen": "2026-12-30T23:00:23Z",
+      "importance": null,
+      "score": 3.632,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.069,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.069,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.069,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-21T18:12:39Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.064,
+        "score": 0.057,
         "summary_source": "none",
         "related": []
       },
@@ -220,12 +220,28 @@
         "published": "2026-12-21T17:08:49Z",
         "first_seen": "2026-12-21T19:34:49Z",
         "importance": null,
-        "score": 0.062,
+        "score": 0.056,
         "summary_source": "none",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "52e4c13e53d3",
+        "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+        "summary": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-30T18:00:00Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.632,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "58ce267919f2",
         "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
@@ -238,7 +254,7 @@
         "published": "2026-12-30T11:03:30Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.543,
+        "score": 3.178,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +270,7 @@
         "published": "2026-12-30T08:01:20Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 3.342,
+        "score": 2.998,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +286,7 @@
         "published": "2026-12-29T20:37:53Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.684,
+        "score": 2.407,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +302,7 @@
         "published": "2026-12-29T20:15:18Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.664,
+        "score": 2.39,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +318,7 @@
         "published": "2026-12-29T16:00:00Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.455,
+        "score": 2.202,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +334,7 @@
         "published": "2026-12-29T09:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.145,
+        "score": 1.924,
         "summary_source": "feed",
         "related": []
       },
@@ -334,23 +350,7 @@
         "published": "2026-12-29T08:01:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.105,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5e22b997bcec",
-        "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
-        "summary": "A new technical paper titled “ALDTwin – A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing” was published by researchers at Purdue University, S2 Labs, et al.",
-        "why_it_matters": "",
-        "link": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
-        "source": "SemiEngineering",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-28T22:41:38Z",
-        "first_seen": "2026-12-29T04:02:58Z",
-        "importance": null,
-        "score": 1.759,
+        "score": 1.888,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-29T23:20:12Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 2.827,
+        "score": 2.536,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-29T21:33:34Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 2.732,
+        "score": 2.451,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.892,
+        "score": 1.697,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-12-28T20:18:38Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.68,
+        "score": 1.507,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-12-28T18:56:58Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.637,
+        "score": 1.468,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,28 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.192,
+        "score": 1.069,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "758d79d3431c",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-30T22:47:28Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.983,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "ca4f137746e7",
         "title": "Princess Cruises phishing emails use real customer booking data",
@@ -498,7 +514,7 @@
         "published": "2026-12-30T16:31:42Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.937,
+        "score": 3.531,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +530,7 @@
         "published": "2026-12-30T15:26:18Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.855,
+        "score": 3.458,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +546,7 @@
         "published": "2026-12-30T13:58:29Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.748,
+        "score": 3.362,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +562,7 @@
         "published": "2026-12-30T13:10:18Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.69,
+        "score": 3.31,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +578,7 @@
         "published": "2026-12-30T08:14:11Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 3.356,
+        "score": 3.01,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +594,7 @@
         "published": "2026-12-29T23:17:21Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 2.825,
+        "score": 2.534,
         "summary_source": "feed",
         "related": []
       },
@@ -594,23 +610,7 @@
         "published": "2026-12-29T20:36:45Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.683,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "abd14075d5fa",
-        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-29T19:17:32Z",
-        "first_seen": "2026-12-29T22:53:59Z",
-        "importance": null,
-        "score": 2.615,
+        "score": 2.406,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.099,
+        "score": 0.089,
         "summary_source": "feed",
         "related": []
       },
@@ -644,12 +644,44 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.095,
+        "score": 0.085,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "75b3e4b82eef",
+        "title": "XPENG’S 100,000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway’s First G9L",
+        "summary": "XPENG marked its 100,000th overseas vehicle delivery of 2026 in Norway, the company’s first overseas market and the starting point of its international expansion.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/30/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-30T22:01:56Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.926,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "4423fe74b597",
+        "title": "Tech Development at Toyota: Robotics & Factory Automation",
+        "summary": "When you think of Japan, robots often come to mind because the country has been at the forefront of developing humanoid robots that were highly publicized around the world.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-30T20:51:41Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.838,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "1e055dd23831",
         "title": "“Red E” Is Ready To Close The EV Gender Gap",
@@ -662,7 +694,7 @@
         "published": "2026-12-30T16:16:48Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.918,
+        "score": 3.514,
         "summary_source": "feed",
         "related": []
       },
@@ -678,7 +710,7 @@
         "published": "2026-12-30T16:05:12Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.903,
+        "score": 3.501,
         "summary_source": "feed",
         "related": []
       },
@@ -694,7 +726,7 @@
         "published": "2026-12-30T12:59:02Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.677,
+        "score": 3.298,
         "summary_source": "feed",
         "related": []
       },
@@ -710,7 +742,7 @@
         "published": "2026-12-30T11:39:57Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.585,
+        "score": 3.215,
         "summary_source": "feed",
         "related": []
       },
@@ -726,7 +758,7 @@
         "published": "2026-12-30T04:57:54Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 3.151,
+        "score": 2.826,
         "summary_source": "feed",
         "related": []
       },
@@ -742,39 +774,7 @@
         "published": "2026-12-30T04:55:16Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 3.148,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "31b898cb8b97",
-        "title": "California Industrial Decarbonization: 3 Policy Priorities for 2027",
-        "summary": "California can cut manufacturing emissions with industrial electricity rates, a clean building materials program, and cleaner cement.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/29/california-industrial-decarbonization-3-policy-priorities-for-2027/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-30T04:50:12Z",
-        "first_seen": "2026-12-30T08:44:49Z",
-        "importance": null,
-        "score": 3.143,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "80c9622f4952",
-        "title": "XPENG’S XENITH Forms Strategic Partnership with Senior Auto and JOYNEXT to Accelerate the Commercial Adoption of XPENG’S Turing AI Chip",
-        "summary": "XPENG’s chip business arm, XENITH, partners with SENIOR AUTO and JOYNEXT to jointly develop high-performance domain controllers and L4 Physical AI solutions for heavy-duty transportation and industrial applications.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/29/xpengs-xenith-forms-strategic-partnership-with-senior-auto-and-joynext-to-accelerate-the-commercial-adoption-of-xpengs-turing-ai-chip/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-30T03:47:18Z",
-        "first_seen": "2026-12-30T08:44:49Z",
-        "importance": null,
-        "score": 3.08,
+        "score": 2.824,
         "summary_source": "feed",
         "related": []
       }
@@ -792,7 +792,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.205,
+        "score": 0.184,
         "summary_source": "feed",
         "related": []
       },
@@ -808,7 +808,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.205,
+        "score": 0.184,
         "summary_source": "feed",
         "related": []
       },
@@ -824,7 +824,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.201,
+        "score": 0.181,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +840,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.15,
+        "score": 0.135,
         "summary_source": "feed",
         "related": []
       }
@@ -858,7 +858,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.152,
+        "score": 0.136,
         "summary_source": "feed",
         "related": []
       },
@@ -874,7 +874,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.149,
+        "score": 0.133,
         "summary_source": "feed",
         "related": []
       },
@@ -890,7 +890,7 @@
         "published": "2026-12-23T09:06:25Z",
         "first_seen": "2026-12-23T22:20:29Z",
         "importance": null,
-        "score": 0.134,
+        "score": 0.121,
         "summary_source": "feed",
         "related": []
       },
@@ -906,7 +906,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.098,
+        "score": 0.088,
         "summary_source": "feed",
         "related": []
       },
@@ -922,7 +922,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.097,
+        "score": 0.087,
         "summary_source": "feed",
         "related": []
       }
@@ -940,7 +940,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.438,
+        "score": 3.084,
         "summary_source": "feed",
         "related": []
       },
@@ -956,7 +956,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.438,
+        "score": 3.084,
         "summary_source": "feed",
         "related": []
       },
@@ -972,7 +972,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.438,
+        "score": 3.084,
         "summary_source": "feed",
         "related": []
       },
@@ -988,7 +988,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.438,
+        "score": 3.084,
         "summary_source": "feed",
         "related": []
       },
@@ -1004,7 +1004,7 @@
         "published": "2026-12-29T09:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.166,
+        "score": 1.943,
         "summary_source": "feed",
         "related": []
       },
@@ -1020,7 +1020,7 @@
         "published": "2026-12-29T09:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.166,
+        "score": 1.943,
         "summary_source": "feed",
         "related": []
       },
@@ -1036,7 +1036,7 @@
         "published": "2026-12-29T09:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.166,
+        "score": 1.943,
         "summary_source": "feed",
         "related": []
       },
@@ -1052,7 +1052,7 @@
         "published": "2026-12-29T05:30:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.005,
+        "score": 1.799,
         "summary_source": "feed",
         "related": []
       }
@@ -1070,7 +1070,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.576,
+        "score": 1.414,
         "summary_source": "feed",
         "related": []
       },
@@ -1086,7 +1086,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.576,
+        "score": 1.414,
         "summary_source": "feed",
         "related": []
       },
@@ -1102,7 +1102,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.993,
+        "score": 0.891,
         "summary_source": "feed",
         "related": []
       },
@@ -1118,7 +1118,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.993,
+        "score": 0.891,
         "summary_source": "feed",
         "related": []
       },
@@ -1134,7 +1134,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.149,
+        "score": 0.134,
         "summary_source": "feed",
         "related": []
       },
@@ -1150,7 +1150,7 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.148,
+        "score": 0.132,
         "summary_source": "feed",
         "related": []
       },
@@ -1166,7 +1166,7 @@
         "published": "2026-12-23T01:50:01Z",
         "first_seen": "2026-12-23T01:50:01Z",
         "importance": null,
-        "score": 0.117,
+        "score": 0.105,
         "summary_source": "feed",
         "related": []
       },
@@ -1182,12 +1182,28 @@
         "published": "2026-12-22T17:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.099,
+        "score": 0.088,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Robotics": [
+      {
+        "id": "8da1cdcbe43b",
+        "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+        "summary": "Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor.",
+        "why_it_matters": "",
+        "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+        "source": "The Robot Report",
+        "type": "news",
+        "sector": "Robotics",
+        "published": "2026-12-30T21:19:04Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.872,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "44c0ae070729",
         "title": "10 robotics funding deals worth more than $1B in 2026",
@@ -1200,7 +1216,7 @@
         "published": "2026-12-29T22:19:22Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.773,
+        "score": 2.487,
         "summary_source": "feed",
         "related": []
       },
@@ -1216,7 +1232,7 @@
         "published": "2026-12-28T20:03:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.672,
+        "score": 1.5,
         "summary_source": "feed",
         "related": []
       },
@@ -1232,7 +1248,7 @@
         "published": "2026-12-28T17:04:21Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.579,
+        "score": 1.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1248,7 +1264,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.576,
+        "score": 1.414,
         "summary_source": "feed",
         "related": []
       },
@@ -1264,7 +1280,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.576,
+        "score": 1.414,
         "summary_source": "feed",
         "related": []
       },
@@ -1280,7 +1296,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.993,
+        "score": 0.891,
         "summary_source": "feed",
         "related": []
       },
@@ -1296,23 +1312,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.993,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "137c747a13dc",
-        "title": "Video Friday: Happy Robot Holidays 2026!",
-        "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months.",
-        "why_it_matters": "",
-        "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
-        "source": "IEEE Spectrum Robotics",
-        "type": "news",
-        "sector": "Robotics",
-        "published": "2026-12-25T17:00:02Z",
-        "first_seen": "2026-12-25T22:14:33Z",
-        "importance": null,
-        "score": 0.394,
+        "score": 0.891,
         "summary_source": "feed",
         "related": []
       }
@@ -1330,7 +1330,7 @@
         "published": "2026-12-30T16:52:49Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.963,
+        "score": 3.555,
         "summary_source": "feed",
         "related": []
       },
@@ -1346,7 +1346,7 @@
         "published": "2026-12-29T17:27:16Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.524,
+        "score": 2.264,
         "summary_source": "feed",
         "related": []
       },
@@ -1362,7 +1362,7 @@
         "published": "2026-12-29T17:26:53Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.524,
+        "score": 2.264,
         "summary_source": "feed",
         "related": []
       },
@@ -1378,7 +1378,7 @@
         "published": "2026-12-28T17:31:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.592,
+        "score": 1.428,
         "summary_source": "feed",
         "related": []
       },
@@ -1394,7 +1394,7 @@
         "published": "2026-12-27T11:48:05Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 0.899,
+        "score": 0.806,
         "summary_source": "feed",
         "related": []
       },
@@ -1410,7 +1410,7 @@
         "published": "2026-12-26T13:46:05Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 0.588,
+        "score": 0.527,
         "summary_source": "feed",
         "related": []
       },
@@ -1426,7 +1426,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.394,
+        "score": 0.354,
         "summary_source": "feed",
         "related": []
       },
@@ -1442,7 +1442,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 0.25,
+        "score": 0.224,
         "summary_source": "feed",
         "related": []
       }
@@ -1460,7 +1460,7 @@
         "published": "2026-12-30T12:00:35Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.609,
+        "score": 3.237,
         "summary_source": "feed",
         "related": []
       },
@@ -1476,7 +1476,7 @@
         "published": "2026-12-29T23:23:56Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 2.831,
+        "score": 2.539,
         "summary_source": "feed",
         "related": []
       },
@@ -1492,7 +1492,7 @@
         "published": "2026-12-29T19:44:30Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.638,
+        "score": 2.366,
         "summary_source": "feed",
         "related": []
       },
@@ -1508,7 +1508,7 @@
         "published": "2026-12-29T12:00:23Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 2.273,
+        "score": 2.039,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,7 +1524,7 @@
         "published": "2026-12-28T12:00:34Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.432,
+        "score": 1.284,
         "summary_source": "feed",
         "related": []
       },
@@ -1540,7 +1540,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.142,
+        "score": 0.127,
         "summary_source": "feed",
         "related": []
       },
@@ -1556,7 +1556,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.09,
+        "score": 0.08,
         "summary_source": "feed",
         "related": []
       },
@@ -1572,7 +1572,7 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.068,
+        "score": 0.061,
         "summary_source": "feed",
         "related": []
       }
@@ -1590,7 +1590,7 @@
         "published": "2026-12-30T17:00:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.972,
+        "score": 3.563,
         "summary_source": "feed",
         "related": []
       },
@@ -1606,7 +1606,7 @@
         "published": "2026-12-30T16:00:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.897,
+        "score": 3.495,
         "summary_source": "feed",
         "related": []
       },
@@ -1622,7 +1622,7 @@
         "published": "2026-12-30T15:00:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.822,
+        "score": 3.429,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,7 +1638,7 @@
         "published": "2026-12-30T14:49:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.809,
+        "score": 3.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1654,7 +1654,7 @@
         "published": "2026-12-30T11:00:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.539,
+        "score": 3.174,
         "summary_source": "feed",
         "related": []
       },
@@ -1670,7 +1670,7 @@
         "published": "2026-12-30T09:00:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.405,
+        "score": 3.054,
         "summary_source": "feed",
         "related": []
       },
@@ -1686,7 +1686,7 @@
         "published": "2026-12-30T07:52:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 3.332,
+        "score": 2.989,
         "summary_source": "feed",
         "related": []
       },
@@ -1702,12 +1702,76 @@
         "published": "2026-12-29T18:06:00Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 2.556,
+        "score": 2.293,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "5db412f0e26b",
+        "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+        "summary": "Raphael Satter / Reuters : The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards — The US National Security Agency on Wednesday publicly identified the set of cryptographic…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261230/p32",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-30T22:30:00Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.565,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "eea992b5432e",
+        "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
+        "summary": "Nate Silver / Silver Bulletin : The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences — Few people outside the bubble want the world the AI labs are promising, even if…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261230/p31",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-30T22:10:00Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.542,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "801b9455dba7",
+        "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
+        "summary": "Sangmi Cha / Bloomberg : Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 — Two Chinese chip suppliers capped Hong Kong's biggest year for initial public offerings…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261230/p30",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-30T21:00:12Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.464,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "c5dba63ecbbd",
+        "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+        "summary": "A.J.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261230/p29",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-30T19:05:00Z",
+        "first_seen": "2026-12-30T23:00:23Z",
+        "importance": null,
+        "score": 3.338,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "e8f382d65cfe",
         "title": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
@@ -1720,7 +1784,7 @@
         "published": "2026-12-30T17:05:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.581,
+        "score": 3.212,
         "summary_source": "feed",
         "related": []
       },
@@ -1736,7 +1800,7 @@
         "published": "2026-12-30T16:40:04Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.552,
+        "score": 3.186,
         "summary_source": "feed",
         "related": []
       },
@@ -1752,7 +1816,7 @@
         "published": "2026-12-30T15:45:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.49,
+        "score": 3.131,
         "summary_source": "feed",
         "related": []
       },
@@ -1768,83 +1832,35 @@
         "published": "2026-12-30T15:35:02Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 3.479,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "b039842dc27e",
-        "title": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more (Sara Fischer/Axios)",
-        "summary": "Sara Fischer / Axios : Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more — Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261230/p24",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-30T14:35:01Z",
-        "first_seen": "2026-12-30T17:21:32Z",
-        "importance": null,
-        "score": 3.413,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e9b9d2c32067",
-        "title": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
-        "summary": "The Information : Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development — When Intel CEO Lip-Bu Tan was interviewed on stage last month by investor Gavin Baker, Tan talked about…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261230/p23",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-30T14:25:02Z",
-        "first_seen": "2026-12-30T17:21:32Z",
-        "importance": null,
-        "score": 3.402,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "dafda56354d7",
-        "title": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
-        "summary": "glib*hit : Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password — For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261229/p19",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-29T21:50:00Z",
-        "first_seen": "2026-12-29T22:53:59Z",
-        "importance": null,
-        "score": 3.222,
-        "summary_source": "feed",
-        "related": [
-          {
-            "source": "Hacker News",
-            "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-            "title": "A 26-year-old glibc bug that gives you root without a password"
-          }
-        ]
-      },
-      {
-        "id": "a444bfbb9394",
-        "title": "How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs (Sune Engel Rasmussen/Wall Street Journal)",
-        "summary": "Sune Engel Rasmussen / Wall Street Journal : How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs — Teenage hit men and freelancers are being recruited via social networks for…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261230/p11",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-30T08:15:01Z",
-        "first_seen": "2026-12-30T08:44:49Z",
-        "importance": null,
-        "score": 3.021,
+        "score": 3.121,
         "summary_source": "feed",
         "related": []
       }
     ]
   },
   "emerging": [
+    {
+      "term": "questions",
+      "sources": 4,
+      "sectors": 3,
+      "ids": [
+        "d357ac8e6a75",
+        "52e4c13e53d3",
+        "3aa665dc483a"
+      ],
+      "score": 7.0
+    },
+    {
+      "term": "memory",
+      "sources": 4,
+      "sectors": 4,
+      "ids": [
+        "8dead8f92eba",
+        "8da1cdcbe43b",
+        "870ee738b653"
+      ],
+      "score": 5.6
+    },
     {
       "term": "earth",
       "sources": 3,
@@ -1853,6 +1869,17 @@
         "816cdda155af",
         "5e155c950452",
         "f05cdd6022d6"
+      ],
+      "score": 5.25
+    },
+    {
+      "term": "labs",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "816cdda155af",
+        "758d79d3431c",
+        "eea992b5432e"
       ],
       "score": 5.25
     },
@@ -1868,67 +1895,37 @@
       "score": 5.25
     },
     {
-      "term": "questions",
+      "term": "management",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "d357ac8e6a75",
-        "3aa665dc483a",
-        "a9f5c0b3d5ae"
+        "83d1c648e89b",
+        "859b2866eff4",
+        "3d1353e3ef9c"
       ],
-      "score": 5.25
+      "score": 4.04
     },
     {
-      "term": "services like",
-      "sources": 2,
+      "term": "engineers",
+      "sources": 3,
       "sectors": 2,
-      "ids": [
-        "734ea6287e54",
-        "a444bfbb9394"
-      ],
-      "score": 5.0
-    },
-    {
-      "term": "process",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "5e22b997bcec",
-        "3db89c1c873f",
-        "0c2e1a7decc8"
-      ],
-      "score": 4.77
-    },
-    {
-      "term": "chip",
-      "sources": 4,
-      "sectors": 3,
       "ids": [
         "3aa665dc483a",
-        "df37b060d4fe",
-        "80c9622f4952"
+        "af087f82a75c",
+        "6b8f37d77112"
       ],
-      "score": 4.67
+      "score": 3.5
     },
     {
-      "term": "lets",
+      "term": "outside",
       "sources": 3,
-      "sectors": 2,
+      "sectors": 3,
       "ids": [
-        "734ea6287e54",
-        "dafda56354d7"
+        "52e4c13e53d3",
+        "5af52afdd26c",
+        "eea992b5432e"
       ],
-      "score": 4.67
-    },
-    {
-      "term": "digital twin",
-      "sources": 2,
-      "sectors": 2,
-      "ids": [
-        "5e22b997bcec",
-        "ee7132c9653e"
-      ],
-      "score": 4.38
+      "score": 3.5
     }
   ],
   "stock_watch": [],
@@ -2208,7 +2205,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 31,
+      "new_items": 15,
       "summarised": 0
     }
   },
