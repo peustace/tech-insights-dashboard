@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2026-12-31T17:34:26Z",
-  "last_updated": "2026-12-31 17:34 UTC",
+  "generated_at": "2026-12-31T22:53:27Z",
+  "last_updated": "2026-12-31 22:53 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -10,86 +10,86 @@
   ],
   "notices": [
     "AI summaries are unavailable this run; showing feed text instead.",
-    "10 feed(s) returned no items; see Feed status at the bottom of the page."
+    "9 feed(s) returned no items; see Feed status at the bottom of the page."
   ],
   "top_stories": [
     {
-      "id": "9dc16062ccbe",
-      "title": "Dutch Court Bans Meta Smart Glasses",
-      "summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+      "id": "b307ad830413",
+      "title": "Is your organization ready for robots?",
+      "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report.",
       "why_it_matters": "",
-      "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
-      "source": "Schneier on Security",
+      "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+      "source": "The Robot Report",
       "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2026-12-31T17:03:09Z",
-      "first_seen": "2026-12-31T17:34:26Z",
+      "sector": "Robotics",
+      "published": "2026-12-31T21:14:21Z",
+      "first_seen": "2026-12-31T22:53:27Z",
       "importance": null,
-      "score": 3.96,
+      "score": 3.875,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "0be70461b58f",
-      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
-      "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a working staging version in just one week and shipping to production in three months. By Sergio De Simone",
+      "id": "3f2130078ffe",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/",
-      "source": "InfoQ",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2026-12-31T17:00:00Z",
-      "first_seen": "2026-12-31T17:34:26Z",
-      "importance": null,
-      "score": 3.956,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "c60533914256",
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
-      "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "source": "BleepingComputer",
       "type": "news",
       "sector": "CyberSecurity",
-      "published": "2026-12-31T16:14:11Z",
-      "first_seen": "2026-12-31T17:34:26Z",
+      "published": "2026-12-31T20:56:54Z",
+      "first_seen": "2026-12-31T22:53:27Z",
       "importance": null,
-      "score": 3.898,
+      "score": 3.853,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "58ba3e62f164",
-      "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
-      "summary": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027.",
+      "id": "4d9f375b8a5f",
+      "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+      "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in.",
       "why_it_matters": "",
-      "link": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+      "link": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
       "source": "CleanTechnica",
       "type": "news",
       "sector": "Renewables",
-      "published": "2026-12-31T15:59:45Z",
-      "first_seen": "2026-12-31T17:34:26Z",
+      "published": "2026-12-31T20:38:01Z",
+      "first_seen": "2026-12-31T22:53:27Z",
       "importance": null,
-      "score": 3.88,
+      "score": 3.83,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "b80b4680043a",
-      "title": "2026 in Review: Readers’ Top 10 Articles",
-      "summary": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition.",
+      "id": "be7ed4820426",
+      "title": "Trump & Congress Ban Chinese Cars in USA",
+      "summary": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition.",
       "why_it_matters": "",
-      "link": "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+      "link": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2026-12-31T20:32:17Z",
+      "first_seen": "2026-12-31T22:53:27Z",
+      "importance": null,
+      "score": 3.823,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "8451fc712ff8",
+      "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+      "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.",
+      "why_it_matters": "",
+      "link": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
       "source": "EE Times",
       "type": "news",
       "sector": "Semiconductors",
-      "published": "2026-12-31T15:39:42Z",
-      "first_seen": "2026-12-31T17:34:26Z",
+      "published": "2026-12-31T20:00:00Z",
+      "first_seen": "2026-12-31T22:53:27Z",
       "importance": null,
-      "score": 3.855,
+      "score": 3.783,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.884,
+        "score": 1.701,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.884,
+        "score": 1.701,
         "summary_source": "feed",
         "related": []
       },
@@ -140,8 +140,24 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.884,
+        "score": 1.701,
         "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "c33987d0635f",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://huggingface.co/blog/agentic-resource-discovery",
+        "source": "Hugging Face",
+        "type": "news",
+        "sector": "AI",
+        "published": "2026-12-30T00:00:00Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 1.622,
+        "summary_source": "none",
         "related": []
       },
       {
@@ -156,7 +172,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.187,
+        "score": 1.071,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +188,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.187,
+        "score": 1.071,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +204,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.187,
+        "score": 1.071,
         "summary_source": "feed",
         "related": []
       },
@@ -204,28 +220,28 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.748,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5a4f5c6d678c",
-        "title": "Penelope Chess: Two Paths to Victory",
-        "summary": "Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.41516",
-        "source": "arXiv cs.AI",
-        "type": "paper",
-        "sector": "AI",
-        "published": "2026-12-29T05:00:00Z",
-        "first_seen": "2026-12-29T14:03:20Z",
-        "importance": null,
-        "score": 0.748,
+        "score": 0.675,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Semiconductors": [
+      {
+        "id": "8451fc712ff8",
+        "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+        "summary": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy.",
+        "why_it_matters": "",
+        "link": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+        "source": "EE Times",
+        "type": "news",
+        "sector": "Semiconductors",
+        "published": "2026-12-31T20:00:00Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.783,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "b80b4680043a",
         "title": "2026 in Review: Readers’ Top 10 Articles",
@@ -238,7 +254,7 @@
         "published": "2026-12-31T15:39:42Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.855,
+        "score": 3.48,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +270,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.424,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +286,7 @@
         "published": "2026-12-31T08:01:40Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 3.328,
+        "score": 3.005,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +302,7 @@
         "published": "2026-12-30T18:00:00Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 2.541,
+        "score": 2.293,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +318,7 @@
         "published": "2026-12-30T11:03:30Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.223,
+        "score": 2.006,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +334,7 @@
         "published": "2026-12-30T08:01:20Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 2.097,
+        "score": 1.893,
         "summary_source": "feed",
         "related": []
       },
@@ -334,23 +350,7 @@
         "published": "2026-12-29T20:37:53Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.684,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "83d1c648e89b",
-        "title": "Enabling Next-Generation Industrial Robotics",
-        "summary": "This webinar delves into system-level design strategies for modern industrial robotics, emphasizing sensing, motion control, and power management.",
-        "why_it_matters": "",
-        "link": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
-        "source": "EE Times",
-        "type": "news",
-        "sector": "Semiconductors",
-        "published": "2026-12-29T20:15:18Z",
-        "first_seen": "2026-12-29T22:53:59Z",
-        "importance": null,
-        "score": 1.671,
+        "score": 1.52,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-31T12:35:26Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.634,
+        "score": 3.28,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-31T12:14:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.61,
+        "score": 3.259,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-31T12:04:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.598,
+        "score": 3.248,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-31T11:50:52Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.582,
+        "score": 3.234,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2026-12-31T01:12:07Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 2.918,
+        "score": 2.634,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2026-12-30T23:46:44Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 2.84,
+        "score": 2.563,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.884,
+        "score": 1.701,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,28 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.884,
+        "score": 1.701,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "3f2130078ffe",
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2026-12-31T20:56:54Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.853,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "9dc16062ccbe",
         "title": "Dutch Court Bans Meta Smart Glasses",
@@ -498,7 +514,7 @@
         "published": "2026-12-31T17:03:09Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.96,
+        "score": 3.575,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +530,7 @@
         "published": "2026-12-31T16:14:11Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.898,
+        "score": 3.519,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +546,7 @@
         "published": "2026-12-31T15:49:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.868,
+        "score": 3.492,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +562,7 @@
         "published": "2026-12-31T14:45:30Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.789,
+        "score": 3.42,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +578,7 @@
         "published": "2026-12-31T08:15:23Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 3.343,
+        "score": 3.018,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +594,7 @@
         "published": "2026-12-30T22:47:28Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 2.786,
+        "score": 2.515,
         "summary_source": "feed",
         "related": []
       },
@@ -594,23 +610,7 @@
         "published": "2026-12-30T16:31:42Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.47,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e3b618320399",
-        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-        "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-30T15:26:18Z",
-        "first_seen": "2026-12-30T17:21:32Z",
-        "importance": null,
-        "score": 2.418,
+        "score": 2.229,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.062,
+        "score": 0.056,
         "summary_source": "feed",
         "related": []
       },
@@ -644,12 +644,76 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.059,
+        "score": 0.054,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "4d9f375b8a5f",
+        "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+        "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-31T20:38:01Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.83,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "be7ed4820426",
+        "title": "Trump & Congress Ban Chinese Cars in USA",
+        "summary": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-31T20:32:17Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.823,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1bed7632f9b5",
+        "title": "Sans AI Type Face Is AI Resistant",
+        "summary": "AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are!",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-31T19:08:05Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.721,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "84ecf5f5df9a",
+        "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
+        "summary": "Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans’ increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact that much of the population is still very uninformed and inexperienced when it comes to…",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2026-12-31T18:36:38Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.684,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "58ba3e62f164",
         "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
@@ -662,7 +726,7 @@
         "published": "2026-12-31T15:59:45Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.88,
+        "score": 3.503,
         "summary_source": "feed",
         "related": []
       },
@@ -678,7 +742,7 @@
         "published": "2026-12-31T15:08:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.817,
+        "score": 3.446,
         "summary_source": "feed",
         "related": []
       },
@@ -694,7 +758,7 @@
         "published": "2026-12-31T03:59:44Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 3.08,
+        "score": 2.78,
         "summary_source": "feed",
         "related": []
       },
@@ -710,71 +774,7 @@
         "published": "2026-12-31T02:55:40Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 3.017,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "e0d3826c0671",
-        "title": "NHTSA Delivers A Surprise Holiday Gift To Tesla",
-        "summary": "The NHTSA has just expanded its investigation into Tesla door handle malfunctions to cover all models and all years.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/30/tesla-door-handles-nhtsa-investigation-spacex-grok-elon-musk-congress/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-31T01:33:40Z",
-        "first_seen": "2026-12-31T08:41:08Z",
-        "importance": null,
-        "score": 2.939,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "49187913e0c8",
-        "title": "PowerStead Heads to Virginia to Help Cut Electric Bills Under Jan. 1 Plug-in Solar Law",
-        "summary": "The veteran-owned company is developing solar kits for sunny balconies, decks, patios and yards ARLINGTON, Virginia — PowerStead Energy plans to bring its plug-in solar kits to Virginia as a new state law makes it simpler for homeowners and eligible renters to generate some of…",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-31T01:10:40Z",
-        "first_seen": "2026-12-31T08:41:08Z",
-        "importance": null,
-        "score": 2.917,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "75b3e4b82eef",
-        "title": "XPENG’S 100,000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway’s First G9L",
-        "summary": "XPENG marked its 100,000th overseas vehicle delivery of 2026 in Norway, the company’s first overseas market and the starting point of its international expansion.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/30/xpengs-100000th-overseas-delivery-of-2026-sees-a-returning-customer-take-home-norways-first-g9l/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-30T22:01:56Z",
-        "first_seen": "2026-12-30T23:00:23Z",
-        "importance": null,
-        "score": 2.746,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4423fe74b597",
-        "title": "Tech Development at Toyota: Robotics & Factory Automation",
-        "summary": "When you think of Japan, robots often come to mind because the country has been at the forefront of developing humanoid robots that were highly publicized around the world.",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-30T20:51:41Z",
-        "first_seen": "2026-12-30T23:00:23Z",
-        "importance": null,
-        "score": 2.684,
+        "score": 2.724,
         "summary_source": "feed",
         "related": []
       }
@@ -792,7 +792,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.129,
+        "score": 0.116,
         "summary_source": "feed",
         "related": []
       },
@@ -808,7 +808,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.128,
+        "score": 0.116,
         "summary_source": "feed",
         "related": []
       },
@@ -824,7 +824,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.126,
+        "score": 0.114,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +840,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.094,
+        "score": 0.085,
         "summary_source": "feed",
         "related": []
       }
@@ -858,7 +858,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.095,
+        "score": 0.086,
         "summary_source": "feed",
         "related": []
       },
@@ -874,7 +874,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.093,
+        "score": 0.084,
         "summary_source": "feed",
         "related": []
       },
@@ -890,7 +890,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.061,
+        "score": 0.055,
         "summary_source": "feed",
         "related": []
       },
@@ -906,7 +906,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.061,
+        "score": 0.055,
         "summary_source": "feed",
         "related": []
       }
@@ -924,7 +924,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.424,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -940,7 +940,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.424,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -956,7 +956,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.424,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -972,7 +972,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.424,
+        "score": 3.091,
         "summary_source": "feed",
         "related": []
       },
@@ -988,7 +988,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.157,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1004,7 +1004,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.157,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1020,7 +1020,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.157,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1036,7 +1036,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.157,
+        "score": 1.947,
         "summary_source": "feed",
         "related": []
       }
@@ -1054,7 +1054,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.57,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1070,7 +1070,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.57,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1086,7 +1086,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.989,
+        "score": 0.893,
         "summary_source": "feed",
         "related": []
       },
@@ -1102,7 +1102,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.989,
+        "score": 0.893,
         "summary_source": "feed",
         "related": []
       },
@@ -1118,7 +1118,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.623,
+        "score": 0.562,
         "summary_source": "feed",
         "related": []
       },
@@ -1134,7 +1134,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.623,
+        "score": 0.562,
         "summary_source": "feed",
         "related": []
       },
@@ -1150,7 +1150,7 @@
         "published": "2026-12-23T14:30:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.094,
+        "score": 0.084,
         "summary_source": "feed",
         "related": []
       },
@@ -1166,12 +1166,28 @@
         "published": "2026-12-23T14:00:00Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.093,
+        "score": 0.084,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Robotics": [
+      {
+        "id": "b307ad830413",
+        "title": "Is your organization ready for robots?",
+        "summary": "John Healy from Intel joins us this week to highlight the results from Intel's recent Robotics Readiness Gap report.",
+        "why_it_matters": "",
+        "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+        "source": "The Robot Report",
+        "type": "news",
+        "sector": "Robotics",
+        "published": "2026-12-31T21:14:21Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.875,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "8da1cdcbe43b",
         "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
@@ -1184,7 +1200,7 @@
         "published": "2026-12-30T21:19:04Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 2.708,
+        "score": 2.445,
         "summary_source": "feed",
         "related": []
       },
@@ -1200,7 +1216,7 @@
         "published": "2026-12-29T22:19:22Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.739,
+        "score": 1.57,
         "summary_source": "feed",
         "related": []
       },
@@ -1216,7 +1232,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.57,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1232,7 +1248,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.57,
+        "score": 1.417,
         "summary_source": "feed",
         "related": []
       },
@@ -1248,7 +1264,7 @@
         "published": "2026-12-28T20:03:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 1.049,
+        "score": 0.947,
         "summary_source": "feed",
         "related": []
       },
@@ -1264,7 +1280,7 @@
         "published": "2026-12-28T17:04:21Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.99,
+        "score": 0.894,
         "summary_source": "feed",
         "related": []
       },
@@ -1280,23 +1296,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.989,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3db89c1c873f",
-        "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study",
-        "summary": "Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process.",
-        "why_it_matters": "",
-        "link": "https://arxiv.org/abs/2612.45486",
-        "source": "arXiv cs.RO",
-        "type": "paper",
-        "sector": "Robotics",
-        "published": "2026-12-30T05:00:00Z",
-        "first_seen": "2026-12-30T08:44:49Z",
-        "importance": null,
-        "score": 0.989,
+        "score": 0.893,
         "summary_source": "feed",
         "related": []
       }
@@ -1314,7 +1314,7 @@
         "published": "2026-12-30T16:52:49Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.486,
+        "score": 2.244,
         "summary_source": "feed",
         "related": []
       },
@@ -1330,7 +1330,7 @@
         "published": "2026-12-29T17:27:16Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.584,
+        "score": 1.43,
         "summary_source": "feed",
         "related": []
       },
@@ -1346,7 +1346,7 @@
         "published": "2026-12-29T17:26:53Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.584,
+        "score": 1.429,
         "summary_source": "feed",
         "related": []
       },
@@ -1362,7 +1362,7 @@
         "published": "2026-12-28T17:31:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.999,
+        "score": 0.902,
         "summary_source": "feed",
         "related": []
       },
@@ -1378,7 +1378,7 @@
         "published": "2026-12-27T11:48:05Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 0.564,
+        "score": 0.509,
         "summary_source": "feed",
         "related": []
       },
@@ -1394,7 +1394,7 @@
         "published": "2026-12-26T13:46:05Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 0.369,
+        "score": 0.333,
         "summary_source": "feed",
         "related": []
       },
@@ -1410,7 +1410,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.247,
+        "score": 0.223,
         "summary_source": "feed",
         "related": []
       },
@@ -1426,7 +1426,7 @@
         "published": "2026-12-24T17:16:02Z",
         "first_seen": "2026-12-24T22:15:43Z",
         "importance": null,
-        "score": 0.157,
+        "score": 0.141,
         "summary_source": "feed",
         "related": []
       }
@@ -1444,7 +1444,7 @@
         "published": "2026-12-30T12:00:35Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 2.264,
+        "score": 2.044,
         "summary_source": "feed",
         "related": []
       },
@@ -1460,7 +1460,7 @@
         "published": "2026-12-29T23:23:56Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.776,
+        "score": 1.603,
         "summary_source": "feed",
         "related": []
       },
@@ -1476,7 +1476,7 @@
         "published": "2026-12-29T19:44:30Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.655,
+        "score": 1.494,
         "summary_source": "feed",
         "related": []
       },
@@ -1492,7 +1492,7 @@
         "published": "2026-12-29T12:00:23Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 1.426,
+        "score": 1.287,
         "summary_source": "feed",
         "related": []
       },
@@ -1508,7 +1508,7 @@
         "published": "2026-12-28T12:00:34Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.898,
+        "score": 0.811,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,7 +1524,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.089,
+        "score": 0.08,
         "summary_source": "feed",
         "related": []
       },
@@ -1540,7 +1540,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.056,
+        "score": 0.051,
         "summary_source": "feed",
         "related": []
       },
@@ -1556,12 +1556,28 @@
         "published": "2026-12-21T21:41:00Z",
         "first_seen": "2026-12-22T02:55:47Z",
         "importance": null,
-        "score": 0.043,
+        "score": 0.038,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "74569becdbd9",
+        "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+        "summary": "DBTrail has added PostgreSQL support to its open source database reporting tool. Using logical replication, DBTrail maintains a near-real-time copy of production data in Parquet files, queried through DuckDB, and exposes a PostgreSQL-compatible endpoint for reporting tools.",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-31T19:52:00Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.774,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "0be70461b58f",
         "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
@@ -1574,7 +1590,7 @@
         "published": "2026-12-31T17:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.956,
+        "score": 3.571,
         "summary_source": "feed",
         "related": []
       },
@@ -1590,7 +1606,23 @@
         "published": "2026-12-31T15:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.807,
+        "score": 3.436,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "5516ef6b8de0",
+        "title": "Why demand for code is infinite: How AI creates more developer jobs",
+        "summary": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+        "why_it_matters": "",
+        "link": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+        "source": "Stack Overflow Blog",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2026-12-31T15:00:00Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.436,
         "summary_source": "feed",
         "related": []
       },
@@ -1606,7 +1638,7 @@
         "published": "2026-12-31T12:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.593,
+        "score": 3.243,
         "summary_source": "feed",
         "related": []
       },
@@ -1622,7 +1654,7 @@
         "published": "2026-12-31T11:53:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.585,
+        "score": 3.236,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,7 +1670,7 @@
         "published": "2026-12-31T07:07:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 3.271,
+        "score": 2.952,
         "summary_source": "feed",
         "related": []
       },
@@ -1654,44 +1686,108 @@
         "published": "2026-12-31T07:06:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 3.269,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "0c2e1a7decc8",
-        "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
-        "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-30T17:00:00Z",
-        "first_seen": "2026-12-30T17:21:32Z",
-        "importance": null,
-        "score": 2.492,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4b08aab51d9b",
-        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-        "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.",
-        "why_it_matters": "",
-        "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-        "source": "GitHub Blog",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-30T16:00:00Z",
-        "first_seen": "2026-12-30T17:21:32Z",
-        "importance": null,
-        "score": 2.445,
+        "score": 2.951,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "56af86504ce9",
+        "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+        "summary": "Artificial Analysis : Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261231/p22",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-31T21:40:01Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.516,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "e66c6058eb8f",
+        "title": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+        "summary": "Zac Hall / 9to5Mac : Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta — SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261231/p21",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-31T21:20:01Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.494,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "68cd8c7ee4db",
+        "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+        "summary": "SpaceX Super Intelligence : SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks — We're launching Grok 5 in beta, our new frontier model for coding, engineering, and…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261231/p20",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-31T21:02:43Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.474,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "38ccfc1d7360",
+        "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+        "summary": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261231/p19",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-31T20:10:01Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.416,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "276e56424cdc",
+        "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+        "summary": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261231/p18",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-31T19:45:01Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.389,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "4f1e5999bf3d",
+        "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+        "summary": "Andrew Tangel / Wall Street Journal : The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September — Agreement allows U.S. government to own up to 10% of startup Air Space…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/261231/p17",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2026-12-31T19:35:01Z",
+        "first_seen": "2026-12-31T22:53:27Z",
+        "importance": null,
+        "score": 3.378,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "98719750864b",
         "title": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
@@ -1704,7 +1800,7 @@
         "published": "2026-12-31T16:25:03Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.521,
+        "score": 3.178,
         "summary_source": "feed",
         "related": []
       },
@@ -1720,131 +1816,13 @@
         "published": "2026-12-31T15:20:02Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 3.448,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1006509e0b98",
-        "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
-        "summary": "Christopher Otts / Wall Street Journal : Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots — Auto dealers find themselves pitted against AI bots that can't be worn down by…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261231/p9",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-31T12:25:01Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 3.26,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "f4e1593577c4",
-        "title": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
-        "summary": "Marcus Mendes / 9to5Mac : 37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products — 37signals today confirmed that someone accessed details from about 76,000 accounts across…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261231/p8",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-31T11:25:00Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 3.198,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c40bf3c44fd6",
-        "title": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
-        "summary": "David Bellamy / @davidrbellamy : Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more — I had already stopped using Claude, but I just found a third-party fraud tracker…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261231/p7",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-31T10:45:01Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 3.157,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "6d615ffa3a83",
-        "title": "ChatGPT Desktop uploads local code with training and analytics off",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-31T15:01:25Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 3.047,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "055c7e059c5e",
-        "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
-        "summary": "Tim Bradshaw / Financial Times : OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261231/p6",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-31T07:35:01Z",
-        "first_seen": "2026-12-31T08:41:08Z",
-        "importance": null,
-        "score": 2.97,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "d39357558e34",
-        "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
-        "summary": "Soulless : Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better — 14.3 million monthly listeners in June. 4.9 million in December.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/261231/p5",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2026-12-31T06:45:01Z",
-        "first_seen": "2026-12-31T08:41:08Z",
-        "importance": null,
-        "score": 2.923,
+        "score": 3.113,
         "summary_source": "feed",
         "related": []
       }
     ]
   },
   "emerging": [
-    {
-      "term": "support",
-      "sources": 4,
-      "sectors": 4,
-      "ids": [
-        "c3bd10f2578e",
-        "e3b618320399",
-        "955361715cc9"
-      ],
-      "score": 7.0
-    },
-    {
-      "term": "readers",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "b80b4680043a",
-        "19a48134eadf",
-        "4b08aab51d9b"
-      ],
-      "score": 5.83
-    },
     {
       "term": "earlier",
       "sources": 3,
@@ -1857,24 +1835,23 @@
       "score": 5.25
     },
     {
-      "term": "physical",
-      "sources": 4,
-      "sectors": 4,
+      "term": "u.s government",
+      "sources": 2,
+      "sectors": 2,
       "ids": [
-        "52e4c13e53d3",
-        "cdbcfdd2abc0",
-        "8da1cdcbe43b"
+        "ec1d49705961",
+        "4f1e5999bf3d"
       ],
-      "score": 4.94
+      "score": 5.0
     },
     {
-      "term": "migration",
+      "term": "acquisitions",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "ec1d49705961",
-        "9db18186924e",
-        "0c2e1a7decc8"
+        "8451fc712ff8",
+        "5fdb0741b345",
+        "d4966ce37e3f"
       ],
       "score": 4.77
     },
@@ -1888,6 +1865,17 @@
         "66601333397d"
       ],
       "score": 4.77
+    },
+    {
+      "term": "demand",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "ace2e08ee0b0",
+        "021ed3c972ab",
+        "5516ef6b8de0"
+      ],
+      "score": 4.38
     },
     {
       "term": "ground",
@@ -1910,6 +1898,17 @@
         "98719750864b"
       ],
       "score": 4.38
+    },
+    {
+      "term": "support",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "c3bd10f2578e",
+        "955361715cc9",
+        "74569becdbd9"
+      ],
+      "score": 4.38
     }
   ],
   "stock_watch": [],
@@ -1921,8 +1920,8 @@
         "sector": "AI",
         "source": "Hugging Face",
         "url": "https://huggingface.co/blog/feed.xml",
-        "status": "empty",
-        "entries": 0,
+        "status": "ok",
+        "entries": 1,
         "error": null
       },
       {
@@ -2189,7 +2188,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 31,
+      "new_items": 20,
       "summarised": 0
     }
   }
