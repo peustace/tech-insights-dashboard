@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2027-01-01T17:48:09Z",
-  "last_updated": "2027-01-01 17:48 UTC",
+  "generated_at": "2027-01-01T22:57:03Z",
+  "last_updated": "2027-01-01 22:57 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,6 +14,38 @@
   ],
   "top_stories": [
     {
+      "id": "9d92ef47711c",
+      "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+      "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.",
+      "why_it_matters": "",
+      "link": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+      "source": "Schneier on Security",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2027-01-01T22:01:41Z",
+      "first_seen": "2027-01-01T22:57:03Z",
+      "importance": null,
+      "score": 3.93,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "4a6ffaf206e0",
+      "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+      "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No.",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2027-01-01T21:30:18Z",
+      "first_seen": "2027-01-01T22:57:03Z",
+      "importance": null,
+      "score": 3.89,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
       "id": "cc8b09c75027",
       "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
       "summary": "The US Army is taking another step on its journey into all-electric solar powered un-crewed aircraft, with the Air Force, Navy, and Marine Corps also on board with zero emission flight.",
@@ -25,71 +57,39 @@
       "published": "2027-01-01T17:38:24Z",
       "first_seen": "2027-01-01T17:48:09Z",
       "importance": null,
-      "score": 3.987,
+      "score": 3.611,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "2abe97358c23",
-      "title": "No Dumb Questions: What is an MCP server and why do I care?",
-      "summary": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask.",
+      "id": "1724663cefe8",
+      "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "summary": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in…",
       "why_it_matters": "",
-      "link": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
-      "source": "Stack Overflow Blog",
-      "type": "news",
-      "sector": "Developer Tools",
-      "published": "2027-01-01T15:00:00Z",
-      "first_seen": "2027-01-01T17:48:09Z",
+      "link": "https://www.techmeme.com/270101/p14",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2027-01-01T22:10:01Z",
+      "first_seen": "2027-01-01T22:57:03Z",
       "importance": null,
-      "score": 3.79,
+      "score": 3.546,
       "summary_source": "feed",
       "related": []
     },
     {
-      "id": "312d2491e937",
-      "title": "How batteries changed California’s grid",
-      "summary": "A conversation with David Hothschild and Siva Gunda of the California Energy Commission.",
+      "id": "eaa582d4902a",
+      "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+      "summary": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our…",
       "why_it_matters": "",
-      "link": "https://www.volts.wtf/p/how-batteries-changed-californias",
-      "source": "Volts",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2027-01-01T14:01:51Z",
-      "first_seen": "2027-01-01T17:48:09Z",
+      "link": "https://www.techmeme.com/270101/p13",
+      "source": "Techmeme",
+      "type": "community",
+      "sector": "Breaking",
+      "published": "2027-01-01T20:45:45Z",
+      "first_seen": "2027-01-01T22:57:03Z",
       "importance": null,
-      "score": 3.72,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "3801bec00be9",
-      "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap",
-      "summary": "Connected systems now outlast the chips inside them. Why obsolescence planning starts at design.",
-      "why_it_matters": "",
-      "link": "https://www.eetimes.com/long-life-systems-short-life-silicon-closing-the-obsolescence-gap/",
-      "source": "EE Times",
-      "type": "news",
-      "sector": "Semiconductors",
-      "published": "2027-01-01T14:00:00Z",
-      "first_seen": "2027-01-01T17:48:09Z",
-      "importance": null,
-      "score": 3.718,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "2df29101dd33",
-      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
-      "why_it_matters": "",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-      "source": "BleepingComputer",
-      "type": "news",
-      "sector": "CyberSecurity",
-      "published": "2027-01-01T13:31:39Z",
-      "first_seen": "2027-01-01T17:48:09Z",
-      "importance": null,
-      "score": 3.684,
+      "score": 3.451,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.876,
+        "score": 1.699,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.876,
+        "score": 1.699,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.876,
+        "score": 1.699,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.182,
+        "score": 1.07,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.182,
+        "score": 1.07,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.182,
+        "score": 1.07,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-30T00:00:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 1.127,
+        "score": 1.02,
         "summary_source": "none",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.744,
+        "score": 0.674,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2027-01-01T14:00:00Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.718,
+        "score": 3.367,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2027-01-01T13:00:00Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.647,
+        "score": 3.303,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-31T20:00:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.629,
+        "score": 2.381,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-31T15:39:42Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.418,
+        "score": 2.19,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.148,
+        "score": 1.945,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-31T08:01:40Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 2.088,
+        "score": 1.891,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-30T18:00:00Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 1.593,
+        "score": 1.443,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-12-30T11:03:30Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.394,
+        "score": 1.263,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-31T12:35:26Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.279,
+        "score": 2.064,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-31T12:14:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.264,
+        "score": 2.051,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-31T12:04:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.257,
+        "score": 2.044,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-31T11:50:52Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.247,
+        "score": 2.035,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.876,
+        "score": 1.699,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.876,
+        "score": 1.699,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.876,
+        "score": 1.699,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,28 @@
         "published": "2026-12-31T01:12:07Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.83,
+        "score": 1.658,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "9d92ef47711c",
+        "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+        "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.",
+        "why_it_matters": "",
+        "link": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+        "source": "Schneier on Security",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2027-01-01T22:01:41Z",
+        "first_seen": "2027-01-01T22:57:03Z",
+        "importance": null,
+        "score": 3.93,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "2df29101dd33",
         "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -498,7 +514,7 @@
         "published": "2027-01-01T13:31:39Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.684,
+        "score": 3.336,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +530,7 @@
         "published": "2026-12-31T20:56:54Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.677,
+        "score": 2.425,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +546,7 @@
         "published": "2026-12-31T17:03:09Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.484,
+        "score": 2.249,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +562,7 @@
         "published": "2026-12-31T16:14:11Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.445,
+        "score": 2.214,
         "summary_source": "feed",
         "related": []
       },
@@ -562,7 +578,7 @@
         "published": "2026-12-31T15:49:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.426,
+        "score": 2.197,
         "summary_source": "feed",
         "related": []
       },
@@ -578,7 +594,7 @@
         "published": "2026-12-31T14:45:30Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.376,
+        "score": 2.152,
         "summary_source": "feed",
         "related": []
       },
@@ -594,23 +610,7 @@
         "published": "2026-12-31T08:15:23Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 2.097,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "758d79d3431c",
-        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-30T22:47:28Z",
-        "first_seen": "2026-12-30T23:00:23Z",
-        "importance": null,
-        "score": 1.747,
+        "score": 1.899,
         "summary_source": "feed",
         "related": []
       }
@@ -628,7 +628,7 @@
         "published": "2026-12-22T17:24:28Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.039,
+        "score": 0.035,
         "summary_source": "feed",
         "related": []
       },
@@ -644,12 +644,28 @@
         "published": "2026-12-22T15:00:00Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.037,
+        "score": 0.034,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Renewables": [
+      {
+        "id": "4a6ffaf206e0",
+        "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+        "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2027-01-01T21:30:18Z",
+        "first_seen": "2027-01-01T22:57:03Z",
+        "importance": null,
+        "score": 3.89,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "cc8b09c75027",
         "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
@@ -662,7 +678,7 @@
         "published": "2027-01-01T17:38:24Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.987,
+        "score": 3.611,
         "summary_source": "feed",
         "related": []
       },
@@ -678,7 +694,7 @@
         "published": "2027-01-01T14:01:51Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.72,
+        "score": 3.369,
         "summary_source": "feed",
         "related": []
       },
@@ -694,7 +710,7 @@
         "published": "2027-01-01T12:38:12Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.621,
+        "score": 3.28,
         "summary_source": "feed",
         "related": []
       },
@@ -710,7 +726,7 @@
         "published": "2027-01-01T02:33:52Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 2.983,
+        "score": 2.701,
         "summary_source": "feed",
         "related": []
       },
@@ -726,7 +742,7 @@
         "published": "2026-12-31T20:38:01Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.661,
+        "score": 2.41,
         "summary_source": "feed",
         "related": []
       },
@@ -742,7 +758,7 @@
         "published": "2026-12-31T20:32:17Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.656,
+        "score": 2.405,
         "summary_source": "feed",
         "related": []
       },
@@ -758,23 +774,7 @@
         "published": "2026-12-31T19:08:05Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.585,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "84ecf5f5df9a",
-        "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
-        "summary": "Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans’ increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact that much of the population is still very uninformed and inexperienced when it comes to…",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2026-12-31T18:36:38Z",
-        "first_seen": "2026-12-31T22:53:27Z",
-        "importance": null,
-        "score": 2.559,
+        "score": 2.341,
         "summary_source": "feed",
         "related": []
       }
@@ -792,7 +792,7 @@
         "published": "2027-01-01T06:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 3.187,
+        "score": 2.886,
         "summary_source": "feed",
         "related": []
       },
@@ -808,7 +808,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.081,
+        "score": 0.073,
         "summary_source": "feed",
         "related": []
       },
@@ -824,7 +824,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.081,
+        "score": 0.073,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +840,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.079,
+        "score": 0.072,
         "summary_source": "feed",
         "related": []
       },
@@ -856,7 +856,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.059,
+        "score": 0.054,
         "summary_source": "feed",
         "related": []
       }
@@ -874,7 +874,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.06,
+        "score": 0.054,
         "summary_source": "feed",
         "related": []
       },
@@ -890,7 +890,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.059,
+        "score": 0.053,
         "summary_source": "feed",
         "related": []
       },
@@ -906,7 +906,7 @@
         "published": "2026-12-22T16:31:18Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.038,
+        "score": 0.035,
         "summary_source": "feed",
         "related": []
       },
@@ -922,7 +922,7 @@
         "published": "2026-12-22T16:22:40Z",
         "first_seen": "2026-12-22T20:03:52Z",
         "importance": null,
-        "score": 0.038,
+        "score": 0.035,
         "summary_source": "feed",
         "related": []
       }
@@ -940,7 +940,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.148,
+        "score": 1.945,
         "summary_source": "feed",
         "related": []
       },
@@ -956,7 +956,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.148,
+        "score": 1.945,
         "summary_source": "feed",
         "related": []
       },
@@ -972,7 +972,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.148,
+        "score": 1.945,
         "summary_source": "feed",
         "related": []
       },
@@ -988,7 +988,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.148,
+        "score": 1.945,
         "summary_source": "feed",
         "related": []
       },
@@ -1004,7 +1004,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.353,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -1020,7 +1020,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.353,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -1036,7 +1036,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.353,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       },
@@ -1052,7 +1052,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.353,
+        "score": 1.225,
         "summary_source": "feed",
         "related": []
       }
@@ -1070,7 +1070,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.563,
+        "score": 1.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1086,7 +1086,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.563,
+        "score": 1.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1102,7 +1102,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.985,
+        "score": 0.892,
         "summary_source": "feed",
         "related": []
       },
@@ -1118,7 +1118,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.985,
+        "score": 0.892,
         "summary_source": "feed",
         "related": []
       },
@@ -1134,7 +1134,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.62,
+        "score": 0.562,
         "summary_source": "feed",
         "related": []
       },
@@ -1150,7 +1150,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.62,
+        "score": 0.562,
         "summary_source": "feed",
         "related": []
       },
@@ -1166,7 +1166,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.391,
+        "score": 0.354,
         "summary_source": "feed",
         "related": []
       },
@@ -1182,7 +1182,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.391,
+        "score": 0.354,
         "summary_source": "feed",
         "related": []
       }
@@ -1200,7 +1200,7 @@
         "published": "2026-12-31T21:14:21Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.692,
+        "score": 2.438,
         "summary_source": "feed",
         "related": []
       },
@@ -1216,7 +1216,7 @@
         "published": "2026-12-30T21:19:04Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 1.699,
+        "score": 1.538,
         "summary_source": "feed",
         "related": []
       },
@@ -1232,7 +1232,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.563,
+        "score": 1.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1248,7 +1248,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.563,
+        "score": 1.416,
         "summary_source": "feed",
         "related": []
       },
@@ -1264,7 +1264,7 @@
         "published": "2026-12-29T22:19:22Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.091,
+        "score": 0.988,
         "summary_source": "feed",
         "related": []
       },
@@ -1280,7 +1280,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.985,
+        "score": 0.892,
         "summary_source": "feed",
         "related": []
       },
@@ -1296,7 +1296,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.985,
+        "score": 0.892,
         "summary_source": "feed",
         "related": []
       },
@@ -1312,7 +1312,7 @@
         "published": "2026-12-28T20:03:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.658,
+        "score": 0.596,
         "summary_source": "feed",
         "related": []
       }
@@ -1330,7 +1330,7 @@
         "published": "2026-12-30T16:52:49Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.559,
+        "score": 1.412,
         "summary_source": "feed",
         "related": []
       },
@@ -1346,7 +1346,7 @@
         "published": "2026-12-29T17:27:16Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 0.993,
+        "score": 0.9,
         "summary_source": "feed",
         "related": []
       },
@@ -1362,7 +1362,7 @@
         "published": "2026-12-29T17:26:53Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 0.993,
+        "score": 0.899,
         "summary_source": "feed",
         "related": []
       },
@@ -1378,7 +1378,7 @@
         "published": "2026-12-28T17:31:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.627,
+        "score": 0.567,
         "summary_source": "feed",
         "related": []
       },
@@ -1394,7 +1394,7 @@
         "published": "2026-12-27T11:48:05Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 0.354,
+        "score": 0.32,
         "summary_source": "feed",
         "related": []
       },
@@ -1410,7 +1410,7 @@
         "published": "2026-12-26T13:46:05Z",
         "first_seen": "2026-12-26T15:56:56Z",
         "importance": null,
-        "score": 0.231,
+        "score": 0.209,
         "summary_source": "feed",
         "related": []
       },
@@ -1426,7 +1426,7 @@
         "published": "2026-12-25T17:01:59Z",
         "first_seen": "2026-12-25T22:14:33Z",
         "importance": null,
-        "score": 0.155,
+        "score": 0.141,
         "summary_source": "feed",
         "related": []
       }
@@ -1444,7 +1444,7 @@
         "published": "2026-12-30T12:00:35Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.42,
+        "score": 1.286,
         "summary_source": "feed",
         "related": []
       },
@@ -1460,7 +1460,7 @@
         "published": "2026-12-29T23:23:56Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 1.114,
+        "score": 1.009,
         "summary_source": "feed",
         "related": []
       },
@@ -1476,7 +1476,7 @@
         "published": "2026-12-29T19:44:30Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 1.038,
+        "score": 0.94,
         "summary_source": "feed",
         "related": []
       },
@@ -1492,7 +1492,7 @@
         "published": "2026-12-29T12:00:23Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.894,
+        "score": 0.81,
         "summary_source": "feed",
         "related": []
       },
@@ -1508,7 +1508,7 @@
         "published": "2026-12-28T12:00:34Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.563,
+        "score": 0.51,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,7 +1524,7 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.056,
+        "score": 0.051,
         "summary_source": "feed",
         "related": []
       },
@@ -1540,23 +1540,7 @@
         "published": "2026-12-22T12:00:40Z",
         "first_seen": "2026-12-22T13:01:58Z",
         "importance": null,
-        "score": 0.035,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "068a242f973d",
-        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-        "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-        "why_it_matters": "",
-        "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-        "source": "TechCrunch Venture",
-        "type": "news",
-        "sector": "Funding & M&A",
-        "published": "2026-12-21T21:41:00Z",
-        "first_seen": "2026-12-22T02:55:47Z",
-        "importance": null,
-        "score": 0.027,
+        "score": 0.032,
         "summary_source": "feed",
         "related": []
       }
@@ -1574,7 +1558,7 @@
         "published": "2027-01-01T15:00:00Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.79,
+        "score": 3.432,
         "summary_source": "feed",
         "related": []
       },
@@ -1590,7 +1574,7 @@
         "published": "2027-01-01T08:08:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 3.321,
+        "score": 3.007,
         "summary_source": "feed",
         "related": []
       },
@@ -1606,7 +1590,7 @@
         "published": "2027-01-01T05:40:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 3.167,
+        "score": 2.868,
         "summary_source": "feed",
         "related": []
       },
@@ -1622,7 +1606,7 @@
         "published": "2026-12-31T19:52:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.622,
+        "score": 2.375,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,7 +1622,7 @@
         "published": "2026-12-31T17:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.481,
+        "score": 2.247,
         "summary_source": "feed",
         "related": []
       },
@@ -1654,7 +1638,7 @@
         "published": "2026-12-31T15:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.387,
+        "score": 2.162,
         "summary_source": "feed",
         "related": []
       },
@@ -1670,7 +1654,7 @@
         "published": "2026-12-31T15:00:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.387,
+        "score": 2.162,
         "summary_source": "feed",
         "related": []
       },
@@ -1686,12 +1670,76 @@
         "published": "2026-12-31T12:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 2.253,
+        "score": 2.041,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "1724663cefe8",
+        "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+        "summary": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/270101/p14",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-01T22:10:01Z",
+        "first_seen": "2027-01-01T22:57:03Z",
+        "importance": null,
+        "score": 3.546,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "eaa582d4902a",
+        "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+        "summary": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/270101/p13",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-01T20:45:45Z",
+        "first_seen": "2027-01-01T22:57:03Z",
+        "importance": null,
+        "score": 3.451,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "286eefca6e9b",
+        "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+        "summary": "The Verge : A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York — As of today, AI and social media users in many states are living under new rules meant to limit online…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/270101/p12",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-01T19:15:36Z",
+        "first_seen": "2027-01-01T22:57:03Z",
+        "importance": null,
+        "score": 3.353,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "a6df72444a49",
+        "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+        "summary": "Cheyenne MacDonald / Engadget : AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec.",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/270101/p11",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-01T18:01:42Z",
+        "first_seen": "2027-01-01T22:57:03Z",
+        "importance": null,
+        "score": 3.274,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "6323de51db85",
         "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
@@ -1704,7 +1752,7 @@
         "published": "2027-01-01T17:35:01Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.585,
+        "score": 3.247,
         "summary_source": "feed",
         "related": []
       },
@@ -1720,7 +1768,7 @@
         "published": "2027-01-01T16:45:31Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.528,
+        "score": 3.195,
         "summary_source": "feed",
         "related": []
       },
@@ -1736,7 +1784,7 @@
         "published": "2027-01-01T16:15:46Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.495,
+        "score": 3.165,
         "summary_source": "feed",
         "related": []
       },
@@ -1752,71 +1800,7 @@
         "published": "2027-01-01T14:01:22Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 3.347,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "48b798b0326e",
-        "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
-        "summary": "Huizhong Wu / Associated Press : A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government — China released a draft proposal Friday for a new comprehensive law addressing the use…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p6",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-01T11:00:59Z",
-        "first_seen": "2027-01-01T17:48:09Z",
-        "importance": null,
-        "score": 3.159,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "5e4589fc89e1",
-        "title": "Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 (Kieran Smith/Financial Times)",
-        "summary": "Kieran Smith / Financial Times : Dating apps turn to group events as growth slows across the industry after its pandemic-era peak; Bumble hosted ~100 events in 15 US cities in 2026 — Tinder, Bumble and Feeld are bringing singles together at gigs and socials rather than arranging…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p5",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-01T10:25:11Z",
-        "first_seen": "2027-01-01T17:48:09Z",
-        "importance": null,
-        "score": 3.123,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1adeefbb6160",
-        "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-        "summary": "",
-        "why_it_matters": "",
-        "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-        "source": "Hacker News",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-01T15:04:49Z",
-        "first_seen": "2027-01-01T17:48:09Z",
-        "importance": null,
-        "score": 3.037,
-        "summary_source": "none",
-        "related": []
-      },
-      {
-        "id": "685078b2a985",
-        "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
-        "summary": "Cade Metz / New York Times : Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems — - - 1.2k — This fall, researchers inside OpenAI changed the way they explored some of the…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p4",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-01T07:30:01Z",
-        "first_seen": "2027-01-01T08:57:50Z",
-        "importance": null,
-        "score": 2.952,
+        "score": 3.031,
         "summary_source": "feed",
         "related": []
       }
@@ -1835,13 +1819,13 @@
       "score": 5.83
     },
     {
-      "term": "inside",
+      "term": "record",
       "sources": 4,
       "sectors": 4,
       "ids": [
-        "3801bec00be9",
-        "3b4cdb8b72ec",
-        "8da1cdcbe43b"
+        "c61689261e4f",
+        "a38519ee98e6",
+        "688ea863cf54"
       ],
       "score": 5.6
     },
@@ -1866,17 +1850,6 @@
         "ab94e13ce66b"
       ],
       "score": 4.77
-    },
-    {
-      "term": "silicon",
-      "sources": 4,
-      "sectors": 3,
-      "ids": [
-        "3801bec00be9",
-        "24d3fc474d96",
-        "58ce267919f2"
-      ],
-      "score": 4.67
     },
     {
       "term": "cyber threats",
@@ -1908,6 +1881,16 @@
         "e553bddf163e"
       ],
       "score": 4.38
+    },
+    {
+      "term": "venture capital",
+      "sources": 2,
+      "sectors": 2,
+      "ids": [
+        "e90bdf9f1483",
+        "1724663cefe8"
+      ],
+      "score": 3.89
     }
   ],
   "stock_watch": [],
@@ -2187,7 +2170,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 18,
+      "new_items": 12,
       "summarised": 0
     }
   }
