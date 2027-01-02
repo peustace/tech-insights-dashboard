@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T08:36:34Z",
-  "last_updated": "2027-01-02 08:36 UTC",
+  "generated_at": "2027-01-02T16:40:39Z",
+  "last_updated": "2027-01-02 16:40 UTC",
   "is_sunday_edition": false,
   "priority_sectors": [
     "AI",
@@ -14,82 +14,82 @@
   ],
   "top_stories": [
     {
-      "id": "299921283f5a",
-      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
-      "summary": "Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3. Its terminal performs comparably to Alacritty and Ghostty in vtebench tests.",
+      "id": "11c6147d9edb",
+      "title": "Ukraine Adds More Wind Power As Putin’s “Energy War” Sputters",
+      "summary": "The Ukrainian energy firm DTEK renewables is among the industry stakeholders building new wind farms in the country, even as Russian President Vladimir Putin continues to attack critical civilian energy infrastructure.",
       "why_it_matters": "",
-      "link": "https://www.infoq.com/news/2027/01/rune-ide/",
+      "link": "https://cleantechnica.com/2027/01/02/ukraine-wind-farms-rise-despite-putin-attacks/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2027-01-02T16:37:11Z",
+      "first_seen": "2027-01-02T16:40:39Z",
+      "importance": null,
+      "score": 3.996,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "0ddffcf459df",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.",
+      "why_it_matters": "",
+      "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2027-01-02T16:04:44Z",
+      "first_seen": "2027-01-02T16:40:39Z",
+      "importance": null,
+      "score": 3.954,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "3a91990f7ca3",
+      "title": "I Was on Lex Fridman’s Podcast",
+      "summary": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here ).",
+      "why_it_matters": "",
+      "link": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+      "source": "Schneier on Security",
+      "type": "news",
+      "sector": "CyberSecurity",
+      "published": "2027-01-02T15:56:14Z",
+      "first_seen": "2027-01-02T16:40:39Z",
+      "importance": null,
+      "score": 3.943,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "86e0d923ddcb",
+      "title": "VDA Expects European EV Sales To Increase Significantly In 2027",
+      "summary": "The US and Europe both have large legacy automakers who are facing competition from Chinese manufacturers. Last week, the US banned sales of Chinese cars entirely until 2042.",
+      "why_it_matters": "",
+      "link": "https://cleantechnica.com/2027/01/02/vda-expects-european-ev-salesto-increase-significantly-in-2027/",
+      "source": "CleanTechnica",
+      "type": "news",
+      "sector": "Renewables",
+      "published": "2027-01-02T15:56:03Z",
+      "first_seen": "2027-01-02T16:40:39Z",
+      "importance": null,
+      "score": 3.943,
+      "summary_source": "feed",
+      "related": []
+    },
+    {
+      "id": "4b85397580ad",
+      "title": "The Official Swift MCP SDK Reaches 1.0 and 100% Protocol Conformance",
+      "summary": "The official Swift SDK for the Model Context Protocol (MCP) has reached version 1.0, enabling the creation of MCP servers across all Apple platforms and Linux, as announced by Andrey Velichkevich, Swift MCP SDK lead and Apple engineer. By Sergio De Simone",
+      "why_it_matters": "",
+      "link": "https://www.infoq.com/news/2027/01/swift-mcp-sdk-stable/",
       "source": "InfoQ",
       "type": "news",
       "sector": "Developer Tools",
-      "published": "2027-01-02T05:05:00Z",
-      "first_seen": "2027-01-02T08:36:34Z",
+      "published": "2027-01-02T15:00:00Z",
+      "first_seen": "2027-01-02T16:40:39Z",
       "importance": null,
-      "score": 3.737,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "6148e53819aa",
-      "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
-      "summary": "BEVs are ramping up, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 13% year over year (YoY) globally in November, ending the month at around 2.25 million units.",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2027-01-02T04:58:50Z",
-      "first_seen": "2027-01-02T08:36:34Z",
-      "importance": null,
-      "score": 3.73,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "8f78d2509506",
-      "title": "Chinese Automakers Have Already Reshaped Philippine Auto Market",
-      "summary": "Rules in the Philippines encourage zero-tariff imports rather than local assembly, for now WHILE Chinese automakers have built nearly 1 million units of annual vehicle manufacturing capacity across Thailand and Indonesia, their expansion in the Philippines relies almost entirely…",
-      "why_it_matters": "",
-      "link": "https://cleantechnica.com/2027/01/01/chinese-automakers-have-already-reshaped-philippine-auto-market/",
-      "source": "CleanTechnica",
-      "type": "news",
-      "sector": "Renewables",
-      "published": "2027-01-02T04:01:34Z",
-      "first_seen": "2027-01-02T08:36:34Z",
-      "importance": null,
-      "score": 3.662,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "c8a078e9ddf8",
-      "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
-      "summary": "Joshua Franklin / Financial Times : Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats — Salaries stretch into millions of dollars as demand soars for protection against…",
-      "why_it_matters": "",
-      "link": "https://www.techmeme.com/270102/p4",
-      "source": "Techmeme",
-      "type": "community",
-      "sector": "Breaking",
-      "published": "2027-01-02T07:31:09Z",
-      "first_seen": "2027-01-02T08:36:34Z",
-      "importance": null,
-      "score": 3.525,
-      "summary_source": "feed",
-      "related": []
-    },
-    {
-      "id": "a7cc88988d58",
-      "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
-      "summary": "South China Morning Post : A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more — Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and…",
-      "why_it_matters": "",
-      "link": "https://www.techmeme.com/270102/p3",
-      "source": "Techmeme",
-      "type": "community",
-      "sector": "Breaking",
-      "published": "2027-01-02T06:35:00Z",
-      "first_seen": "2027-01-02T08:36:34Z",
-      "importance": null,
-      "score": 3.462,
+      "score": 3.873,
       "summary_source": "feed",
       "related": []
     }
@@ -108,7 +108,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.207,
         "summary_source": "feed",
         "related": []
       },
@@ -124,7 +124,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.207,
         "summary_source": "feed",
         "related": []
       },
@@ -140,7 +140,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.207,
         "summary_source": "feed",
         "related": []
       },
@@ -156,7 +156,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.888,
+        "score": 0.761,
         "summary_source": "feed",
         "related": []
       },
@@ -172,7 +172,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.888,
+        "score": 0.761,
         "summary_source": "feed",
         "related": []
       },
@@ -188,7 +188,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.888,
+        "score": 0.761,
         "summary_source": "feed",
         "related": []
       },
@@ -204,7 +204,7 @@
         "published": "2026-12-30T00:00:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 0.847,
+        "score": 0.725,
         "summary_source": "none",
         "related": []
       },
@@ -220,7 +220,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.56,
+        "score": 0.479,
         "summary_source": "feed",
         "related": []
       }
@@ -238,7 +238,7 @@
         "published": "2027-01-01T14:00:00Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 2.795,
+        "score": 2.393,
         "summary_source": "feed",
         "related": []
       },
@@ -254,7 +254,7 @@
         "published": "2027-01-01T13:00:00Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 2.742,
+        "score": 2.348,
         "summary_source": "feed",
         "related": []
       },
@@ -270,7 +270,7 @@
         "published": "2026-12-31T20:00:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 1.977,
+        "score": 1.692,
         "summary_source": "feed",
         "related": []
       },
@@ -286,7 +286,7 @@
         "published": "2026-12-31T15:39:42Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.818,
+        "score": 1.557,
         "summary_source": "feed",
         "related": []
       },
@@ -302,7 +302,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.615,
+        "score": 1.383,
         "summary_source": "feed",
         "related": []
       },
@@ -318,7 +318,7 @@
         "published": "2026-12-31T08:01:40Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.57,
+        "score": 1.344,
         "summary_source": "feed",
         "related": []
       },
@@ -334,7 +334,7 @@
         "published": "2026-12-30T18:00:00Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 1.198,
+        "score": 1.026,
         "summary_source": "feed",
         "related": []
       },
@@ -350,7 +350,7 @@
         "published": "2026-12-30T11:03:30Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.048,
+        "score": 0.897,
         "summary_source": "feed",
         "related": []
       }
@@ -368,7 +368,7 @@
         "published": "2026-12-31T12:35:26Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.714,
+        "score": 1.467,
         "summary_source": "feed",
         "related": []
       },
@@ -384,7 +384,7 @@
         "published": "2026-12-31T12:14:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.703,
+        "score": 1.458,
         "summary_source": "feed",
         "related": []
       },
@@ -400,7 +400,7 @@
         "published": "2026-12-31T12:04:47Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.697,
+        "score": 1.453,
         "summary_source": "feed",
         "related": []
       },
@@ -416,7 +416,7 @@
         "published": "2026-12-31T11:50:52Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.69,
+        "score": 1.446,
         "summary_source": "feed",
         "related": []
       },
@@ -432,7 +432,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.207,
         "summary_source": "feed",
         "related": []
       },
@@ -448,7 +448,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.207,
         "summary_source": "feed",
         "related": []
       },
@@ -464,7 +464,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.41,
+        "score": 1.207,
         "summary_source": "feed",
         "related": []
       },
@@ -480,12 +480,60 @@
         "published": "2026-12-31T01:12:07Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 1.376,
+        "score": 1.178,
         "summary_source": "feed",
         "related": []
       }
     ],
     "CyberSecurity": [
+      {
+        "id": "0ddffcf459df",
+        "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+        "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2027-01-02T16:04:44Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.954,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "3a91990f7ca3",
+        "title": "I Was on Lex Fridman’s Podcast",
+        "summary": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here ).",
+        "why_it_matters": "",
+        "link": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+        "source": "Schneier on Security",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2027-01-02T15:56:14Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.943,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "ccb68e9bd5d4",
+        "title": "The biggest cybersecurity and cyberattack stories of 2026",
+        "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities.",
+        "why_it_matters": "",
+        "link": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+        "source": "BleepingComputer",
+        "type": "news",
+        "sector": "CyberSecurity",
+        "published": "2027-01-02T15:11:21Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.887,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "9d92ef47711c",
         "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
@@ -498,7 +546,7 @@
         "published": "2027-01-01T22:01:41Z",
         "first_seen": "2027-01-01T22:57:03Z",
         "importance": null,
-        "score": 3.263,
+        "score": 2.793,
         "summary_source": "feed",
         "related": []
       },
@@ -514,7 +562,7 @@
         "published": "2027-01-01T13:31:39Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 2.77,
+        "score": 2.372,
         "summary_source": "feed",
         "related": []
       },
@@ -530,7 +578,7 @@
         "published": "2026-12-31T20:56:54Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.013,
+        "score": 1.723,
         "summary_source": "feed",
         "related": []
       },
@@ -546,7 +594,7 @@
         "published": "2026-12-31T17:03:09Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.868,
+        "score": 1.599,
         "summary_source": "feed",
         "related": []
       },
@@ -562,94 +610,45 @@
         "published": "2026-12-31T16:14:11Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.838,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "045517c90324",
-        "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-        "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-31T15:49:47Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 1.824,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "174a3ea30405",
-        "title": "Zoho confirms data breach after hackers compromise employee accounts",
-        "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-31T14:45:30Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 1.787,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4ff884a4ff6c",
-        "title": "Vim flaw lets a crafted text file run commands when opened",
-        "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
-        "why_it_matters": "",
-        "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-        "source": "BleepingComputer",
-        "type": "news",
-        "sector": "CyberSecurity",
-        "published": "2026-12-31T08:15:23Z",
-        "first_seen": "2026-12-31T08:41:08Z",
-        "importance": null,
-        "score": 1.577,
+        "score": 1.574,
         "summary_source": "feed",
         "related": []
       }
     ],
-    "Space": [
-      {
-        "id": "fdd5e03658a0",
-        "title": "Italian startup Space Industries maps growth plans for new factory",
-        "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The",
-        "why_it_matters": "",
-        "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
-        "source": "SpaceNews",
-        "type": "news",
-        "sector": "Space",
-        "published": "2026-12-22T17:24:28Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 0.029,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "3e2b585a2bf6",
-        "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
-        "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment",
-        "why_it_matters": "",
-        "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/",
-        "source": "SpaceNews",
-        "type": "news",
-        "sector": "Space",
-        "published": "2026-12-22T15:00:00Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 0.028,
-        "summary_source": "feed",
-        "related": []
-      }
-    ],
+    "Space": [],
     "Renewables": [
+      {
+        "id": "11c6147d9edb",
+        "title": "Ukraine Adds More Wind Power As Putin’s “Energy War” Sputters",
+        "summary": "The Ukrainian energy firm DTEK renewables is among the industry stakeholders building new wind farms in the country, even as Russian President Vladimir Putin continues to attack critical civilian energy infrastructure.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2027/01/02/ukraine-wind-farms-rise-despite-putin-attacks/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2027-01-02T16:37:11Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.996,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "86e0d923ddcb",
+        "title": "VDA Expects European EV Sales To Increase Significantly In 2027",
+        "summary": "The US and Europe both have large legacy automakers who are facing competition from Chinese manufacturers. Last week, the US banned sales of Chinese cars entirely until 2042.",
+        "why_it_matters": "",
+        "link": "https://cleantechnica.com/2027/01/02/vda-expects-european-ev-salesto-increase-significantly-in-2027/",
+        "source": "CleanTechnica",
+        "type": "news",
+        "sector": "Renewables",
+        "published": "2027-01-02T15:56:03Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.943,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "6148e53819aa",
         "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
@@ -662,7 +661,7 @@
         "published": "2027-01-02T04:58:50Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.73,
+        "score": 3.193,
         "summary_source": "feed",
         "related": []
       },
@@ -678,7 +677,7 @@
         "published": "2027-01-02T04:01:34Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.662,
+        "score": 3.135,
         "summary_source": "feed",
         "related": []
       },
@@ -694,7 +693,7 @@
         "published": "2027-01-02T02:58:26Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.589,
+        "score": 3.072,
         "summary_source": "feed",
         "related": []
       },
@@ -710,7 +709,7 @@
         "published": "2027-01-01T21:30:18Z",
         "first_seen": "2027-01-01T22:57:03Z",
         "importance": null,
-        "score": 3.23,
+        "score": 2.765,
         "summary_source": "feed",
         "related": []
       },
@@ -726,7 +725,7 @@
         "published": "2027-01-01T17:38:24Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 2.998,
+        "score": 2.567,
         "summary_source": "feed",
         "related": []
       },
@@ -742,39 +741,7 @@
         "published": "2027-01-01T14:01:51Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 2.797,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "7b64fbbf5c2b",
-        "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
-        "summary": "China drops fossil fuel cars from 2027 auto subsidies CHINA’S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric vehicles widens the gap between foreign automakers tied to internal combustion engines…",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2027-01-01T12:38:12Z",
-        "first_seen": "2027-01-01T17:48:09Z",
-        "importance": null,
-        "score": 2.723,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "c61689261e4f",
-        "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
-        "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase year over year (YoY).",
-        "why_it_matters": "",
-        "link": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
-        "source": "CleanTechnica",
-        "type": "news",
-        "sector": "Renewables",
-        "published": "2027-01-01T02:33:52Z",
-        "first_seen": "2027-01-01T08:57:50Z",
-        "importance": null,
-        "score": 2.243,
+        "score": 2.395,
         "summary_source": "feed",
         "related": []
       }
@@ -792,7 +759,7 @@
         "published": "2027-01-01T06:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 2.396,
+        "score": 2.052,
         "summary_source": "feed",
         "related": []
       },
@@ -808,7 +775,7 @@
         "published": "2026-12-24T07:09:39Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.061,
+        "score": 0.052,
         "summary_source": "feed",
         "related": []
       },
@@ -824,7 +791,7 @@
         "published": "2026-12-24T06:58:15Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.061,
+        "score": 0.052,
         "summary_source": "feed",
         "related": []
       },
@@ -840,7 +807,7 @@
         "published": "2026-12-24T06:07:40Z",
         "first_seen": "2026-12-24T07:57:33Z",
         "importance": null,
-        "score": 0.06,
+        "score": 0.051,
         "summary_source": "feed",
         "related": []
       },
@@ -856,7 +823,7 @@
         "published": "2026-12-23T14:58:51Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.045,
+        "score": 0.038,
         "summary_source": "feed",
         "related": []
       }
@@ -874,7 +841,7 @@
         "published": "2026-12-23T15:30:20Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.045,
+        "score": 0.038,
         "summary_source": "feed",
         "related": []
       },
@@ -890,39 +857,7 @@
         "published": "2026-12-23T14:23:11Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.044,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "38c3a3bf30eb",
-        "title": "Top diabetes tech stories of 2026",
-        "summary": "New technologies, recalls and leadership changes made for a busy year across the diabetes technology sector.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/top-diabetes-tech-stories-of-2026/886585/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-22T16:31:18Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 0.029,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "497a01991277",
-        "title": "Philips finalizes $335M DOJ settlement over recall of sleep apnea, respiratory devices",
-        "summary": "The agreement is separate from a consent decree Philips struck with the Food and Drug Administration that blocked the sale of certain respiratory devices in the U.S.",
-        "why_it_matters": "",
-        "link": "https://www.medtechdive.com/news/philips-finalizes-335m-doj-settlement-over-recall-of-sleep-apnea-respirat/886580/",
-        "source": "MedTech Dive",
-        "type": "news",
-        "sector": "MedTech",
-        "published": "2026-12-22T16:22:40Z",
-        "first_seen": "2026-12-22T20:03:52Z",
-        "importance": null,
-        "score": 0.029,
+        "score": 0.038,
         "summary_source": "feed",
         "related": []
       }
@@ -940,7 +875,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.615,
+        "score": 1.383,
         "summary_source": "feed",
         "related": []
       },
@@ -956,7 +891,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.615,
+        "score": 1.383,
         "summary_source": "feed",
         "related": []
       },
@@ -972,7 +907,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.615,
+        "score": 1.383,
         "summary_source": "feed",
         "related": []
       },
@@ -988,7 +923,7 @@
         "published": "2026-12-31T09:30:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.615,
+        "score": 1.383,
         "summary_source": "feed",
         "related": []
       },
@@ -1004,7 +939,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.017,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1020,7 +955,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.017,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1036,7 +971,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.017,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       },
@@ -1052,7 +987,7 @@
         "published": "2026-12-30T09:30:00Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.017,
+        "score": 0.871,
         "summary_source": "feed",
         "related": []
       }
@@ -1070,7 +1005,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.175,
+        "score": 1.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1086,7 +1021,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.175,
+        "score": 1.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1102,7 +1037,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.74,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1118,7 +1053,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.74,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1134,7 +1069,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.466,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1150,7 +1085,7 @@
         "published": "2026-12-30T05:00:00Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.466,
+        "score": 0.399,
         "summary_source": "feed",
         "related": []
       },
@@ -1166,7 +1101,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.294,
+        "score": 0.252,
         "summary_source": "feed",
         "related": []
       },
@@ -1182,7 +1117,7 @@
         "published": "2026-12-29T05:00:00Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.294,
+        "score": 0.252,
         "summary_source": "feed",
         "related": []
       }
@@ -1200,7 +1135,7 @@
         "published": "2026-12-31T21:14:21Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 2.024,
+        "score": 1.733,
         "summary_source": "feed",
         "related": []
       },
@@ -1216,7 +1151,7 @@
         "published": "2026-12-30T21:19:04Z",
         "first_seen": "2026-12-30T23:00:23Z",
         "importance": null,
-        "score": 1.277,
+        "score": 1.093,
         "summary_source": "feed",
         "related": []
       },
@@ -1232,7 +1167,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.175,
+        "score": 1.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1248,7 +1183,7 @@
         "published": "2027-01-01T05:00:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 1.175,
+        "score": 1.006,
         "summary_source": "feed",
         "related": []
       },
@@ -1264,7 +1199,7 @@
         "published": "2026-12-29T22:19:22Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 0.82,
+        "score": 0.702,
         "summary_source": "feed",
         "related": []
       },
@@ -1280,7 +1215,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.74,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1296,7 +1231,7 @@
         "published": "2026-12-31T05:00:00Z",
         "first_seen": "2026-12-31T08:41:08Z",
         "importance": null,
-        "score": 0.74,
+        "score": 0.634,
         "summary_source": "feed",
         "related": []
       },
@@ -1312,7 +1247,7 @@
         "published": "2026-12-28T20:03:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.495,
+        "score": 0.423,
         "summary_source": "feed",
         "related": []
       }
@@ -1330,7 +1265,7 @@
         "published": "2026-12-30T16:52:49Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.173,
+        "score": 1.004,
         "summary_source": "feed",
         "related": []
       },
@@ -1346,7 +1281,7 @@
         "published": "2026-12-29T17:27:16Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 0.747,
+        "score": 0.639,
         "summary_source": "feed",
         "related": []
       },
@@ -1362,7 +1297,7 @@
         "published": "2026-12-29T17:26:53Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 0.747,
+        "score": 0.639,
         "summary_source": "feed",
         "related": []
       },
@@ -1378,7 +1313,7 @@
         "published": "2026-12-28T17:31:10Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.471,
+        "score": 0.403,
         "summary_source": "feed",
         "related": []
       },
@@ -1394,39 +1329,7 @@
         "published": "2026-12-27T11:48:05Z",
         "first_seen": "2026-12-27T16:42:09Z",
         "importance": null,
-        "score": 0.266,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4457a035f6a4",
-        "title": "Meeting the Moment: Reclaiming Control of Your Data",
-        "summary": "We know that managing your privacy can feel overwhelming in a world where companies are hungry for every scrap of your information. And the truth is you shouldn’t have to work so hard to protect it on your own.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-26T13:46:05Z",
-        "first_seen": "2026-12-26T15:56:56Z",
-        "importance": null,
-        "score": 0.174,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "202bfc0d4fd9",
-        "title": "Meeting the Moment: A Global Fight for a Free Internet",
-        "summary": "The internet is global, and so is EFF’s work defending people’s rights in the digital age. Free speech and digital privacy aren’t regional perks.",
-        "why_it_matters": "",
-        "link": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
-        "source": "EFF Deeplinks",
-        "type": "news",
-        "sector": "Policy",
-        "published": "2026-12-25T17:01:59Z",
-        "first_seen": "2026-12-25T22:14:33Z",
-        "importance": null,
-        "score": 0.117,
+        "score": 0.228,
         "summary_source": "feed",
         "related": []
       }
@@ -1444,7 +1347,7 @@
         "published": "2026-12-30T12:00:35Z",
         "first_seen": "2026-12-30T17:21:32Z",
         "importance": null,
-        "score": 1.068,
+        "score": 0.914,
         "summary_source": "feed",
         "related": []
       },
@@ -1460,7 +1363,7 @@
         "published": "2026-12-29T23:23:56Z",
         "first_seen": "2026-12-30T08:44:49Z",
         "importance": null,
-        "score": 0.837,
+        "score": 0.717,
         "summary_source": "feed",
         "related": []
       },
@@ -1476,7 +1379,7 @@
         "published": "2026-12-29T19:44:30Z",
         "first_seen": "2026-12-29T22:53:59Z",
         "importance": null,
-        "score": 0.781,
+        "score": 0.668,
         "summary_source": "feed",
         "related": []
       },
@@ -1492,7 +1395,7 @@
         "published": "2026-12-29T12:00:23Z",
         "first_seen": "2026-12-29T14:03:20Z",
         "importance": null,
-        "score": 0.673,
+        "score": 0.576,
         "summary_source": "feed",
         "related": []
       },
@@ -1508,7 +1411,7 @@
         "published": "2026-12-28T12:00:34Z",
         "first_seen": "2026-12-28T20:25:34Z",
         "importance": null,
-        "score": 0.424,
+        "score": 0.363,
         "summary_source": "feed",
         "related": []
       },
@@ -1524,12 +1427,28 @@
         "published": "2026-12-23T12:00:37Z",
         "first_seen": "2026-12-23T16:55:07Z",
         "importance": null,
-        "score": 0.042,
+        "score": 0.036,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Developer Tools": [
+      {
+        "id": "4b85397580ad",
+        "title": "The Official Swift MCP SDK Reaches 1.0 and 100% Protocol Conformance",
+        "summary": "The official Swift SDK for the Model Context Protocol (MCP) has reached version 1.0, enabling the creation of MCP servers across all Apple platforms and Linux, as announced by Andrey Velichkevich, Swift MCP SDK lead and Apple engineer. By Sergio De Simone",
+        "why_it_matters": "",
+        "link": "https://www.infoq.com/news/2027/01/swift-mcp-sdk-stable/",
+        "source": "InfoQ",
+        "type": "news",
+        "sector": "Developer Tools",
+        "published": "2027-01-02T15:00:00Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.873,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "299921283f5a",
         "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
@@ -1542,7 +1461,7 @@
         "published": "2027-01-02T05:05:00Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.737,
+        "score": 3.2,
         "summary_source": "feed",
         "related": []
       },
@@ -1558,7 +1477,7 @@
         "published": "2027-01-01T15:00:00Z",
         "first_seen": "2027-01-01T17:48:09Z",
         "importance": null,
-        "score": 2.85,
+        "score": 2.44,
         "summary_source": "feed",
         "related": []
       },
@@ -1574,7 +1493,7 @@
         "published": "2027-01-01T11:00:00Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 2.639,
+        "score": 2.259,
         "summary_source": "feed",
         "related": []
       },
@@ -1590,7 +1509,7 @@
         "published": "2027-01-01T08:08:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 2.497,
+        "score": 2.138,
         "summary_source": "feed",
         "related": []
       },
@@ -1606,7 +1525,7 @@
         "published": "2027-01-01T05:40:00Z",
         "first_seen": "2027-01-01T08:57:50Z",
         "importance": null,
-        "score": 2.381,
+        "score": 2.038,
         "summary_source": "feed",
         "related": []
       },
@@ -1622,7 +1541,7 @@
         "published": "2026-12-31T19:52:00Z",
         "first_seen": "2026-12-31T22:53:27Z",
         "importance": null,
-        "score": 1.972,
+        "score": 1.688,
         "summary_source": "feed",
         "related": []
       },
@@ -1638,28 +1557,44 @@
         "published": "2026-12-31T17:00:00Z",
         "first_seen": "2026-12-31T17:34:26Z",
         "importance": null,
-        "score": 1.866,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "688ea863cf54",
-        "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-        "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories.",
-        "why_it_matters": "",
-        "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/",
-        "source": "InfoQ",
-        "type": "news",
-        "sector": "Developer Tools",
-        "published": "2026-12-31T15:00:00Z",
-        "first_seen": "2026-12-31T17:34:26Z",
-        "importance": null,
-        "score": 1.795,
+        "score": 1.597,
         "summary_source": "feed",
         "related": []
       }
     ],
     "Breaking": [
+      {
+        "id": "f2914c9345a0",
+        "title": "Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more (Erin Mulvaney/Wall Street Journal)",
+        "summary": "Erin Mulvaney / Wall Street Journal : Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more — From copyright disputes to new data centers, one lawyer described AI work as an…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/270102/p6",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-02T15:30:03Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.519,
+        "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1f461869647b",
+        "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+        "summary": "Jagmeet Singh / TechCrunch : A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed — From January through December, AI ignited an investor frenzy, with more startups achieving…",
+        "why_it_matters": "",
+        "link": "https://www.techmeme.com/270102/p5",
+        "source": "Techmeme",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-02T11:31:15Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.26,
+        "summary_source": "feed",
+        "related": []
+      },
       {
         "id": "c8a078e9ddf8",
         "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
@@ -1672,8 +1607,40 @@
         "published": "2027-01-02T07:31:09Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.525,
+        "score": 3.018,
         "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "1f59e9d78c5a",
+        "title": "CoMaps release 2026.12.27 – Indoor maps",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-02T13:29:44Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.01,
+        "summary_source": "none",
+        "related": []
+      },
+      {
+        "id": "5f18c4819322",
+        "title": "Greece becomes first EU country to ban social media for children under 15",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-02T13:19:07Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 3.0,
+        "summary_source": "none",
         "related": []
       },
       {
@@ -1688,8 +1655,24 @@
         "published": "2027-01-02T06:35:00Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.462,
+        "score": 2.964,
         "summary_source": "feed",
+        "related": []
+      },
+      {
+        "id": "73d1b95908d9",
+        "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+        "summary": "",
+        "why_it_matters": "",
+        "link": "https://42-decks.vercel.app/",
+        "source": "Hacker News",
+        "type": "community",
+        "sector": "Breaking",
+        "published": "2027-01-02T12:08:03Z",
+        "first_seen": "2027-01-02T16:40:39Z",
+        "importance": null,
+        "score": 2.932,
+        "summary_source": "none",
         "related": []
       },
       {
@@ -1704,104 +1687,13 @@
         "published": "2027-01-02T06:01:35Z",
         "first_seen": "2027-01-02T08:36:34Z",
         "importance": null,
-        "score": 3.425,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "542b5197c21a",
-        "title": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint)",
-        "summary": "Pragya Singha Roy / Livemint : The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation — The Indian government has granted satellite communication licences to Starlink…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270102/p1",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-02T05:46:01Z",
-        "first_seen": "2027-01-02T08:36:34Z",
-        "importance": null,
-        "score": 3.408,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "25587e479624",
-        "title": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times)",
-        "summary": "Robert D.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p18",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-02T04:16:00Z",
-        "first_seen": "2027-01-02T08:36:34Z",
-        "importance": null,
-        "score": 3.311,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "4902cb49f1f6",
-        "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
-        "summary": "Dan Wang : Tech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more — I've begun to ask my friends what they think AI knows about them.",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p17",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-02T03:40:01Z",
-        "first_seen": "2027-01-02T08:36:34Z",
-        "importance": null,
-        "score": 3.273,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "1724663cefe8",
-        "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
-        "summary": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p14",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-01T22:10:01Z",
-        "first_seen": "2027-01-01T22:57:03Z",
-        "importance": null,
-        "score": 2.944,
-        "summary_source": "feed",
-        "related": []
-      },
-      {
-        "id": "eaa582d4902a",
-        "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
-        "summary": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our…",
-        "why_it_matters": "",
-        "link": "https://www.techmeme.com/270101/p13",
-        "source": "Techmeme",
-        "type": "community",
-        "sector": "Breaking",
-        "published": "2027-01-01T20:45:45Z",
-        "first_seen": "2027-01-01T22:57:03Z",
-        "importance": null,
-        "score": 2.866,
+        "score": 2.932,
         "summary_source": "feed",
         "related": []
       }
     ]
   },
   "emerging": [
-    {
-      "term": "nearly",
-      "sources": 3,
-      "sectors": 3,
-      "ids": [
-        "045517c90324",
-        "8f78d2509506",
-        "1724663cefe8"
-      ],
-      "score": 4.38
-    },
     {
       "term": "planning",
       "sources": 3,
@@ -1836,6 +1728,17 @@
       "score": 4.04
     },
     {
+      "term": "became",
+      "sources": 3,
+      "sectors": 3,
+      "ids": [
+        "bfbf1a49ee93",
+        "45c3bd3d54ea",
+        "1f461869647b"
+      ],
+      "score": 3.75
+    },
+    {
       "term": "promising",
       "sources": 3,
       "sectors": 3,
@@ -1868,15 +1771,15 @@
       "score": 3.5
     },
     {
-      "term": "communication",
+      "term": "acquisitions",
       "sources": 3,
       "sectors": 3,
       "ids": [
-        "389698c8780d",
-        "3d49fa10cb90",
-        "542b5197c21a"
+        "8451fc712ff8",
+        "5fdb0741b345",
+        "d4966ce37e3f"
       ],
-      "score": 3.28
+      "score": 3.09
     }
   ],
   "stock_watch": [],
@@ -2156,7 +2059,7 @@
       "errors": [
         "ANTHROPIC_API_KEY is not set"
       ],
-      "new_items": 16,
+      "new_items": 14,
       "summarised": 0
     }
   }
